@@ -1,0 +1,77 @@
+﻿SECAO TSection6 area=1
+SECAO PageHeaderSection2 area=2
+  CONDOBJ Titulo2 [] PageNumber = 1
+  CONDOBJ Titulo1 [] PageNumber <> 1
+  CONDOBJ Empresa2 [] PageNumber = 1
+  CONDOBJ Empresa1 [] PageNumber <> 1
+  CONDOBJ Logotipo1 [] pagenumber <> 1
+SECAO TSection1 area=2
+  CONDSEC [] {@Filtro} = ""
+SECAO PageHeaderSection1 area=2
+  CONDSEC [] {@Simplificado} = 1
+SECAO PageHeaderSection3 area=2
+  CONDSEC [] {@Simplificado} = 0
+SECAO GroupHeaderSection1 area=3
+  CONDSEC [] {@Simplificado} = 1
+SECAO TSection4 area=4
+  CONDSEC [] {@Simplificado} = 1
+  CONDSEC [] 
+SECAO GroupFooterSection2 area=5
+  CONDSEC [] {@Simplificado} = 1
+SECAO GroupFooterSection1 area=5
+  CONDSEC [] {@Simplificado} = 0
+SECAO TSection3 area=7
+SECAO ReportFooterSection1 area=8
+  CONDSEC [] {@Simplificado} = 0
+SECAO TSection7 area=8
+  CONDSEC [] {@Simplificado} = 1
+FONTE PageHeaderSection2|Titulo2|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE PageHeaderSection2|Text9|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=HorizontalCenterAlign
+FONTE PageHeaderSection2|Titulo1|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE PageHeaderSection2|Text4|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection2|Text8|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=HorizontalCenterAlign
+FONTE PageHeaderSection2|Text3|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection2|Empresa2|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE PageHeaderSection2|Text7|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=HorizontalCenterAlign
+FONTE PageHeaderSection2|Text5|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection2|Empresa1|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE TSection1|Filtro1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE TSection1|Text6|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text20|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text21|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text22|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text24|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text25|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection1|Text27|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection1|Text17|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection1|Text28|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=HorizontalCenterAlign
+FONTE PageHeaderSection1|Text14|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection1|Text26|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection1|Text29|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection1|Text12|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection3|Text2|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE PageHeaderSection3|Text15|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE PageHeaderSection3|Text10|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE GroupHeaderSection1|Text1|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|TipoMovimentacao1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=HorizontalCenterAlign
+FONTE TSection4|datamovimentacao1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|titulosdocumento1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|titulosid1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|empresaid1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|titulosvalor1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection4|titulosjuros1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection4|titulosmulta1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection4|titulosdesconto1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection4|VlLiquido1|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection4|Text13|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE TSection4|dataemissao2|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=DefaultAlign
+FONTE GroupFooterSection2|Text16|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE GroupFooterSection2|SomadeVlLiquido1|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE GroupFooterSection1|SomadeVlLiquido2|FieldObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE GroupFooterSection1|Text30|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+FONTE ReportFooterSection1|Text18|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE ReportFooterSection1|SomadeVlLiquido4|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection7|Text19|TextObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection7|SomadeVlLiquido5|FieldObject|nome=Segoe UI|tam=8|neg=True|ital=False|ul=False|cor=0,0,0|halign=RightAlign
+FONTE TSection3|Text11|TextObject|nome=Segoe UI|tam=8|neg=False|ital=False|ul=False|cor=0,0,0|halign=LeftAlign
+HASH antes=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC depois=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC inalterado=True

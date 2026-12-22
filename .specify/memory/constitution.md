@@ -1,0 +1,160 @@
+<!--
+Sync Impact Report
+Versão: 1.3.0 -> 1.4.0 (MINOR: nova pasta GERAL `Relatórios Padrões`)
+Alterado: Princípio II e Restrições de Pastas e Ambiente (lista de pastas GERAIS). Aprovada em 2026-12-22.
+Histórico: 1.2.0 -> 1.3.0 (MINOR: expansão material da regra GERAL/CLIENTE)
+Alterados: Princípio II (classificação por pasta de primeiro nível, listas explícitas),
+  IV (backup mantém a estrutura de pastas de origem), VI (movimentação não é alteração de
+  conteúdo), X (exceção para reorganização pedida), XI (pasta não classificada),
+  XII (movimentação só a pedido), Restrições de Pastas e Ambiente (listas explícitas).
+Pendente: nenhum. Backups antigos em BACKUPS\ não são movidos.
+Aprovada pelo usuário em 2026-12-22.
+-->
+
+# Constituição do Projeto Relatórios Crystal
+
+## Core Principles
+
+### I. Escopo Restrito
+Alterar SOMENTE o que a solicitação descreve. NÃO DEVE haver "melhorias", ajustes de
+formatação, renomeações ou correções não solicitadas, mesmo quando identificadas durante a
+alteração. Problemas encontrados fora do escopo DEVEM ser apenas reportados ao usuário.
+
+### II. Impacto Antes de Alterar
+Antes de qualquer alteração, o agente DEVE identificar se o arquivo é GERAL ou de CLIENTE, pela
+pasta de primeiro nível dentro de RELATÓRIOS, conforme as listas explícitas de "Restrições de
+Pastas e Ambiente":
+- GERAL: pasta de módulo (`VENDAS`, `FINANCEIRO`), pasta de relatórios padrão
+  (`Relatórios Padrões`) ou qualquer subpasta delas (por exemplo `VENDAS\Ordens de Servicos`);
+- CLIENTE: pasta de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`).
+Qualquer pasta de primeiro nível que não conste em nenhuma lista, e qualquer `.rpt` solto na
+raiz, é NÃO CLASSIFICADO: o agente PARA e pergunta (Princípio XI). Novas pastas de módulo ou de
+cliente só passam a valer por emenda desta constituição.
+Alterações em relatórios GERAIS afetam todos os clientes e DEVEM ter confirmação explícita do
+usuário antes da execução, acompanhada da lista de clientes afetados sempre que possível.
+Alterações em relatórios de CLIENTE afetam somente aquele cliente.
+
+### III. Isolamento entre Clientes
+NÃO DEVE haver cópia, movimentação ou replicação de alterações entre um relatório geral e um
+relatório de cliente, nem entre relatórios de clientes diferentes, sem pedido explícito do
+usuário para aquela operação específica.
+
+### IV. Backup Obrigatório
+Antes de qualquer alteração, o .rpt original DEVE ser copiado para `BACKUPS`, mantendo a
+estrutura de pastas de origem, tanto para relatórios GERAIS quanto de CLIENTE, por exemplo
+`BACKUPS\VENDAS\Ordens de Servicos\<NomeDoRelatorio>_<AAAAMMDD-HHMM>.rpt` ou
+`BACKUPS\ALIBERTI\<NomeDoRelatorio>_<AAAAMMDD-HHMM>.rpt`. O caminho de origem DEVE constar no
+changelog. Backups anteriores a esta regra (por exemplo `BACKUPS\<Nome>_<data>.rpt`) NÃO são
+movidos. Uma reorganização de pastas usa `BACKUPS\reorganizacao_<AAAAMMDD-HHMM>\`.
+O backup DEVE ser confirmado (arquivo existe e tem tamanho e hash idênticos ao original).
+Sem backup confirmado, NENHUMA alteração DEVE ser feita.
+
+### V. Conexões de Banco Intocadas
+NUNCA DEVE haver alteração, criação, cópia ou transferência de conexões de banco ou credenciais
+entre relatórios. Cada relatório MANTÉM a conexão original que possui.
+
+### VI. Validação Antes da Entrega
+Após qualquer alteração, o agente DEVE:
+1. Abrir o relatório com o SDK e confirmar que carrega sem erro;
+2. Executar o relatório com dados de teste;
+3. Comparar o resultado com o do backup.
+Divergência não explicada BLOQUEIA a entrega.
+Mover um arquivo entre pastas não é alterar o conteúdo do relatório. A validação de uma
+movimentação é: hash idêntico antes e depois, mais abertura com o SDK, em x86, sem salvar
+(os passos 2 e 3 acima não se aplicam).
+
+### VII. Compatibilidade de Runtime
+O relatório salvo DEVE abrir na mesma versão de runtime do SAP Crystal Reports usada pelos
+clientes. A compatibilidade DEVE ser verificada antes da entrega.
+O agente DEVE verificar a arquitetura do processo (x86) antes de abrir qualquer relatório e DEVE
+interromper a execução se o processo não for x86.
+Versão de runtime dos clientes: TODO(RUNTIME_VERSION): não informada. DEVE ser definida antes
+da primeira entrega.
+
+### VIII. Changelog Completo
+Cada alteração DEVE ser registrada em `BACKUPS\CHANGELOG.md` com: data, arquivo (geral ou
+cliente), seção, fórmula ou campo alterado, valor anterior, valor novo e motivo.
+Alteração sem registro no changelog NÃO É considerada concluída.
+
+### IX. Nada É Excluído
+NENHUM arquivo DEVE ser excluído. NENHUM .rpt DEVE ser sobrescrito sem backup prévio
+confirmado conforme o Princípio IV.
+
+### X. Separação entre Ferramentas e Relatórios
+Scripts do SDK DEVEM ficar FORA de RELATÓRIOS (por exemplo, em uma pasta `tools`). Dentro de
+RELATÓRIOS, o agente SOMENTE PODE alterar os .rpt solicitados e gravar o changelog em
+`BACKUPS\CHANGELOG.md`.
+Exceção: em reorganização pedida explicitamente pelo usuário, o agente PODE criar as pastas de
+módulo e de tipo, mover os `.rpt` aprovados e atualizar os caminhos citados em `specs`,
+`evidence`, changelog e `CLAUDE.md`. Nada além disso.
+
+### XI. Parar e Perguntar
+O agente DEVE PARAR e perguntar ao usuário, sem alterar nenhum arquivo, quando:
+- a solicitação for ambígua;
+- o arquivo for GERAL e a alteração não tiver confirmação explícita;
+- a alteração afetar totais ou cálculos financeiros sem regra clara;
+- houver subrelatório ou fonte de dados não mencionada na solicitação;
+- a validação falhar sem causa clara;
+- o arquivo estiver bloqueado;
+- a pasta de primeiro nível ou o arquivo for NÃO CLASSIFICADO (Princípio II).
+
+### XII. Entrega Sem Envio
+O agente NUNCA DEVE enviar, publicar ou sincronizar arquivos com clientes. A entrega consiste em
+apresentar ao usuário, para revisão: o arquivo alterado, o changelog atualizado e o resultado da
+validação, indicando explicitamente se o arquivo é GERAL ou de CLIENTE.
+Mover um `.rpt` entre pastas só é permitido por pedido explícito do usuário, sem alterar conteúdo
+nem nome, com hash conferido antes e depois (Princípio VI).
+
+## Restrições de Pastas e Ambiente
+
+- Os relatórios existem SOMENTE nesta máquina. O envio aos clientes é feito manualmente pelo
+  usuário, fora do agente.
+- Produto instalado (designer): SAP BusinessObjects Crystal Reports 2013 SP2, versão do produto
+  14.1.2.1121, edição CR Developer.
+- Motor de runtime usado pelo agente: `CrystalDecisions.CrystalReports.Engine`, versão do motor
+  13.0.33.4485 (Service Pack 33), instalado nesta máquina.
+- A versão do produto (14.1.2.1121) e a versão do motor (13.0.33.4485) são coisas distintas. Nenhuma
+  delas DEVE ser usada no lugar da outra.
+- A alteração de .rpt DEVE ser feita localmente, usando o SDK instalado nesta máquina.
+- O agente NÃO DEVE usar motor de outra versão, nem de outra instalação do Crystal Reports.
+- O agente e os scripts do SDK DEVEM rodar como processo x86 (32 bits), porque o motor é de 32 bits.
+- A pasta `NAO USADO` NUNCA DEVE ser alterada.
+- A pasta `BACKUPS` NUNCA DEVE ser tratada como fonte de relatórios para alteração ou entrega.
+  Ela é destino de backups e do changelog.
+- Pastas de módulo (`VENDAS`, `FINANCEIRO`), a pasta `Relatórios Padrões` e suas subpastas contêm
+  relatórios GERAIS.
+- Pastas de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`) contêm relatórios
+  específicos daquele cliente.
+- Pastas de apoio, que não são relatório ativo e não mudam de lugar sem pedido explícito:
+  `NAO USADO`, `BACKUPS`, `REFERENCIAS`, `specs`, `.specify`, `.claude` e o arquivo `CLAUDE.md`.
+- Estas listas são explícitas: pasta de primeiro nível fora delas é NÃO CLASSIFICADA e exige
+  parar e perguntar. Novas pastas de módulo ou de cliente entram por emenda.
+
+## Fluxo Obrigatório de Alteração
+
+1. Interpretar a solicitação. Se for ambígua, PARAR (Princípio XI).
+2. Classificar o arquivo como GERAL ou de CLIENTE (Princípio II). Se for GERAL, obter confirmação
+   explícita com a lista de clientes afetados.
+3. Criar o backup e confirmá-lo (Princípio IV).
+4. Alterar somente o escopo solicitado (Princípios I e V).
+5. Validar: carregar, executar com dados de teste e comparar com o backup (Princípios VI e VII).
+6. Registrar a alteração no changelog (Princípio VIII).
+7. Entregar para revisão, sem envio (Princípio XII).
+
+Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário.
+
+## Governance
+
+- Esta constituição prevalece sobre qualquer outra prática ou instrução do agente neste projeto.
+- Emendas DEVEM ser propostas por escrito e aprovadas explicitamente pelo usuário antes de
+  serem gravadas. Cada emenda DEVE atualizar a linha de versão e o Sync Impact Report.
+- Política de versionamento (semântico):
+  - MAJOR: remoção ou redefinição incompatível de princípio (ex.: permitir transferência de
+    conexões entre relatórios).
+  - MINOR: novo princípio ou seção, ou expansão material de regra existente.
+  - PATCH: esclarecimentos, correções de texto ou ajustes não semânticos.
+- Revisão de conformidade: antes de cada entrega, o agente DEVE verificar e informar:
+  backup criado e confirmado; classificação GERAL/CLIENTE registrada; changelog gravado;
+  validação aprovada sem divergência não explicada. Qualquer item não conforme BLOQUEIA a entrega.
+
+**Version**: 1.4.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-22

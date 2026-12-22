@@ -1,0 +1,94 @@
+﻿SORT[0] campo={lancamentos.conta_contabil_id} dir=0
+GROUP[0] campo={lancamentos.conta_contabil_id}
+SELECAO registros: [] grupos: []
+SECAO TSection6 area=1 altura=0 suprimir=True
+  paginaAntes=False paginaDepois=False
+SECAO PageHeaderSection2 area=2 altura=2001 suprimir=False
+  paginaAntes=False paginaDepois=False
+  OBJ Line1 kind=3 L=75 T=1808 W=11025 H=0 supr=False halign=0
+  OBJ Titulo2 kind=1 L=75 T=918 W=9615 H=214 supr=False halign=0
+  OBJ Text9 kind=2 L=9792 T=1044 W=1308 H=226 supr=False halign=2
+  OBJ Titulo1 kind=1 L=2040 T=904 W=5082 H=214 supr=False halign=0
+  OBJ Text4 kind=2 L=7185 T=1044 W=2505 H=226 supr=False halign=3
+  OBJ Text8 kind=2 L=9792 T=705 W=1308 H=226 supr=False halign=2
+  OBJ Text3 kind=2 L=7185 T=705 W=2505 H=226 supr=False halign=3
+  OBJ Empresa2 kind=1 L=75 T=366 W=9615 H=302 supr=False halign=0
+  OBJ Text7 kind=2 L=9792 T=366 W=1308 H=226 supr=False halign=2
+  OBJ Text5 kind=2 L=7185 T=366 W=2505 H=226 supr=False halign=3
+  OBJ Empresa1 kind=1 L=2040 T=366 W=5082 H=302 supr=False halign=0
+  OBJ Logotipo1 kind=9 L=300 T=184 W=1440 H=1440 supr=False halign=0
+SECAO TSection1 area=2 altura=654 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Filtro1 kind=1 L=75 T=340 W=11025 H=214 supr=False halign=0
+  OBJ Text6 kind=2 L=75 T=57 W=5433 H=226 supr=False halign=1
+SECAO PageHeaderSection1 area=2 altura=226 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Text20 kind=2 L=75 T=0 W=384 H=226 supr=False halign=1
+  OBJ Text21 kind=2 L=459 T=0 W=561 H=226 supr=False halign=1
+  OBJ Text22 kind=2 L=1020 T=0 W=969 H=226 supr=False halign=1
+  OBJ Text24 kind=2 L=4692 T=0 W=816 H=226 supr=False halign=1
+  OBJ Text25 kind=2 L=6936 T=0 W=867 H=226 supr=False halign=3
+  OBJ Text27 kind=2 L=10149 T=0 W=951 H=226 supr=False halign=3
+  OBJ Text17 kind=2 L=5508 T=0 W=867 H=226 supr=False halign=1
+  OBJ Text28 kind=2 L=6375 T=0 W=561 H=226 supr=False halign=2
+  OBJ Text14 kind=2 L=7803 T=0 W=714 H=226 supr=False halign=3
+  OBJ Text26 kind=2 L=8509 T=0 W=824 H=226 supr=False halign=3
+  OBJ Text29 kind=2 L=9333 T=0 W=765 H=226 supr=False halign=3
+  OBJ Text12 kind=2 L=2040 T=0 W=2601 H=226 supr=False halign=1
+SECAO PageHeaderSection3 area=2 altura=1087 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Line3 kind=3 L=75 T=570 W=11025 H=0 supr=False halign=0
+  OBJ Line4 kind=3 L=75 T=969 W=11025 H=0 supr=False halign=0
+  OBJ Text2 kind=2 L=10149 T=682 W=951 H=226 supr=False halign=3
+  OBJ Text15 kind=2 L=75 T=171 W=5433 H=226 supr=False halign=1
+  OBJ Text10 kind=2 L=459 T=682 W=4182 H=226 supr=False halign=1
+SECAO GroupHeaderSection1 area=3 altura=257 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Text1 kind=2 L=75 T=31 W=11025 H=226 supr=False halign=1
+SECAO TSection4 area=4 altura=226 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ TipoMovimentacao1 kind=1 L=6375 T=0 W=561 H=216 supr=False halign=2
+  OBJ datamovimentacao1 kind=1 L=5508 T=0 W=867 H=216 supr=False halign=1
+  OBJ titulosdocumento1 kind=1 L=1020 T=0 W=969 H=216 supr=False halign=1
+  OBJ titulosid1 kind=1 L=459 T=0 W=561 H=216 supr=False halign=1
+  OBJ empresaid1 kind=1 L=75 T=0 W=384 H=216 supr=False halign=1
+  OBJ titulosvalor1 kind=1 L=6936 T=0 W=867 H=226 supr=False halign=3
+  OBJ titulosjuros1 kind=1 L=7803 T=0 W=714 H=221 supr=False halign=3
+  OBJ titulosmulta1 kind=1 L=8517 T=0 W=816 H=221 supr=False halign=3
+  OBJ titulosdesconto1 kind=1 L=9333 T=0 W=765 H=221 supr=False halign=3
+  OBJ VlLiquido1 kind=1 L=10149 T=0 W=951 H=221 supr=False halign=3
+  OBJ Text13 kind=2 L=2040 T=0 W=2601 H=225 supr=False halign=1
+  OBJ dataemissao2 kind=1 L=4692 T=0 W=816 H=221 supr=False halign=0
+SECAO GroupFooterSection2 area=5 altura=383 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Text16 kind=2 L=4641 T=155 W=5457 H=226 supr=False halign=3
+  OBJ Line8 kind=3 L=5814 T=60 W=5286 H=0 supr=False halign=0
+  OBJ SomadeVlLiquido1 kind=1 L=10149 T=155 W=951 H=214 supr=False halign=3
+SECAO GroupFooterSection1 area=5 altura=244 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ SomadeVlLiquido2 kind=1 L=10149 T=0 W=951 H=214 supr=False halign=3
+  OBJ Text30 kind=2 L=459 T=0 W=5916 H=244 supr=False halign=1
+SECAO TSection3 area=7 altura=475 suprimir=False
+  paginaAntes=False paginaDepois=False
+  OBJ Line2 kind=3 L=75 T=113 W=11025 H=0 supr=False halign=0
+  OBJ Text11 kind=2 L=78 T=210 W=2775 H=226 supr=False halign=1
+SECAO ReportFooterSection1 area=8 altura=411 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Text18 kind=2 L=4641 T=157 W=5457 H=226 supr=False halign=3
+  OBJ Line6 kind=3 L=5999 T=57 W=5101 H=0 supr=False halign=0
+  OBJ SomadeVlLiquido4 kind=1 L=10149 T=157 W=951 H=230 supr=False halign=3
+SECAO TSection7 area=8 altura=402 suprimir=False
+  paginaAntes=False paginaDepois=False
+  CONDSEC (indisponivel: Falha na invocação do método porque [System.__ComObject] não contém um método denominado 'Item'.)
+  OBJ Text19 kind=2 L=4641 T=112 W=5457 H=226 supr=False halign=3
+  OBJ Line5 kind=3 L=4026 T=60 W=7074 H=0 supr=False halign=0
+  OBJ SomadeVlLiquido5 kind=1 L=10149 T=112 W=951 H=230 supr=False halign=3
+HASH antes=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC depois=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC inalterado=True

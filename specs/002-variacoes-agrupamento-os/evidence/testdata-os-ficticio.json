@@ -1,0 +1,2407 @@
+{
+ "schema": [
+  [
+   "id",
+   "I"
+  ],
+  [
+   "item_id",
+   "I"
+  ],
+  [
+   "empresa_id",
+   "I"
+  ],
+  [
+   "data_emissao",
+   "D"
+  ],
+  [
+   "observacao",
+   "S"
+  ],
+  [
+   "observacao_interna",
+   "S"
+  ],
+  [
+   "condicao_pagamento_id",
+   "I"
+  ],
+  [
+   "frete_id",
+   "I"
+  ],
+  [
+   "vendedor_id",
+   "I"
+  ],
+  [
+   "status",
+   "I"
+  ],
+  [
+   "status_aprovacao",
+   "I"
+  ],
+  [
+   "cliente_id",
+   "I"
+  ],
+  [
+   "contato",
+   "S"
+  ],
+  [
+   "data_faturamento",
+   "D"
+  ],
+  [
+   "data_lancamento",
+   "D"
+  ],
+  [
+   "operacao_fiscal_id",
+   "I"
+  ],
+  [
+   "moeda_id",
+   "I"
+  ],
+  [
+   "imposto",
+   "S"
+  ],
+  [
+   "municipio_prestacao_id",
+   "I"
+  ],
+  [
+   "situacao_id",
+   "I"
+  ],
+  [
+   "tipo_garantia_id",
+   "I"
+  ],
+  [
+   "tipo_garantia_descricao",
+   "S"
+  ],
+  [
+   "tipo_atendimento_id",
+   "I"
+  ],
+  [
+   "tipo_atendimento_descricao",
+   "S"
+  ],
+  [
+   "nome_produto",
+   "S"
+  ],
+  [
+   "quantidade_hora",
+   "D"
+  ],
+  [
+   "quantidade",
+   "N"
+  ],
+  [
+   "valor_unitario",
+   "N"
+  ],
+  [
+   "valor_total",
+   "N"
+  ],
+  [
+   "observacao_item",
+   "S"
+  ],
+  [
+   "observacao_interna_item",
+   "S"
+  ],
+  [
+   "tipo_item",
+   "I"
+  ],
+  [
+   "aliquota_ipi",
+   "N"
+  ],
+  [
+   "aliquota_icms",
+   "N"
+  ],
+  [
+   "dias_entrega",
+   "I"
+  ],
+  [
+   "produto_id",
+   "I"
+  ],
+  [
+   "produto_servico_id",
+   "I"
+  ],
+  [
+   "numero_item",
+   "I"
+  ],
+  [
+   "unidade_id",
+   "I"
+  ],
+  [
+   "descricao_detalhada_nfe",
+   "S"
+  ],
+  [
+   "aliquota_mva",
+   "N"
+  ],
+  [
+   "cst_icms",
+   "S"
+  ],
+  [
+   "percentual_comissao",
+   "N"
+  ],
+  [
+   "valor_comissao",
+   "N"
+  ],
+  [
+   "produto_nome",
+   "S"
+  ],
+  [
+   "produto_apelido",
+   "S"
+  ],
+  [
+   "cliente_razao_social",
+   "S"
+  ],
+  [
+   "cliente_fantasia",
+   "S"
+  ],
+  [
+   "empresa_razao_social",
+   "S"
+  ],
+  [
+   "empresa_fantasia",
+   "S"
+  ],
+  [
+   "empresa_telefone",
+   "S"
+  ],
+  [
+   "empresa_email",
+   "S"
+  ],
+  [
+   "empresa_inscricao_municipal",
+   "S"
+  ],
+  [
+   "empresa_inscricao_estadual",
+   "S"
+  ],
+  [
+   "empresa_cpf_cnpj",
+   "S"
+  ],
+  [
+   "empresa_fax",
+   "S"
+  ],
+  [
+   "cliente_telefone",
+   "S"
+  ],
+  [
+   "cliente_email",
+   "S"
+  ],
+  [
+   "cliente_inscricao_municipal",
+   "S"
+  ],
+  [
+   "cliente_inscricao_estadual",
+   "S"
+  ],
+  [
+   "cliente_cpf_cnpj",
+   "S"
+  ],
+  [
+   "cliente_fax",
+   "S"
+  ],
+  [
+   "produto_peso_bruto",
+   "N"
+  ],
+  [
+   "produto_peso_liquido",
+   "N"
+  ],
+  [
+   "cliente_endereco_logradouro",
+   "S"
+  ],
+  [
+   "cliente_endereco_cep",
+   "S"
+  ],
+  [
+   "cliente_endereco_numero",
+   "S"
+  ],
+  [
+   "cliente_endereco_letra",
+   "S"
+  ],
+  [
+   "cliente_endereco_complemento",
+   "S"
+  ],
+  [
+   "cliente_endereco_caixa_postal",
+   "S"
+  ],
+  [
+   "cliente_bairro_nome",
+   "S"
+  ],
+  [
+   "cliente_municipio_nome",
+   "S"
+  ],
+  [
+   "cliente_estado_nome",
+   "S"
+  ],
+  [
+   "cliente_estado_uf",
+   "S"
+  ],
+  [
+   "tipo_endereco_cliente",
+   "I"
+  ],
+  [
+   "endereco_cliente_id",
+   "I"
+  ],
+  [
+   "excluido",
+   "B"
+  ],
+  [
+   "cliente_pais_nome",
+   "S"
+  ],
+  [
+   "cliente_rg",
+   "S"
+  ],
+  [
+   "cliente_rg_emissor",
+   "S"
+  ],
+  [
+   "cliente_rg_uf_emissor",
+   "S"
+  ],
+  [
+   "tipo_endereco",
+   "I"
+  ],
+  [
+   "empresa_endereco_cep",
+   "S"
+  ],
+  [
+   "empresa_endereco_numero",
+   "S"
+  ],
+  [
+   "empresa_endereco_letra",
+   "S"
+  ],
+  [
+   "data_entrega",
+   "D"
+  ],
+  [
+   "empresa_endereco_complemento",
+   "S"
+  ],
+  [
+   "nome",
+   "S"
+  ],
+  [
+   "empresa_municipio",
+   "S"
+  ],
+  [
+   "empresa_estado",
+   "S"
+  ],
+  [
+   "empresa_estado_uf",
+   "S"
+  ],
+  [
+   "empresa_pais",
+   "S"
+  ],
+  [
+   "empresa_endereco_logradouro",
+   "S"
+  ],
+  [
+   "grupo_estoque_id",
+   "I"
+  ],
+  [
+   "produtos_grupo_estoque_id",
+   "I"
+  ],
+  [
+   "produtos_grupo_estoque_nome",
+   "S"
+  ],
+  [
+   "produtos_familia_id",
+   "I"
+  ],
+  [
+   "empresa_grupo_id",
+   "I"
+  ],
+  [
+   "valor_icms",
+   "N"
+  ],
+  [
+   "valor_icms_st",
+   "N"
+  ],
+  [
+   "valor_pis",
+   "N"
+  ],
+  [
+   "valor_cofins",
+   "N"
+  ],
+  [
+   "valor_ipi",
+   "N"
+  ],
+  [
+   "base_calculo_icms",
+   "N"
+  ],
+  [
+   "base_calculo_icms_st",
+   "N"
+  ],
+  [
+   "aliquota_icms_st",
+   "N"
+  ],
+  [
+   "base_calculo_icms_diferencial",
+   "N"
+  ],
+  [
+   "valor_icms_diferencial",
+   "N"
+  ],
+  [
+   "valor_icms_diferencial_remetente",
+   "N"
+  ],
+  [
+   "valor_icms_diferencial_destino",
+   "N"
+  ],
+  [
+   "base_calculo_pis",
+   "N"
+  ],
+  [
+   "base_calculo_cofins",
+   "N"
+  ],
+  [
+   "percentual_reducao_icms",
+   "N"
+  ],
+  [
+   "percentual_reducao_icms_st",
+   "N"
+  ],
+  [
+   "valor_iss",
+   "N"
+  ],
+  [
+   "aliquota_iss",
+   "N"
+  ],
+  [
+   "aliquota_cbs",
+   "N"
+  ],
+  [
+   "cst_ibs_cbs",
+   "S"
+  ],
+  [
+   "codigo_tributario_ibs_cbs",
+   "S"
+  ],
+  [
+   "base_calculo_ibs_cbs",
+   "N"
+  ],
+  [
+   "codigo_credito_presumido_ibs",
+   "I"
+  ],
+  [
+   "codigo_credito_presumido_cbs",
+   "I"
+  ],
+  [
+   "pr_diferimento_ibs_cbs",
+   "N"
+  ],
+  [
+   "valor_diferimento_ibs_uf",
+   "N"
+  ],
+  [
+   "valor_diferimento_ibs_mun",
+   "N"
+  ],
+  [
+   "valor_diferimento_cbs",
+   "N"
+  ],
+  [
+   "pr_credito_presumido_ibs",
+   "N"
+  ],
+  [
+   "pr_credito_presumido_cbs",
+   "N"
+  ],
+  [
+   "valor_credito_presumido_ibs",
+   "N"
+  ],
+  [
+   "valor_credito_presumido_ibs_susp",
+   "N"
+  ],
+  [
+   "valor_credito_presumido_cbs",
+   "N"
+  ],
+  [
+   "valor_credito_presumido_cbs_susp",
+   "N"
+  ],
+  [
+   "aliquota_ibs_uf",
+   "N"
+  ],
+  [
+   "percentual_reducao_ibs_uf",
+   "N"
+  ],
+  [
+   "aliquota_efetiva_ibs_uf",
+   "N"
+  ],
+  [
+   "valor_ibs_uf",
+   "N"
+  ],
+  [
+   "base_calculo_ibs_uf",
+   "N"
+  ],
+  [
+   "aliquota_ibs_mun",
+   "N"
+  ],
+  [
+   "percentual_reducao_ibs_mun",
+   "N"
+  ],
+  [
+   "aliquota_efetiva_ibs_mun",
+   "N"
+  ],
+  [
+   "valor_ibs_mun",
+   "N"
+  ],
+  [
+   "base_calculo_ibs_mun",
+   "N"
+  ],
+  [
+   "percentual_reducao_cbs",
+   "N"
+  ],
+  [
+   "aliquota_efetiva_cbs",
+   "N"
+  ],
+  [
+   "valor_cbs",
+   "N"
+  ],
+  [
+   "base_calculo_cbs",
+   "N"
+  ],
+  [
+   "pessoa_id",
+   "I"
+  ],
+  [
+   "familia_id",
+   "I"
+  ],
+  [
+   "marca_id",
+   "I"
+  ],
+  [
+   "ncm",
+   "S"
+  ],
+  [
+   "pessoa_atividade_id",
+   "I"
+  ],
+  [
+   "marca_nome",
+   "S"
+  ],
+  [
+   "familia_nome",
+   "S"
+  ],
+  [
+   "cliente_uf_id",
+   "I"
+  ],
+  [
+   "cliente_municipio_id",
+   "I"
+  ],
+  [
+   "tipo_sped_id",
+   "S"
+  ],
+  [
+   "produto_preco_venda",
+   "N"
+  ],
+  [
+   "tipo_sped_nome",
+   "S"
+  ],
+  [
+   "condicao_pagamento_nome",
+   "S"
+  ],
+  [
+   "valor_unitario_desconto",
+   "N"
+  ],
+  [
+   "valor_desconto_rateio",
+   "N"
+  ],
+  [
+   "servico",
+   "I"
+  ],
+  [
+   "valor_desconto",
+   "N"
+  ],
+  [
+   "valor_acrescimo",
+   "N"
+  ],
+  [
+   "vendedor_razao_social",
+   "S"
+  ],
+  [
+   "vendedor_fantasia",
+   "S"
+  ],
+  [
+   "custo_item",
+   "N"
+  ],
+  [
+   "valor_total_geral",
+   "N"
+  ],
+  [
+   "codigo_similaridade",
+   "S"
+  ],
+  [
+   "fornecedor_id",
+   "I"
+  ],
+  [
+   "razao_social",
+   "S"
+  ],
+  [
+   "unidade_nome",
+   "S"
+  ],
+  [
+   "produto_localizacao",
+   "S"
+  ],
+  [
+   "produto_localizacao_empresa_id",
+   "I"
+  ],
+  [
+   "valor_desconto_digitado",
+   "N"
+  ],
+  [
+   "contato_nome",
+   "S"
+  ],
+  [
+   "contato_telefone",
+   "S"
+  ],
+  [
+   "contato_email",
+   "S"
+  ],
+  [
+   "contato_tipo",
+   "I"
+  ],
+  [
+   "contato_id",
+   "I"
+  ],
+  [
+   "cargo_id",
+   "I"
+  ],
+  [
+   "nome_cargo",
+   "S"
+  ],
+  [
+   "data_validade_orcamento",
+   "D"
+  ],
+  [
+   "equipamento_id",
+   "I"
+  ],
+  [
+   "equipamento_nome",
+   "S"
+  ],
+  [
+   "equipamento_horimetro",
+   "S"
+  ],
+  [
+   "equipamento_serie",
+   "S"
+  ],
+  [
+   "aprovado",
+   "I"
+  ],
+  [
+   "outros_valores",
+   "N"
+  ],
+  [
+   "valor_frete",
+   "N"
+  ],
+  [
+   "valor_custo_medio",
+   "N"
+  ],
+  [
+   "valor_margem_contribuicao",
+   "N"
+  ],
+  [
+   "id_origem_dados",
+   "I"
+  ],
+  [
+   "origem_dados",
+   "I"
+  ],
+  [
+   "tipo_ordem_servico_id",
+   "I"
+  ],
+  [
+   "tipo_ordem_servico_nome",
+   "S"
+  ],
+  [
+   "tipo_id",
+   "I"
+  ],
+  [
+   "nome_tipo_ordem",
+   "S"
+  ],
+  [
+   "veiculo_km_atual",
+   "I"
+  ],
+  [
+   "veiculo_id",
+   "I"
+  ],
+  [
+   "veiculo_motorista_nome",
+   "S"
+  ],
+  [
+   "veiculo_diagnostico",
+   "S"
+  ],
+  [
+   "veiculo_observacoes",
+   "S"
+  ],
+  [
+   "reboque_placa",
+   "S"
+  ],
+  [
+   "veiculo_defeitos_apontados",
+   "S"
+  ],
+  [
+   "veiculo_placa",
+   "S"
+  ],
+  [
+   "veiculo_ano_fabricacao",
+   "I"
+  ],
+  [
+   "veiculo_ano_modelo",
+   "I"
+  ],
+  [
+   "veiculo_cor",
+   "S"
+  ],
+  [
+   "veiculo_combustivel",
+   "I"
+  ],
+  [
+   "veiculo_nome",
+   "S"
+  ],
+  [
+   "veiculo_modelo",
+   "S"
+  ],
+  [
+   "veiculo_montadora",
+   "S"
+  ],
+  [
+   "equipamento_data_instalacao",
+   "D"
+  ],
+  [
+   "equipamento_horimetro_hum",
+   "S"
+  ],
+  [
+   "equipamento_horimetro_dois",
+   "S"
+  ],
+  [
+   "equipamento_horimetro_tres",
+   "S"
+  ],
+  [
+   "equipamento_box",
+   "S"
+  ],
+  [
+   "equipamento_documento",
+   "S"
+  ],
+  [
+   "equipamento_defeito",
+   "S"
+  ],
+  [
+   "equipamento_solucao",
+   "S"
+  ],
+  [
+   "equipamento_problema_constatado",
+   "S"
+  ],
+  [
+   "equipamento_problema_informado",
+   "S"
+  ],
+  [
+   "equipamento_numero_nota",
+   "S"
+  ],
+  [
+   "equipamento_os_acessorios",
+   "S"
+  ],
+  [
+   "equipamento_marca",
+   "S"
+  ],
+  [
+   "equipamento_os_numero_serie",
+   "S"
+  ],
+  [
+   "equipamento_os_marca",
+   "S"
+  ],
+  [
+   "equipamento_os_modelo",
+   "S"
+  ],
+  [
+   "equipamento_os_observacoes",
+   "S"
+  ],
+  [
+   "equipamento_os_pendencia",
+   "S"
+  ],
+  [
+   "equipamento_os_modelo_pessoa_id",
+   "I"
+  ],
+  [
+   "equipamento_os_modelo_pessoa_nome",
+   "S"
+  ],
+  [
+   "equipamento_marca_nome",
+   "S"
+  ],
+  [
+   "equipamento_marca_id",
+   "I"
+  ],
+  [
+   "equipamento_identificacao",
+   "S"
+  ],
+  [
+   "equipamento_modelo",
+   "S"
+  ],
+  [
+   "contato_observacao",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_id",
+   "I"
+  ],
+  [
+   "responsavel_tecnico_fantasia",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_razao_social",
+   "S"
+  ],
+  [
+   "tecnico_responsavel_item_id",
+   "I"
+  ],
+  [
+   "tecnico_responsavel_item_fantasia",
+   "S"
+  ],
+  [
+   "tecnico_responsavel_item_razao_social",
+   "S"
+  ],
+  [
+   "cliente_telefone_adicional",
+   "S"
+  ],
+  [
+   "cliente_telefone_extra",
+   "S"
+  ],
+  [
+   "produto_codigo_barras",
+   "S"
+  ],
+  [
+   "produto_referencia_fabricante",
+   "S"
+  ],
+  [
+   "data_cadastro",
+   "D"
+  ],
+  [
+   "empresa_telefone_adicional",
+   "S"
+  ],
+  [
+   "empresa_telefone_extra",
+   "S"
+  ],
+  [
+   "categoria_id",
+   "I"
+  ],
+  [
+   "categoria_nome",
+   "S"
+  ],
+  [
+   "tipo_categoria_id",
+   "I"
+  ],
+  [
+   "tipo_nome",
+   "S"
+  ],
+  [
+   "status_lancamento_id",
+   "I"
+  ],
+  [
+   "status_lancamento_nome",
+   "S"
+  ],
+  [
+   "hora_lancamento",
+   "D"
+  ],
+  [
+   "cliente_digitado",
+   "S"
+  ],
+  [
+   "cidade_digitada",
+   "S"
+  ],
+  [
+   "placa_veiculo",
+   "S"
+  ],
+  [
+   "descricao_veiculo",
+   "S"
+  ],
+  [
+   "km_atual",
+   "I"
+  ],
+  [
+   "numero_sequencia",
+   "I"
+  ],
+  [
+   "estabelecimento_faturamento_id",
+   "I"
+  ],
+  [
+   "estabelecimento_faturamento_razao_social",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_fantasia",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_cpf_cnpj",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_telefone",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_telefone_adicional",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_telefone_extra",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_logradouro",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_cep",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_numero",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_letra",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_complemento",
+   "S"
+  ],
+  [
+   "empresa_faturamento_endereco_caixa_postal",
+   "S"
+  ],
+  [
+   "empresa_faturamento_bairro_nome",
+   "S"
+  ],
+  [
+   "empresa_faturamento_municipio_nome",
+   "S"
+  ],
+  [
+   "empresa_faturamento_estado_nome",
+   "S"
+  ],
+  [
+   "empresa_faturamento_estado_uf",
+   "S"
+  ],
+  [
+   "tipo_endereco_empresa_faturamento",
+   "I"
+  ],
+  [
+   "endereco_empresa_faturamento_id",
+   "I"
+  ],
+  [
+   "empresa_faturamento_pais_nome",
+   "S"
+  ],
+  [
+   "transportador_razao_social",
+   "S"
+  ],
+  [
+   "transportador_id",
+   "I"
+  ],
+  [
+   "usuario_cadastro_id",
+   "I"
+  ],
+  [
+   "usuario_id",
+   "I"
+  ],
+  [
+   "usuario_cadastro_login",
+   "S"
+  ],
+  [
+   "usuario_atualizacao_id",
+   "I"
+  ],
+  [
+   "usuario_atualizacao_login",
+   "S"
+  ],
+  [
+   "estabelecimento_faturamento_inscricao_estadual",
+   "S"
+  ],
+  [
+   "base_calculo_ipi",
+   "N"
+  ],
+  [
+   "supervisor_id",
+   "I"
+  ],
+  [
+   "supervisor_nome",
+   "S"
+  ],
+  [
+   "solicitante_chamado_id",
+   "I"
+  ],
+  [
+   "solicitante_chamado_nome",
+   "S"
+  ],
+  [
+   "equipamento_produto_id",
+   "I"
+  ],
+  [
+   "equipamento_produto_nome",
+   "S"
+  ],
+  [
+   "equipamento_produto_apelido",
+   "S"
+  ],
+  [
+   "data_entrega_prevista",
+   "D"
+  ],
+  [
+   "email",
+   "S"
+  ],
+  [
+   "telefone",
+   "S"
+  ],
+  [
+   "prazo_condicional",
+   "S"
+  ],
+  [
+   "local_atendimento",
+   "S"
+  ],
+  [
+   "patrimonio",
+   "S"
+  ],
+  [
+   "etiqueta_servico",
+   "S"
+  ],
+  [
+   "prazo_garantia",
+   "S"
+  ],
+  [
+   "data_fabricacao",
+   "D"
+  ],
+  [
+   "garantia",
+   "I"
+  ],
+  [
+   "ano_modelo",
+   "I"
+  ],
+  [
+   "ano_fabricacao",
+   "I"
+  ],
+  [
+   "equipamento_pessoa_modelo_id",
+   "I"
+  ],
+  [
+   "equipamento_pessoa_marca_id",
+   "I"
+  ],
+  [
+   "equipamento_pessoa_marca_nome",
+   "S"
+  ],
+  [
+   "equipamento_pessoa_modelo_nome",
+   "S"
+  ],
+  [
+   "documento_origem",
+   "S"
+  ],
+  [
+   "produtos_categoria_nome",
+   "S"
+  ],
+  [
+   "equipamento_produtos_categoria_nome",
+   "S"
+  ],
+  [
+   "modalidade_atendimento_id",
+   "I"
+  ],
+  [
+   "problema_id",
+   "I"
+  ],
+  [
+   "defeito_id",
+   "I"
+  ],
+  [
+   "causa_problema_id",
+   "I"
+  ],
+  [
+   "modalidade_atendimento_descricao",
+   "S"
+  ],
+  [
+   "defeito_descricao",
+   "S"
+  ],
+  [
+   "problema_descricao",
+   "S"
+  ],
+  [
+   "causa_problema_descricao",
+   "S"
+  ],
+  [
+   "municipio_prestacao_nome",
+   "S"
+  ],
+  [
+   "situacao_ordem_servicos_nome",
+   "S"
+  ],
+  [
+   "crm_origem_id",
+   "I"
+  ],
+  [
+   "crm_origem_nome",
+   "S"
+  ],
+  [
+   "situacao_inicial_equipamento",
+   "S"
+  ],
+  [
+   "endereco_entrega_id",
+   "I"
+  ],
+  [
+   "endereco_entrega_cep",
+   "S"
+  ],
+  [
+   "endereco_entrega_numero",
+   "S"
+  ],
+  [
+   "endereco_entrega_letra",
+   "S"
+  ],
+  [
+   "endereco_entrega_logradouro",
+   "S"
+  ],
+  [
+   "endereco_entrega_complemento",
+   "S"
+  ],
+  [
+   "endereco_entrega_ponto_referencia",
+   "S"
+  ],
+  [
+   "endereco_entrega_tipo_endereco",
+   "I"
+  ],
+  [
+   "endereco_entrega_bairro",
+   "S"
+  ],
+  [
+   "endereco_entrega_municipio",
+   "S"
+  ],
+  [
+   "endereco_entrega_estado_uf",
+   "S"
+  ],
+  [
+   "situacao_item_id",
+   "I"
+  ],
+  [
+   "situacao_item_nome",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_item_id",
+   "I"
+  ],
+  [
+   "responsavel_tecnico_item_razao_social",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_nome",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_telefone",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_observacao",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_email",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_cpf_cnpj",
+   "S"
+  ],
+  [
+   "responsavel_tecnico_contato_cargo_nome",
+   "S"
+  ],
+  [
+   "codigo_identificacao_interno",
+   "S"
+  ],
+  [
+   "valor_hora",
+   "N"
+  ],
+  [
+   "equipamento_modelo_gerador",
+   "S"
+  ],
+  [
+   "equipamento_numero_serie_gerador",
+   "S"
+  ],
+  [
+   "equipamento_potencia",
+   "S"
+  ],
+  [
+   "equipamento_tensao",
+   "S"
+  ],
+  [
+   "equipamento_tamanho_carter",
+   "S"
+  ],
+  [
+   "equipamento_quadro_transferencia",
+   "S"
+  ],
+  [
+   "equipamento_quadro_comando",
+   "S"
+  ],
+  [
+   "equipamento_dimensoes_tanque",
+   "S"
+  ],
+  [
+   "equipamento_capacidade_tanque",
+   "S"
+  ],
+  [
+   "equipamento_tipo_tanque",
+   "S"
+  ],
+  [
+   "equipamento_produto_modelo_gerador",
+   "S"
+  ],
+  [
+   "equipamento_produto_numero_serie_gerador",
+   "S"
+  ],
+  [
+   "equipamento_produto_potencia",
+   "S"
+  ],
+  [
+   "equipamento_produto_tensao",
+   "S"
+  ],
+  [
+   "equipamento_produto_tamanho_carter",
+   "S"
+  ],
+  [
+   "equipamento_produto_quadro_transferencia",
+   "S"
+  ],
+  [
+   "equipamento_produto_quadro_comando",
+   "S"
+  ],
+  [
+   "equipamento_produto_dimensoes_tanque",
+   "S"
+  ],
+  [
+   "equipamento_produto_capacidade_tanque",
+   "S"
+  ],
+  [
+   "equipamento_produto_tipo_tanque",
+   "S"
+  ],
+  [
+   "valor_custo_ultima_compra",
+   "N"
+  ],
+  [
+   "equipamentos_ordem_servico_observacoes_internas",
+   "S"
+  ],
+  [
+   "contato_cliente_id",
+   "I"
+  ],
+  [
+   "contato_pessoa_id",
+   "I"
+  ],
+  [
+   "contato_cliente_nome",
+   "S"
+  ],
+  [
+   "contato_cliente_telefone",
+   "S"
+  ],
+  [
+   "lista_servico_id",
+   "I"
+  ],
+  [
+   "lista_servico_nome",
+   "S"
+  ],
+  [
+   "lista_servico_codigo",
+   "S"
+  ],
+  [
+   "lista_servico_codigo_nacional",
+   "S"
+  ],
+  [
+   "nr_documento",
+   "I"
+  ],
+  [
+   "tipo_documento",
+   "I"
+  ],
+  [
+   "finalidade_emissao",
+   "I"
+  ],
+  [
+   "tipo_emissao",
+   "I"
+  ],
+  [
+   "revisao_meses",
+   "I"
+  ],
+  [
+   "revisao_quilometragem",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_km_atual",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_km_ultima_troca_oleo",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_km_rodado",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_data_ultima_troca_oleo",
+   "D"
+  ],
+  [
+   "veiculo_manutencao_data_previsao_retorno",
+   "D"
+  ],
+  [
+   "revisao_nome",
+   "S"
+  ],
+  [
+   "codigo_importacao",
+   "S"
+  ],
+  [
+   "referencia_fabricante",
+   "S"
+  ],
+  [
+   "serie",
+   "S"
+  ],
+  [
+   "sub_serie",
+   "S"
+  ],
+  [
+   "especie_documento",
+   "S"
+  ],
+  [
+   "nr_documento_nfe",
+   "S"
+  ],
+  [
+   "documento",
+   "I"
+  ],
+  [
+   "data_saida",
+   "D"
+  ],
+  [
+   "chave_nfe",
+   "S"
+  ],
+  [
+   "valor_seguro",
+   "N"
+  ],
+  [
+   "sintegra_id",
+   "I"
+  ],
+  [
+   "atendente_id",
+   "I"
+  ],
+  [
+   "atendente_razao_social",
+   "S"
+  ],
+  [
+   "atendente_fantasia",
+   "S"
+  ],
+  [
+   "data_inicio",
+   "D"
+  ],
+  [
+   "data_fim",
+   "D"
+  ],
+  [
+   "telefone_contato",
+   "S"
+  ],
+  [
+   "data_atualizado",
+   "D"
+  ],
+  [
+   "serie_documento_id",
+   "I"
+  ],
+  [
+   "especie_volume",
+   "S"
+  ],
+  [
+   "marca_volume",
+   "S"
+  ],
+  [
+   "observacao_id",
+   "I"
+  ],
+  [
+   "pessoa_tipo_abordagem_id",
+   "I"
+  ],
+  [
+   "pessoa_tipo_abordagem_nome",
+   "S"
+  ],
+  [
+   "peso_bruto",
+   "N"
+  ],
+  [
+   "peso_liquido",
+   "N"
+  ],
+  [
+   "operacao",
+   "I"
+  ],
+  [
+   "lacres",
+   "S"
+  ],
+  [
+   "numeracao_volume",
+   "S"
+  ],
+  [
+   "quantidade_volume",
+   "I"
+  ],
+  [
+   "protocolo_nfe",
+   "S"
+  ],
+  [
+   "recibo_nfe",
+   "S"
+  ],
+  [
+   "status_nfe",
+   "S"
+  ],
+  [
+   "descricao_status_nfe",
+   "S"
+  ],
+  [
+   "usuario_autorizou_id",
+   "I"
+  ],
+  [
+   "chave_lancamento",
+   "I"
+  ],
+  [
+   "motivo_cancelamento_nfe",
+   "S"
+  ],
+  [
+   "custo_operacao",
+   "N"
+  ],
+  [
+   "unidade",
+   "S"
+  ],
+  [
+   "valor_total_com_rateio",
+   "N"
+  ],
+  [
+   "valor_total_bruto",
+   "N"
+  ],
+  [
+   "valor_acrescimo_item",
+   "N"
+  ],
+  [
+   "valor_desconto_item",
+   "N"
+  ],
+  [
+   "valor_acrescimo_rateio",
+   "N"
+  ],
+  [
+   "valor_frete_rateio",
+   "N"
+  ],
+  [
+   "valor_seguro_rateio",
+   "N"
+  ],
+  [
+   "percentual_desconto",
+   "N"
+  ],
+  [
+   "data_aprovacao",
+   "D"
+  ],
+  [
+   "fornecedor_razao_social",
+   "S"
+  ],
+  [
+   "vendedor_comissao_produto",
+   "N"
+  ],
+  [
+   "vendedor_comissao_servico",
+   "N"
+  ],
+  [
+   "pessoa_razao_social",
+   "S"
+  ],
+  [
+   "pessoa_fantasia",
+   "S"
+  ],
+  [
+   "aliquota_pis",
+   "N"
+  ],
+  [
+   "aliquota_cofins",
+   "N"
+  ],
+  [
+   "aliquota_irrf",
+   "N"
+  ],
+  [
+   "aliquota_inss",
+   "N"
+  ],
+  [
+   "aliquota_csll",
+   "N"
+  ],
+  [
+   "aliquota_ii",
+   "N"
+  ],
+  [
+   "valor_irrf",
+   "N"
+  ],
+  [
+   "base_calculo_irrf",
+   "N"
+  ],
+  [
+   "valor_inss",
+   "N"
+  ],
+  [
+   "base_calculo_inss",
+   "N"
+  ],
+  [
+   "valor_csll",
+   "N"
+  ],
+  [
+   "base_calculo_csll",
+   "N"
+  ],
+  [
+   "base_calculo_iss",
+   "N"
+  ],
+  [
+   "valor_ii",
+   "N"
+  ],
+  [
+   "base_calculo_ii",
+   "N"
+  ],
+  [
+   "preco_ultima_compra",
+   "N"
+  ],
+  [
+   "regiao_nome",
+   "S"
+  ],
+  [
+   "regiao_potencialeconomico",
+   "N"
+  ],
+  [
+   "regiao_id",
+   "I"
+  ],
+  [
+   "municipio_nome",
+   "S"
+  ],
+  [
+   "municipio_ibge",
+   "I"
+  ],
+  [
+   "estado_nome",
+   "S"
+  ],
+  [
+   "estado_uf",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_fipe_marca_id",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_fipe_modelo",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_fipe_marca_nome",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_placa",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_chassi",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_renavam",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_observacoes",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_avarias",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_defeitos",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_laudo",
+   "S"
+  ],
+  [
+   "veiculo_manutencao_ano",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_modelo",
+   "I"
+  ],
+  [
+   "veiculo_manutencao_cor",
+   "S"
+  ],
+  [
+   "valor_total_geral_produtos",
+   "N"
+  ],
+  [
+   "valor_total_geral_servicos",
+   "N"
+  ],
+  [
+   "valor_total_geral_desconto_itens",
+   "N"
+  ],
+  [
+   "valor_total_geral_desconto_produtos",
+   "N"
+  ],
+  [
+   "valor_total_geral_desconto_servicos",
+   "N"
+  ],
+  [
+   "valor_total_geral_desconto",
+   "N"
+  ],
+  [
+   "valor_total_geral_acrescimo_itens",
+   "N"
+  ],
+  [
+   "valor_total_geral_acrescimo_produtos",
+   "N"
+  ],
+  [
+   "valor_total_geral_acrescimo_servicos",
+   "N"
+  ],
+  [
+   "valor_total_geral_acrescimo",
+   "N"
+  ],
+  [
+   "valor_total_geral_bruto_produtos",
+   "N"
+  ],
+  [
+   "valor_total_geral_bruto_servicos",
+   "N"
+  ],
+  [
+   "custo_informado",
+   "N"
+  ],
+  [
+   "produto_margem_lucro",
+   "N"
+  ],
+  [
+   "nota_fiscal_documento",
+   "I"
+  ],
+  [
+   "nota_fiscal_data_emissao",
+   "D"
+  ],
+  [
+   "nota_fiscal_documento_nfe",
+   "S"
+  ],
+  [
+   "nota_fiscal_modalidade_serie",
+   "I"
+  ],
+  [
+   "tipo_atendimento_nome",
+   "S"
+  ],
+  [
+   "secao_id",
+   "I"
+  ],
+  [
+   "secao_nome",
+   "S"
+  ],
+  [
+   "departamento_id",
+   "I"
+  ],
+  [
+   "departamento_nome",
+   "S"
+  ],
+  [
+   "parcela_valor",
+   "N"
+  ],
+  [
+   "parcela_vencimento",
+   "D"
+  ],
+  [
+   "parcela_descricao",
+   "S"
+  ],
+  [
+   "parcela_numero_condicao",
+   "S"
+  ],
+  [
+   "parcela_numero_item",
+   "S"
+  ],
+  [
+   "parcela_condicao_pagamento_id",
+   "I"
+  ],
+  [
+   "parcela_condicao_pagamento_nome",
+   "S"
+  ],
+  [
+   "parcela_condicao_pagamento_abreviatura",
+   "S"
+  ]
+ ],
+ "linhas": [
+  {
+   "id": 101,
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "familia_id": 5,
+   "item_id": 1,
+   "produto_id": 11,
+   "produto_nome": "PRODUTO TESTE 11",
+   "quantidade": 2,
+   "valor_unitario": 100.0,
+   "valor_total": 200.0,
+   "valor_total_com_rateio": 200.0,
+   "valor_total_bruto": 200.0,
+   "custo_informado": 40.0,
+   "custo_item": 40.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0101",
+   "veiculo_nome": "MODELO 1",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-10 09:30",
+   "empresa_id": 2,
+   "status": 3,
+   "regiao_id": 2,
+   "marca_id": 12,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 101,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 3,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 52
+  },
+  {
+   "id": 101,
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "familia_id": 5,
+   "item_id": 2,
+   "produto_id": 12,
+   "produto_nome": "PRODUTO TESTE 12",
+   "quantidade": 1,
+   "valor_unitario": 50.0,
+   "valor_total": 50.0,
+   "valor_total_com_rateio": 50.0,
+   "valor_total_bruto": 50.0,
+   "custo_informado": 20.0,
+   "custo_item": 20.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0101",
+   "veiculo_nome": "MODELO 1",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-10 09:30",
+   "empresa_id": 2,
+   "status": 3,
+   "regiao_id": 2,
+   "marca_id": 12,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 101,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 3,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 52
+  },
+  {
+   "id": 102,
+   "cliente_id": 3,
+   "cliente_razao_social": "CLIENTE TESTE TRES",
+   "familia_id": 5,
+   "item_id": 1,
+   "produto_id": 11,
+   "produto_nome": "PRODUTO TESTE 11",
+   "quantidade": 1,
+   "valor_unitario": 200.0,
+   "valor_total": 200.0,
+   "valor_total_com_rateio": 200.0,
+   "valor_total_bruto": 200.0,
+   "custo_informado": 90.0,
+   "custo_item": 90.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0102",
+   "veiculo_nome": "MODELO 2",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-11 08:00",
+   "empresa_id": 1,
+   "status": 1,
+   "regiao_id": 1,
+   "marca_id": 10,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 100,
+   "vendedor_id": 1,
+   "revisao_nome": "REV 0",
+   "tipo_atendimento_id": 1,
+   "tipo_item": 0,
+   "condicao_pagamento_id": 1,
+   "fornecedor_id": 50
+  },
+  {
+   "id": 103,
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "familia_id": 5,
+   "item_id": 1,
+   "produto_id": 13,
+   "produto_nome": "PRODUTO TESTE 13",
+   "quantidade": 3,
+   "valor_unitario": 30.0,
+   "valor_total": 90.0,
+   "valor_total_com_rateio": 90.0,
+   "valor_total_bruto": 90.0,
+   "custo_informado": 10.0,
+   "custo_item": 10.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0103",
+   "veiculo_nome": "MODELO 3",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-10 15:45",
+   "empresa_id": 2,
+   "status": 2,
+   "regiao_id": 2,
+   "marca_id": 11,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 101,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 2,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 51
+  },
+  {
+   "id": 104,
+   "cliente_id": 3,
+   "cliente_razao_social": "CLIENTE TESTE TRES",
+   "familia_id": 5,
+   "item_id": 1,
+   "produto_id": 12,
+   "produto_nome": "PRODUTO TESTE 12",
+   "quantidade": 2,
+   "valor_unitario": 60.0,
+   "valor_total": 120.0,
+   "valor_total_com_rateio": 120.0,
+   "valor_total_bruto": 120.0,
+   "custo_informado": 25.0,
+   "custo_item": 25.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0104",
+   "veiculo_nome": "MODELO 4",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-11 10:00",
+   "empresa_id": 1,
+   "status": 3,
+   "regiao_id": 1,
+   "marca_id": 12,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 100,
+   "vendedor_id": 1,
+   "revisao_nome": "REV 0",
+   "tipo_atendimento_id": 3,
+   "tipo_item": 0,
+   "condicao_pagamento_id": 1,
+   "fornecedor_id": 52
+  },
+  {
+   "id": 105,
+   "cliente_id": 9,
+   "cliente_razao_social": "CLIENTE TESTE NOVE",
+   "familia_id": 0,
+   "item_id": 1,
+   "produto_id": 11,
+   "produto_nome": "PRODUTO TESTE 11",
+   "quantidade": 1,
+   "valor_unitario": 80.0,
+   "valor_total": 80.0,
+   "valor_total_com_rateio": 80.0,
+   "valor_total_bruto": 80.0,
+   "custo_informado": 30.0,
+   "custo_item": 30.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0105",
+   "veiculo_nome": "MODELO 0",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-12 07:00",
+   "empresa_id": 2,
+   "status": 1,
+   "regiao_id": 2,
+   "marca_id": 10,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 100,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 1,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 50
+  },
+  {
+   "id": 105,
+   "cliente_id": 9,
+   "cliente_razao_social": "CLIENTE TESTE NOVE",
+   "familia_id": 5,
+   "item_id": 2,
+   "produto_id": 12,
+   "produto_nome": "PRODUTO TESTE 12",
+   "quantidade": 1,
+   "valor_unitario": 70.0,
+   "valor_total": 70.0,
+   "valor_total_com_rateio": 70.0,
+   "valor_total_bruto": 70.0,
+   "custo_informado": 30.0,
+   "custo_item": 30.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0105",
+   "veiculo_nome": "MODELO 0",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-12 07:00",
+   "empresa_id": 2,
+   "status": 1,
+   "regiao_id": 2,
+   "marca_id": 10,
+   "cliente_uf_id": 2,
+   "cliente_municipio_id": 100,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 1,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 50
+  },
+  {
+   "id": 106,
+   "cliente_id": 4,
+   "cliente_razao_social": "CLIENTE TESTE QUATRO",
+   "familia_id": 5,
+   "item_id": 1,
+   "produto_id": 11,
+   "produto_nome": "PRODUTO TESTE 11",
+   "quantidade": 1,
+   "valor_unitario": 999.0,
+   "valor_total": 999.0,
+   "valor_total_com_rateio": 999.0,
+   "valor_total_bruto": 999.0,
+   "custo_informado": 1.0,
+   "custo_item": 1.0,
+   "aprovado": 0,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0106",
+   "veiculo_nome": "MODELO 1",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-10 08:00",
+   "empresa_id": 1,
+   "status": 2,
+   "regiao_id": 1,
+   "marca_id": 11,
+   "cliente_uf_id": 1,
+   "cliente_municipio_id": 101,
+   "vendedor_id": 1,
+   "revisao_nome": "REV 0",
+   "tipo_atendimento_id": 2,
+   "tipo_item": 0,
+   "condicao_pagamento_id": 1,
+   "fornecedor_id": 51
+  },
+  {
+   "id": 107,
+   "cliente_id": 2,
+   "cliente_razao_social": "CLIENTE TESTE DOIS",
+   "familia_id": 0,
+   "item_id": 1,
+   "produto_id": 11,
+   "produto_nome": "PRODUTO TESTE 11",
+   "quantidade": 1,
+   "valor_unitario": 500.0,
+   "valor_total": 500.0,
+   "valor_total_com_rateio": 500.0,
+   "valor_total_bruto": 500.0,
+   "custo_informado": 100.0,
+   "custo_item": 100.0,
+   "aprovado": 1,
+   "servico": 1,
+   "valor_desconto": 0.0,
+   "valor_desconto_rateio": 0,
+   "veiculo_placa": "TST0107",
+   "veiculo_nome": "MODELO 2",
+   "veiculo_ano_fabricacao": 2020,
+   "veiculo_ano_modelo": 2021,
+   "data_emissao": "2026-12-10 08:00",
+   "empresa_id": 2,
+   "status": 3,
+   "regiao_id": 2,
+   "marca_id": 12,
+   "cliente_uf_id": 1,
+   "cliente_municipio_id": 102,
+   "vendedor_id": 2,
+   "revisao_nome": "REV 1",
+   "tipo_atendimento_id": 3,
+   "tipo_item": 1,
+   "condicao_pagamento_id": 2,
+   "fornecedor_id": 52
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+﻿PAPEL orientacao=Portrait tamanho=PaperA4 larguraPagina=11187 alturaPagina=16120
+MARGENS esq=360 dir=360 topo=360 base=360
+FORMATO TSection4|VlLiquido1 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+FORMATO TSection4|dataemissao2 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+FORMATO GroupFooterSection2|SomadeVlLiquido1 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+FORMATO GroupFooterSection1|SomadeVlLiquido2 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+FORMATO ReportFooterSection1|SomadeVlLiquido4 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+FORMATO TSection7|SomadeVlLiquido5 erro: A propriedade 'EnableUseThousandsSeparator' não foi encontrada neste objeto. Verifique se a propriedade existe.
+HASH antes=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC depois=0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC inalterado=True

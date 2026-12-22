@@ -1,0 +1,22 @@
+﻿GRUPO1: {documento.id} -> {documento.data_emissao} (para cada dia); ordem crescente
+ORDENACAO_GRUPO: campo={documento.data_emissao} direcao=0 (0=crescente)
+FORMULA TotalMargemPercentual: 8 ocorrencia(s) de {documento.id} -> {documento.data_emissao}, "daily"
+FORMULA TotalMargemPorcentagemGeral: 5 ocorrencia(s) de {documento.id} -> {documento.data_emissao}, "daily"
+RESUMO[0]: Sum ({documento.quantidade}, {documento.data_emissao}, "daily")
+RESUMO[1]: Sum ({@CustoTotalUnitario}, {documento.data_emissao}, "daily")
+RESUMO[2]: Sum ({@VVB}, {documento.data_emissao}, "daily")
+RESUMO[3]: Sum ({@DescontoItem}, {documento.data_emissao}, "daily")
+RESUMO[4]: Sum ({documento.valor_desconto}, {documento.data_emissao}, "daily")
+RESUMO[5]: Sum ({@MargemValorUnitario}, {documento.data_emissao}, "daily")
+RESUMO[6]: Sum ({@VVT}, {documento.data_emissao}, "daily")
+RESUMO[7]: Sum ({@VVB})
+RESUMO[8]: Sum ({documento.valor_desconto})
+RESUMO[9]: Sum ({documento.valor_desconto_rateio})
+RESUMO[10]: Sum ({@VVT})
+RESUMO[11]: DistinctCount ({documento.id})
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: TicketMedioVendaOS
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: TicketMedioLucroOS
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: FaltaM8_codigo_importacao
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: FaltaM8_valor_desconto_item
+HASH_ORIGEM: antes=47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A depois=47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A inalterado=True
+SAIDA: C:/Users/conta/MEUS PROJETOS/Relatórios Crystal/RELATÓRIOS/OrdemServicoDocumento_DataEmissao.rpt sha256=96BB5023E5D48196D12E186E029AE67F0EAE1D4C2E6BA1F309671FFDB3C3E609

@@ -1,0 +1,375 @@
+{
+ "unidade": "twips relativos a margem (360); px*15-360",
+ "escala": "1:1 (A4 retrato, margem 360, area 11186)",
+ "elementos": {
+  "Logotipo1": {
+   "grupo": "Cabecalho (so pagina 1)",
+   "elemento": "Logotipo (imagem 500x500 JPEG, so na pagina 1)",
+   "left": 242,
+   "top": 185,
+   "width": 1438,
+   "height": 1435,
+   "pages": "1"
+  },
+  "Titulo1": {
+   "grupo": "Cabecalho",
+   "elemento": "Titulo (pag. 1, ao lado do logotipo), negrito 8 pt, alinhado a esquerda",
+   "left": 1995,
+   "top": 904,
+   "width": 6363
+  },
+  "Titulo2": {
+   "grupo": "Cabecalho",
+   "elemento": "Titulo (paginas 2-10, sem logotipo)",
+   "left": 60,
+   "top": 904,
+   "width": 8298
+  },
+  "Empresa1": {
+   "grupo": "Cabecalho",
+   "elemento": "Nome da empresa (pag. 1), negrito 8 pt",
+   "left": 1798,
+   "top": 393,
+   "width": 6560
+  },
+  "Empresa2": {
+   "grupo": "Cabecalho",
+   "elemento": "Nome da empresa (paginas 2-10)",
+   "left": 60,
+   "top": 393,
+   "width": 8298
+  },
+  "Text5": {
+   "grupo": "Cabecalho",
+   "elemento": "Rotulo \"Pagina:\" (8 pt, alinhado a DIREITA)",
+   "left": 7996,
+   "top": 393,
+   "width": 1674,
+   "align": "direita"
+  },
+  "Text3": {
+   "grupo": "Cabecalho",
+   "elemento": "Rotulo \"Data Inicial:\" (8 pt, alinhado a DIREITA)",
+   "left": 7996,
+   "top": 705,
+   "width": 1674,
+   "align": "direita"
+  },
+  "Text4": {
+   "grupo": "Cabecalho",
+   "elemento": "Rotulo \"Data Final:\" (8 pt, alinhado a DIREITA)",
+   "left": 7996,
+   "top": 1044,
+   "width": 1674,
+   "align": "direita"
+  },
+  "Text7": {
+   "grupo": "Cabecalho",
+   "elemento": "Valor Pagina N de M (8 pt, CENTRALIZADO em ~10440.0)",
+   "left": 9930,
+   "top": 393,
+   "width": 1011,
+   "align": "centro"
+  },
+  "Text8": {
+   "grupo": "Cabecalho",
+   "elemento": "Valor {@DataInicio} (8 pt, CENTRALIZADO em ~10440.0)",
+   "left": 9930,
+   "top": 705,
+   "width": 1011,
+   "align": "centro"
+  },
+  "Text9": {
+   "grupo": "Cabecalho",
+   "elemento": "Valor {@DataFim} (8 pt, CENTRALIZADO em ~10440.0)",
+   "left": 9930,
+   "top": 1044,
+   "width": 1011,
+   "align": "centro"
+  },
+  "Line1": {
+   "grupo": "Cabecalho",
+   "elemento": "Linha horizontal grossa sob o cabecalho (retangulo preto 1,28 px ~ 1 pt)",
+   "left": 60,
+   "top": 1808,
+   "width": 11126
+  },
+  "FaixaCinza": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Faixa de fundo cinza E8E8E8 (nova)",
+   "left": 0,
+   "width": 11186,
+   "top_page": 1999,
+   "height": 331,
+   "fill": "E8E8E8"
+  },
+  "Text20": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Emp\" (negrito 8 pt)",
+   "top": 54,
+   "left": 58,
+   "width": 388
+  },
+  "Text14": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Documento\" (negrito 8 pt)",
+   "top": 54,
+   "left": 446,
+   "width": 874
+  },
+  "Text29": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Pessoa (historico)\" (negrito 8 pt)",
+   "top": 54,
+   "left": 1980,
+   "width": 3789
+  },
+  "Text2": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Data\" (negrito 8 pt)",
+   "top": 54,
+   "left": 5995,
+   "width": 855
+  },
+  "Text12": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Valor Entrada\" (negrito 8 pt)",
+   "top": 54,
+   "left": 6980,
+   "width": 1425
+  },
+  "Text25": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Valor Saida\" (negrito 8 pt)",
+   "top": 54,
+   "left": 8357,
+   "width": 1368
+  },
+  "Text28": {
+   "grupo": "Titulos de coluna",
+   "elemento": "Titulo \"Saldo Acumulado\" (negrito 8 pt)",
+   "top": 54,
+   "left": 10150,
+   "width": 1011
+  },
+  "Box1": {
+   "grupo": "Cabecalho da conta",
+   "elemento": "Caixa (borda 0,64 px) ao redor da linha Conta + SALDO INICIAL",
+   "left": 67,
+   "width": 11088,
+   "height": 473,
+   "top_page": 2455
+  },
+  "Text18": {
+   "grupo": "Cabecalho da conta",
+   "elemento": "Conta : 2 - CAIXA (negrito 10 pt, esquerda)",
+   "left": 238,
+   "width": 7179,
+   "top_page": 2571
+  },
+  "Text24": {
+   "grupo": "Cabecalho da conta",
+   "elemento": "Rotulo SALDO INICIAL : (negrito 9 pt)",
+   "left": 7918,
+   "width": 1512,
+   "font_pt": 9,
+   "bold": true,
+   "top_page": 2566
+  },
+  "ValorSaldoAnterior1": {
+   "grupo": "Cabecalho da conta",
+   "elemento": "Valor do saldo inicial (negrito 11 pt, direita)",
+   "left": 9805,
+   "width": 1242,
+   "font_pt": 11,
+   "bold": true,
+   "top_page": 2595
+  },
+  "empresaid1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Emp (8 pt)",
+   "left": 122,
+   "width": 326,
+   "font_pt": 8
+  },
+  "documento1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Documento (8 pt, texto cortado/clipado na caixa)",
+   "left": 449,
+   "width": 874,
+   "font_pt": 8
+  },
+  "TipoTitulo1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Tipo do titulo CR/CP/EV (CENTRALIZADO em 1650.8)",
+   "left": 1449,
+   "width": 403,
+   "font_pt": 8,
+   "align": "centro"
+  },
+  "PessoaCodigo": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Codigo da pessoa (8 pt, esquerda)",
+   "left": 2045,
+   "width": 800,
+   "font_pt": 8
+  },
+  "historico1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Nome da pessoa (8 pt, texto cortado na caixa)",
+   "left": 2880,
+   "width": 3002,
+   "font_pt": 8
+  },
+  "datamovimentacao1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Data (8 pt, CENTRALIZADA)",
+   "left": 5995,
+   "width": 855,
+   "font_pt": 8,
+   "align": "centro"
+  },
+  "ValorCredito1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Valor Entrada (8 pt, DIREITA)",
+   "left": 6980,
+   "width": 1425,
+   "font_pt": 8,
+   "align": "direita"
+  },
+  "ValorDebito1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Valor Saida (8 pt, DIREITA)",
+   "left": 8357,
+   "width": 1368,
+   "font_pt": 8,
+   "align": "direita"
+  },
+  "ValorSaldoAtual1": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Saldo Acumulado (9 pt!, DIREITA)",
+   "left": 10150,
+   "width": 1011,
+   "font_pt": 9,
+   "align": "direita"
+  },
+  "LinhaDetalhe": {
+   "grupo": "Linha de detalhe",
+   "elemento": "Altura da linha = 16,00 px (passo constante) e linha pontilhada inferior (0,5 px; tracejado 0,5/0,5), de borda a borda",
+   "section_height": 240,
+   "dotted_line": {
+    "left": 62,
+    "width": 11126,
+    "dash": "0.5/0.5 px"
+   }
+  },
+  "SubtotalRotulo": {
+   "grupo": "Subtotal do dia",
+   "elemento": "Rotulo \"Subtotal [dd/mm/aaaa]:\" (negrito 9 pt)",
+   "left": 4678,
+   "width": 1950,
+   "font_pt": 9,
+   "bold": true
+  },
+  "SomadeValorCredito4": {
+   "grupo": "Subtotal do dia",
+   "elemento": "Subtotal Entrada (negrito 9 pt, DIREITA)",
+   "left": 6975,
+   "width": 1425,
+   "font_pt": 9,
+   "bold": true,
+   "align": "direita"
+  },
+  "SomadeValorDebito4": {
+   "grupo": "Subtotal do dia",
+   "elemento": "Subtotal Saida (negrito 9 pt, DIREITA)",
+   "left": 8352,
+   "width": 1368,
+   "font_pt": 9,
+   "bold": true,
+   "align": "direita"
+  },
+  "ValorSaldoTotal4": {
+   "grupo": "Subtotal do dia",
+   "elemento": "Saldo acumulado do subtotal (negrito 9 pt, DIREITA)",
+   "left": 10149,
+   "width": 1011,
+   "font_pt": 9,
+   "bold": true,
+   "align": "direita"
+  },
+  "LinhaSubtotal": {
+   "grupo": "Subtotal do dia",
+   "elemento": "Linha tracejada sob o subtotal (0,5 px; tracejado 3/1 px), do rotulo ate a borda",
+   "dotted_line": {
+    "left": 4637,
+    "width": 6552,
+    "dash": "3/1 px"
+   },
+   "section_height": 360
+  },
+  "SaldoFinalRotulo": {
+   "grupo": "Rodape da conta",
+   "elemento": "Rotulo \"SALDO FINAL :\" (negrito 9 pt)",
+   "left": 5614,
+   "width": 1296,
+   "font_pt": 9,
+   "bold": true,
+   "align": "direita"
+  },
+  "SomadeValorCredito1": {
+   "grupo": "Rodape da conta",
+   "elemento": "Total Entradas da conta (negrito 10 pt, DIREITA)",
+   "left": 6974,
+   "width": 1425,
+   "font_pt": 10,
+   "bold": true,
+   "align": "direita"
+  },
+  "SomadeValorDebito1": {
+   "grupo": "Rodape da conta",
+   "elemento": "Total Saidas da conta (negrito 10 pt, DIREITA)",
+   "left": 8351,
+   "width": 1368,
+   "font_pt": 10,
+   "bold": true,
+   "align": "direita"
+  },
+  "ValorSaldoTotal1": {
+   "grupo": "Rodape da conta",
+   "elemento": "Saldo final da conta (negrito 11 pt, DIREITA)",
+   "left": 10155,
+   "width": 1011,
+   "font_pt": 11,
+   "bold": true,
+   "align": "direita"
+  },
+  "Line5": {
+   "grupo": "Rodape da conta",
+   "elemento": "Linha acima do total: NAO existe no PDF",
+   "remove": true
+  },
+  "Line2": {
+   "grupo": "Rodape",
+   "elemento": "Linha grossa do rodape (retangulo preto ~1 pt)",
+   "left": 2,
+   "width": 11160,
+   "top_page": 15756,
+   "footer_height": 395
+  },
+  "Text11": {
+   "grupo": "Rodape",
+   "elemento": "Data/hora de impressao \"dd/mm/aaaa - hh:mm:ss\" (8 pt, esquerda)",
+   "left": 58,
+   "top_page": 15851
+  },
+  "TextoTopCar": {
+   "grupo": "Rodape",
+   "elemento": "Texto \"TopCar\" (8 pt), isolado no rodape",
+   "left": 5463,
+   "width": 510,
+   "top_page": 15851,
+   "font_pt": 8
+  }
+ }
+}

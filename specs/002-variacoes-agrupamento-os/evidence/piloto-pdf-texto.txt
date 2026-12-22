@@ -1,0 +1,166 @@
+===== base 4 paginas
+--- pagina 1
+Página ¦ :1 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+Relatório Completo/Detalhado
+COD ¦ PRODUTO ¦ QTD. ¦ V.C.U. ¦ V.C.T. ¦ V.V.U. ¦ V.V.B. ¦ DESC ¦ DESC. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+ITEM ¦ DOC
+Ordem de Se ¦ rviço ¦ : 101 - ¦ Clien ¦ te ¦ : 7 - ¦ CLIENTE TESTE S ¦ ETE Telefone ¦ :  Placa: TST0101  Marca/Modelo: ¦ MODE ¦ LO ¦ 1 Ano: 2.020/2.021
+11 ¦ P ¦ RODUTO TESTE 11 ¦ 2,00 ¦ R$ 40,00 ¦ R$ 80,00 ¦ R$ 100,00 ¦ R$ 200,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 200,00 ¦ R$ 120,00 ¦ 60,00%
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 1,00 ¦ R$ 20,00 ¦ R$ 20,00 ¦ R$ 50,00 ¦ R$ 50,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 50,00 ¦ R$ 30,00 ¦ 60,00%
+Subtotal Ordem de Serviço: 101 ¦ 3,00 ¦ R$ 100.00 ¦ R$ 250,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 250,00 ¦ R$ 150,00 ¦ 60,00%
+Ordem de Se ¦ rviço ¦ : 102 - ¦ Clien ¦ te ¦ : 3 - ¦ CLIENTE TESTE TRES ¦ Telefone ¦ :  Placa: TST0102  Marca/Modelo: ¦ MODE ¦ LO ¦ 2 Ano: 2.020/2.021
+11 ¦ P ¦ RODUTO TESTE 11 ¦ 1,00 ¦ R$ 90,00 ¦ R$ 90,00 ¦ R$ 200,00 ¦ R$ 200,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 200,00 ¦ R$ 110,00 ¦ 55,00%
+Subtotal Ordem de Serviço: 102 ¦ 1,00 ¦ R$ 90.00 ¦ R$ 200,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 200,00 ¦ R$ 110,00 ¦ 55,00%
+Ordem de Se ¦ rviço ¦ : 103 - ¦ Clien ¦ te ¦ : 7 - ¦ CLIENTE TESTE S ¦ ETE Telefone ¦ :  Placa: TST0103  Marca/Modelo: ¦ MODE ¦ LO ¦ 3 Ano: 2.020/2.021
+13 ¦ P ¦ RODUTO TESTE 13 ¦ 3,00 ¦ R$ 10,00 ¦ R$ 30,00 ¦ R$ 30,00 ¦ R$ 90,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 90,00 ¦ R$ 60,00 ¦ 66,67%
+Subtotal Ordem de Serviço: 103 ¦ 3,00 ¦ R$ 30.00 ¦ R$ 90,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 90,00 ¦ R$ 60,00 ¦ 66,67%
+Ordem de Se ¦ rviço ¦ : 104 - ¦ Clien ¦ te ¦ : 3 - ¦ CLIENTE TESTE TRES ¦ Telefone ¦ :  Placa: TST0104  Marca/Modelo: ¦ MODE ¦ LO ¦ 4 Ano: 2.020/2.021
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 2,00 ¦ R$ 25,00 ¦ R$ 50,00 ¦ R$ 60,00 ¦ R$ 120,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 120,00 ¦ R$ 70,00 ¦ 58,33%
+Subtotal Ordem de Serviço: 104 ¦ 2,00 ¦ R$ 50.00 ¦ R$ 120,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 120,00 ¦ R$ 70,00 ¦ 58,33%
+Ordem de Se ¦ rviço ¦ : 105 - ¦ Clien ¦ te ¦ : 9 - ¦ CLIENTE TESTE NOVE ¦ Telefone ¦ :  Placa: TST0105  Marca/Modelo: ¦ MODE ¦ LO ¦ 0 Ano: 2.020/2.021
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 1,00 ¦ R$ 30,00 ¦ R$ 30,00 ¦ R$ 70,00 ¦ R$ 70,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 70,00 ¦ R$ 40,00 ¦ 57,14%
+Subtotal Ordem de Serviço: 105 ¦ 2,00 ¦ R$ 60.00 ¦ R$ 150,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 70,00 ¦ R$ 90,00 ¦ 60,00%
+DESC. ¦ DESC.
+TOTALIZADORES ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ DOC. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+R$ 430,00 ¦ R$ 1.310,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 1.310,00 ¦ R$ 880,00 ¦ 67,18%
+--- pagina 2
+Página ¦ :2 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO ¦ CONDIÇÃO DE PAGAMENTO
+DESC ¦ DESC
+ID ¦ - ¦ COND. DE PAGAMENTO ¦ V.C.T. ¦ V.V.B. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+ITEM ¦ GERAL
+0 ¦ - ¦ R$ 431.00 ¦ R$ 500,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 500,00 ¦ R$ 400,00 ¦ 81,33%
+DESC ¦ DESC
+TOTALIZADORES ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ GERAL ¦ V.V.T. ¦ L.B.$ ¦ L.B. %
+R$ 431,00 ¦ R$ 2.309,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 2.309,00 ¦ R$ 1.878,00 ¦ 81,33%
+--- pagina 3
+Página ¦ :3 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO POR VENDEDOR ¦ DA O ¦ .S.
+DESC.
+ID ¦ - ¦ VENDEDOR DA O.S. ¦ Q.V.A ¦ V.P.A ¦ V.P.V ¦ M.P.V ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+0 ¦ - ¦ 7 ¦ 7,00 ¦ 2.309,00 ¦ R$ 329,86 ¦ R$ 431.00 ¦ R$ 500,00 ¦ R$ 0,00 ¦ R$ 500,00 ¦ R$ 1.878,00 ¦ 81,33%
+TOTALIZADORES ¦ Q.V.A ¦ V.P.A ¦ V.P.V ¦ V.C.T. ¦ DESC. ¦ V.V.T. ¦ L.B.$ ¦ L.B. %
+7 ¦ 7,00 ¦ 2.309,00 ¦ R$ 431,00 ¦ R$ 2.309,00 ¦ R$ 0.00 ¦ R$ 2.309,00 ¦ R$ 1.878,00 ¦ 81,33%
+--- pagina 4
+Página ¦ :4 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO ¦ TOTAL POR DOCUMENTOS ¦ (OS)
+Quantidade de a ¦ tendimentos ¦ 6
+Faturamento de Produtos ¦ R$ 0,00
+Faturamento de Serviços ¦ R$ 1.310,00
+Faturamento Total Bruto ¦ R$ 1.310,00
+Total descontos ¦ R$ 0,00
+Faturamento Geral Líquido ¦ R$ 1.310,00
+Lucratividade ¦ R$ 880,00
+Tic ¦ ket médio sobre venda ¦ (OS) ¦ R$ 218,33
+Tic ¦ ket médio sobre lucro ¦ (OS) ¦ R$ 146,67
+RESUMO POR OS ¦ COM VEICULO
+Quantidade de ¦ veículos atendidos ¦ 6
+Faturamento Total Bruto ¦ ( ¦ veículos ¦ ) ¦ R$  1.310,00
+Lucratividade ( ¦ veículos ¦ ) ¦ R$ 880,00
+Tic ¦ ket médio sobre venda ¦ ( ¦ veículos ¦ ) ¦ R$ 218,33
+Tic ¦ ket médio sobre lucro ¦ ( ¦ veículos ¦ ) ¦ R$ 146,67
+===== cliente 4 paginas
+--- pagina 1
+Página ¦ :1 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+Relatório Completo/Detalhado
+COD ¦ PRODUTO ¦ QTD. ¦ V.C.U. ¦ V.C.T. ¦ V.V.U. ¦ V.V.B. ¦ DESC ¦ DESC. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+ITEM ¦ DOC
+Ordem de Se ¦ rviço ¦ : 102 - ¦ Clien ¦ te ¦ : 3 - ¦ CLIENTE TESTE TRES ¦ Telefone ¦ :  Placa: TST0102  Marca/Modelo: ¦ MODE ¦ LO ¦ 2 Ano: 2.020/2.021
+11 ¦ P ¦ RODUTO TESTE 11 ¦ 1,00 ¦ R$ 90,00 ¦ R$ 90,00 ¦ R$ 200,00 ¦ R$ 200,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 200,00 ¦ R$ 110,00 ¦ 55,00%
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 2,00 ¦ R$ 25,00 ¦ R$ 50,00 ¦ R$ 60,00 ¦ R$ 120,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 120,00 ¦ R$ 70,00 ¦ 58,33%
+Subtotal Ordem de Serviço: 104 ¦ 3,00 ¦ R$ 140.00 ¦ R$ 320,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 320,00 ¦ R$ 180,00 ¦ 56,25%
+Ordem de Se ¦ rviço ¦ : 101 - ¦ Clien ¦ te ¦ : 7 - ¦ CLIENTE TESTE S ¦ ETE Telefone ¦ :  Placa: TST0101  Marca/Modelo: ¦ MODE ¦ LO ¦ 1 Ano: 2.020/2.021
+11 ¦ P ¦ RODUTO TESTE 11 ¦ 2,00 ¦ R$ 40,00 ¦ R$ 80,00 ¦ R$ 100,00 ¦ R$ 200,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 200,00 ¦ R$ 120,00 ¦ 60,00%
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 1,00 ¦ R$ 20,00 ¦ R$ 20,00 ¦ R$ 50,00 ¦ R$ 50,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 50,00 ¦ R$ 30,00 ¦ 60,00%
+13 ¦ P ¦ RODUTO TESTE 13 ¦ 3,00 ¦ R$ 10,00 ¦ R$ 30,00 ¦ R$ 30,00 ¦ R$ 90,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 90,00 ¦ R$ 60,00 ¦ 66,67%
+Subtotal Ordem de Serviço: 103 ¦ 6,00 ¦ R$ 130.00 ¦ R$ 340,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 340,00 ¦ R$ 210,00 ¦ 61,76%
+Ordem de Se ¦ rviço ¦ : 105 - ¦ Clien ¦ te ¦ : 9 - ¦ CLIENTE TESTE NOVE ¦ Telefone ¦ :  Placa: TST0105  Marca/Modelo: ¦ MODE ¦ LO ¦ 0 Ano: 2.020/2.021
+12 ¦ P ¦ RODUTO TESTE 12 ¦ 1,00 ¦ R$ 30,00 ¦ R$ 30,00 ¦ R$ 70,00 ¦ R$ 70,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 70,00 ¦ R$ 40,00 ¦ 57,14%
+Subtotal Ordem de Serviço: 105 ¦ 2,00 ¦ R$ 60.00 ¦ R$ 150,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 70,00 ¦ R$ 90,00 ¦ 60,00%
+DESC. ¦ DESC.
+TOTALIZADORES ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ DOC. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+R$ 430,00 ¦ R$ 1.310,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 1.310,00 ¦ R$ 880,00 ¦ 67,18%
+--- pagina 2
+Página ¦ :2 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO ¦ CONDIÇÃO DE PAGAMENTO
+DESC ¦ DESC
+ID ¦ - ¦ COND. DE PAGAMENTO ¦ V.C.T. ¦ V.V.B. ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+ITEM ¦ GERAL
+0 ¦ - ¦ R$ 431.00 ¦ R$ 500,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 500,00 ¦ R$ 400,00 ¦ 81,33%
+DESC ¦ DESC
+TOTALIZADORES ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ GERAL ¦ V.V.T. ¦ L.B.$ ¦ L.B. %
+R$ 431,00 ¦ R$ 2.309,00 ¦ R$ 0,00 ¦ R$ 0,00 ¦ R$ 2.309,00 ¦ R$ 1.878,00 ¦ 81,33%
+--- pagina 3
+Página ¦ :3 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO POR VENDEDOR ¦ DA O ¦ .S.
+DESC.
+ID ¦ - ¦ VENDEDOR DA O.S. ¦ Q.V.A ¦ V.P.A ¦ V.P.V ¦ M.P.V ¦ V.C.T. ¦ V.V.B. ¦ ITEM ¦ V.V.L. ¦ L.B.$ ¦ L.B. %
+0 ¦ - ¦ 7 ¦ 7,00 ¦ 2.309,00 ¦ R$ 329,86 ¦ R$ 431.00 ¦ R$ 500,00 ¦ R$ 0,00 ¦ R$ 500,00 ¦ R$ 1.878,00 ¦ 81,33%
+TOTALIZADORES ¦ Q.V.A ¦ V.P.A ¦ V.P.V ¦ V.C.T. ¦ DESC. ¦ V.V.T. ¦ L.B.$ ¦ L.B. %
+7 ¦ 7,00 ¦ 2.309,00 ¦ R$ 431,00 ¦ R$ 2.309,00 ¦ R$ 0.00 ¦ R$ 2.309,00 ¦ R$ 1.878,00 ¦ 81,33%
+--- pagina 4
+Página ¦ :4 de 4
+Data inicial: 01/01/2015
+Relatório de Ordem de Serviço Agrupado por Documento
+Data final: 01/01/2015
+OS. ¦ = Ordem de Serviço ¦ L.B.$ ¦ = ¦ Lucro Bruto ¦ Valor ¦ V.V.L. ¦ = ¦ Valor Venda Liquido ¦ V.V.B. ¦ = ¦ Valor Venda Bruto
+V.C.U. ¦ = ¦ Valor Custo Unitário ¦ DESC. ¦ = ¦ Desconto ¦ L.B.% ¦ = ¦ Lucro Bruto Percentual ¦ V.P.A. ¦ = ¦ Veiculo por Atendente
+V.C.T. ¦ = ¦ Valor Custo Total ¦ V.V.U. ¦ = ¦ Valor Venda Unitario ¦ Q.D.S. ¦ = Qtde Doc. Por Situação ¦ M.P.V. ¦ = ¦ Media Por ¦ Veiculo
+RESUMO ¦ TOTAL POR DOCUMENTOS ¦ (OS)
+Quantidade de a ¦ tendimentos ¦ 6
+Faturamento de Produtos ¦ R$ 0,00
+Faturamento de Serviços ¦ R$ 1.310,00
+Faturamento Total Bruto ¦ R$ 1.310,00
+Total descontos ¦ R$ 0,00
+Faturamento Geral Líquido ¦ R$ 1.310,00
+Lucratividade ¦ R$ 880,00
+Tic ¦ ket médio sobre venda ¦ (OS) ¦ R$ 218,33
+Tic ¦ ket médio sobre lucro ¦ (OS) ¦ R$ 146,67
+RESUMO POR OS ¦ COM VEICULO
+Quantidade de ¦ veículos atendidos ¦ 6
+Faturamento Total Bruto ¦ ( ¦ veículos ¦ ) ¦ R$  1.310,00
+Lucratividade ( ¦ veículos ¦ ) ¦ R$ 880,00
+Tic ¦ ket médio sobre venda ¦ ( ¦ veículos ¦ ) ¦ R$ 218,33
+Tic ¦ ket médio sobre lucro ¦ ( ¦ veículos ¦ ) ¦ R$ 146,67

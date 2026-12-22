@@ -1,0 +1,22 @@
+﻿GRUPO1: {documento.id} -> {documento.revisao_nome}; ordem crescente
+ORDENACAO_GRUPO: campo={documento.revisao_nome} direcao=0 (0=crescente)
+FORMULA TotalMargemPercentual: 8 ocorrencia(s) de {documento.id} -> {documento.revisao_nome}
+FORMULA TotalMargemPorcentagemGeral: 5 ocorrencia(s) de {documento.id} -> {documento.revisao_nome}
+RESUMO[0]: Sum ({documento.quantidade}, {documento.revisao_nome})
+RESUMO[1]: Sum ({@CustoTotalUnitario}, {documento.revisao_nome})
+RESUMO[2]: Sum ({@VVB}, {documento.revisao_nome})
+RESUMO[3]: Sum ({@DescontoItem}, {documento.revisao_nome})
+RESUMO[4]: Sum ({documento.valor_desconto}, {documento.revisao_nome})
+RESUMO[5]: Sum ({@MargemValorUnitario}, {documento.revisao_nome})
+RESUMO[6]: Sum ({@VVT}, {documento.revisao_nome})
+RESUMO[7]: Sum ({@VVB})
+RESUMO[8]: Sum ({documento.valor_desconto})
+RESUMO[9]: Sum ({documento.valor_desconto_rateio})
+RESUMO[10]: Sum ({@VVT})
+RESUMO[11]: DistinctCount ({documento.id})
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: TicketMedioVendaOS
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: TicketMedioLucroOS
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: FaltaM8_codigo_importacao
+FORMULA_COM_DOCUMENTO_ID_NAO_ALTERADA: FaltaM8_valor_desconto_item
+HASH_ORIGEM: antes=47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A depois=47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A inalterado=True
+SAIDA: C:/Users/conta/MEUS PROJETOS/Relatórios Crystal/RELATÓRIOS/OrdemServicoDocumento_Revisao.rpt sha256=132F89799E3D7005FE404C4E6B4F9FC86FC31C3409C164700CF7FB4B044F90BB

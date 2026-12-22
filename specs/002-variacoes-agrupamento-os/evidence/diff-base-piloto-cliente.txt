@@ -1,0 +1,78 @@
+629,630c629,630
+< if Sum ({@CustoTotalUnitario}, {documento.id}) > 0 and Sum ({@VVT}, {documento.id}) > 0 then
+<     (Sum ({@MargemValorUnitario}, {documento.id}) / Sum ({@VVT}, {documento.id})) * 100
+---
+> if Sum ({@CustoTotalUnitario}, {documento.cliente_id}) > 0 and Sum ({@VVT}, {documento.cliente_id}) > 0 then
+>     (Sum ({@MargemValorUnitario}, {documento.cliente_id}) / Sum ({@VVT}, {documento.cliente_id})) * 100
+632c632
+< else if Sum ({@CustoTotalUnitario}, {documento.id}) > 0 and Sum ({@VVT}, {documento.id}) = 0 then
+---
+> else if Sum ({@CustoTotalUnitario}, {documento.cliente_id}) > 0 and Sum ({@VVT}, {documento.cliente_id}) = 0 then
+635c635
+< else if Sum ({@CustoTotalUnitario}, {documento.id}) = 0 and Sum ({@VVT}, {documento.id}) = 0 then
+---
+> else if Sum ({@CustoTotalUnitario}, {documento.cliente_id}) = 0 and Sum ({@VVT}, {documento.cliente_id}) = 0 then
+647,648c647,648
+< If Sum ({@VVT}, {documento.id}) > 0 Then
+<     (Sum ({@MargemValorUnitario}, {documento.id}) / Sum ({@VVT}, {documento.id})) * 100
+---
+> If Sum ({@VVT}, {documento.cliente_id}) > 0 Then
+>     (Sum ({@MargemValorUnitario}, {documento.cliente_id}) / Sum ({@VVT}, {documento.cliente_id})) * 100
+650c650
+< Else If Sum ({@CustoTotalUnitario}, {documento.id}) > 0 and Sum ({@VVT}, {documento.id}) = 0 Then
+---
+> Else If Sum ({@CustoTotalUnitario}, {documento.cliente_id}) > 0 and Sum ({@VVT}, {documento.cliente_id}) = 0 Then
+1023c1023
+< | 1 | {documento.id} | 0 |
+---
+> | 1 | {documento.cliente_id} | 0 |
+1029,1035c1029,1035
+< | Summary | Sum ({documento.quantidade}, {documento.id}) | Sum de {documento.quantidade} |
+< | Summary | Sum ({@CustoTotalUnitario}, {documento.id}) | Sum de {@CustoTotalUnitario} |
+< | Summary | Sum ({@VVB}, {documento.id}) | Sum de {@VVB} |
+< | Summary | Sum ({@DescontoItem}, {documento.id}) | Sum de {@DescontoItem} |
+< | Summary | Sum ({documento.valor_desconto}, {documento.id}) | Sum de {documento.valor_desconto} |
+< | Summary | Sum ({@MargemValorUnitario}, {documento.id}) | Sum de {@MargemValorUnitario} |
+< | Summary | Sum ({@VVT}, {documento.id}) | Sum de {@VVT} |
+---
+> | Summary | Sum ({documento.quantidade}, {documento.cliente_id}) | Sum de {documento.quantidade} |
+> | Summary | Sum ({@CustoTotalUnitario}, {documento.cliente_id}) | Sum de {@CustoTotalUnitario} |
+> | Summary | Sum ({@VVB}, {documento.cliente_id}) | Sum de {@VVB} |
+> | Summary | Sum ({@DescontoItem}, {documento.cliente_id}) | Sum de {@DescontoItem} |
+> | Summary | Sum ({documento.valor_desconto}, {documento.cliente_id}) | Sum de {documento.valor_desconto} |
+> | Summary | Sum ({@MargemValorUnitario}, {documento.cliente_id}) | Sum de {@MargemValorUnitario} |
+> | Summary | Sum ({@VVT}, {documento.cliente_id}) | Sum de {@VVT} |
+1135,1137c1135,1137
+< | SomadeMargemValorUnitario1 | FieldObject | campo: Sum ({@MargemValorUnitario}, {documento.id}) | 14597 | 0 | 883 |
+< | SomadeCustoTotalUnitario1 | FieldObject | campo: Sum ({@CustoTotalUnitario}, {documento.id}) | 8160 | 0 | 1155 |
+< | Somadequantidade1 | FieldObject | campo: Sum ({documento.quantidade}, {documento.id}) | 5760 | 0 | 1080 |
+---
+> | SomadeMargemValorUnitario1 | FieldObject | campo: Sum ({@MargemValorUnitario}, {documento.cliente_id}) | 14597 | 0 | 883 |
+> | SomadeCustoTotalUnitario1 | FieldObject | campo: Sum ({@CustoTotalUnitario}, {documento.cliente_id}) | 8160 | 0 | 1155 |
+> | Somadequantidade1 | FieldObject | campo: Sum ({documento.quantidade}, {documento.cliente_id}) | 5760 | 0 | 1080 |
+1139c1139
+< | SomadeDescontoItem1 | FieldObject | campo: Sum ({@DescontoItem}, {documento.id}) | 11400 | 0 | 840 |
+---
+> | SomadeDescontoItem1 | FieldObject | campo: Sum ({@DescontoItem}, {documento.cliente_id}) | 11400 | 0 | 840 |
+1141,1142c1141,1142
+< | Somadevalordesconto2 | FieldObject | campo: Sum ({documento.valor_desconto}, {documento.id}) | 12240 | 0 | 791 |
+< | SomadeVVB1 | FieldObject | campo: Sum ({@VVB}, {documento.id}) | 9840 | 0 | 1560 |
+---
+> | Somadevalordesconto2 | FieldObject | campo: Sum ({documento.valor_desconto}, {documento.cliente_id}) | 12240 | 0 | 791 |
+> | SomadeVVB1 | FieldObject | campo: Sum ({@VVB}, {documento.cliente_id}) | 9840 | 0 | 1560 |
+1151,1154c1151,1154
+< | SomadeMargemValorUnitario2 | FieldObject | campo: Sum ({@MargemValorUnitario}, {documento.id}) | 14365 | 0 | 935 |
+< | SomadeCustoTotalUnitario2 | FieldObject | campo: Sum ({@CustoTotalUnitario}, {documento.id}) | 9840 | 0 | 1168 |
+< | Somadequantidade2 | FieldObject | campo: Sum ({documento.quantidade}, {documento.id}) | 9081 | 0 | 759 |
+< | SomadeVVT1 | FieldObject | campo: Sum ({@VVT}, {documento.id}) | 12762 | 0 | 1569 |
+---
+> | SomadeMargemValorUnitario2 | FieldObject | campo: Sum ({@MargemValorUnitario}, {documento.cliente_id}) | 14365 | 0 | 935 |
+> | SomadeCustoTotalUnitario2 | FieldObject | campo: Sum ({@CustoTotalUnitario}, {documento.cliente_id}) | 9840 | 0 | 1168 |
+> | Somadequantidade2 | FieldObject | campo: Sum ({documento.quantidade}, {documento.cliente_id}) | 9081 | 0 | 759 |
+> | SomadeVVT1 | FieldObject | campo: Sum ({@VVT}, {documento.cliente_id}) | 12762 | 0 | 1569 |
+1158,1159c1158,1159
+< | SomadeDescontoItem2 | FieldObject | campo: Sum ({@DescontoItem}, {documento.id}) | 11146 | 0 | 739 |
+< | Somadevalordesconto3 | FieldObject | campo: Sum ({documento.valor_desconto}, {documento.id}) | 11988 | 0 | 750 |
+---
+> | SomadeDescontoItem2 | FieldObject | campo: Sum ({@DescontoItem}, {documento.cliente_id}) | 11146 | 0 | 739 |
+> | Somadevalordesconto3 | FieldObject | campo: Sum ({documento.valor_desconto}, {documento.cliente_id}) | 11988 | 0 | 750 |

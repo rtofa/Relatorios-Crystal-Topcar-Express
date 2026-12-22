@@ -1,0 +1,19 @@
+﻿Grupo 1: {documento.id} -> {documento.cliente_id}
+Sort[0] apos troca: campo={documento.cliente_id} direcao=0
+Sort[1] apos troca: campo={documento.id} direcao=0
+Formula TotalMargemPercentual: 8 ocorrencia(s) de {documento.id} -> {documento.cliente_id}
+Formula TotalMargemPorcentagemGeral: 5 ocorrencia(s) de {documento.id} -> {documento.cliente_id}
+Resumo[0]: Sum ({documento.quantidade}, {documento.cliente_id})
+Resumo[1]: Sum ({@CustoTotalUnitario}, {documento.cliente_id})
+Resumo[2]: Sum ({@VVB}, {documento.cliente_id})
+Resumo[3]: Sum ({@DescontoItem}, {documento.cliente_id})
+Resumo[4]: Sum ({documento.valor_desconto}, {documento.cliente_id})
+Resumo[5]: Sum ({@MargemValorUnitario}, {documento.cliente_id})
+Resumo[6]: Sum ({@VVT}, {documento.cliente_id})
+Resumo[7]: Sum ({@VVB})
+Resumo[8]: Sum ({documento.valor_desconto})
+Resumo[9]: Sum ({documento.valor_desconto_rateio})
+Resumo[10]: Sum ({@VVT})
+Resumo[11]: DistinctCount ({documento.id})
+Hash origem antes/depois: 47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A / 47190C850B8CD8F9C0C98D8964EA14E5B3A10796DBF9E0D4CDE3DEDFF711999A ; inalterado=True
+Saida: C:/Users/conta/MEUS PROJETOS/Relatórios Crystal/RELATÓRIOS/OrdemServicoDocumento_Cliente.rpt ; SHA-256 E9DD15415859B7EBF03C9B3BD40F0C577F0BAFFBD48BA8A1D38324DCF9AC23D5
