@@ -1,6 +1,17 @@
 <!--
 Sync Impact Report
-Versão: 1.5.0 -> 1.6.0 (MINOR: novo Princípio XIV, Versão em Espanhol)
+Versão: 1.6.0 -> 1.7.0 (MINOR: variante de moeda da versão ES e glossário no controle de versão)
+Alterados: Princípio XIII(a) (exceção à árvore limpa cobre `.specify/memory/glossario-es.md` em
+  edição), XIII(d) (o glossário pode ser commitado quando alterado pela feature), XIV(b)
+  (exceção de símbolo e formato de moeda na variante), XIV(d) (nome `<Nome>_ES_<MOEDA>.rpt` só
+  para relatórios designados na spec, com autorização do usuário) e XIV(f) (a variante produz os
+  mesmos números, diferindo só nos textos fixos e no símbolo e formato de moeda).
+Motivo: o glossário é rastreado e fica fora de `specs/NNN-.../`; a feature 006 precisa de
+  variante de moeda para relatórios designados na própria spec.
+Nota: a v1.6.1 (PATCH do glossário) foi proposta mas nunca gravada; esta emenda a absorve.
+Pendente: nenhum.
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.5.0 -> 1.6.0 (MINOR: novo Princípio XIV, Versão em Espanhol)
 Adicionado: Princípio XIV. Versão em Espanhol.
 Alterados: Princípio II (relatório GERAL exige versão ES), Fluxo Obrigatório de Alteração (novo
   passo 6; antigos 6 a 8 viram 7 a 9), Governance (revisão de conformidade inclui a versão ES).
@@ -138,9 +149,10 @@ a) Antes de iniciar qualquer alteração, e antes do backup do Princípio IV, o 
    o estado do repositório e executar `git pull --ff-only` na `main`. Pré-condições: o repositório
    tem remoto configurado, a branch atual é `main` e não há alterações locais não commitadas,
    EXCETO os arquivos da própria feature em andamento (pasta `specs/NNN-.../`), criados nas
-   etapas de spec, plan e tasks e commitados ao final conforme (d). Qualquer outra alteração
-   local não commitada: PARAR e perguntar. Se alguma pré-condição falhar, ou se o pull não for
-   fast-forward (divergência) ou trouxer conflito, o agente PARA e pergunta (Princípio XI).
+   etapas de spec, plan e tasks, e o glossário `.specify/memory/glossario-es.md` quando está
+   em edição pela feature (Princípio XIV e), todos commitados ao final conforme (d). Qualquer
+   outra alteração local não commitada: PARAR e perguntar. Se alguma pré-condição falhar, ou se
+   o pull não for fast-forward (divergência) ou trouxer conflito, o agente PARA e pergunta (Princípio XI).
    NUNCA DEVE descartar, guardar (stash), reescrever ou resolver à força alterações locais ou
    remotas.
 b) Se o pull trouxer mudanças em `.rpt`, o agente DEVE reportar quais arquivos mudaram, usar a
@@ -151,8 +163,9 @@ c) Ao FINALIZAR uma alteração (validação aprovada, changelog gravado e confo
    NÃO é commitado.
 d) O commit DEVE incluir somente os arquivos da alteração, adicionados por caminho (NUNCA
    `git add -A` nem `git add .`): os `.rpt` alterados ou criados, a pasta de backup criada pela
-   alteração (`BACKUPS\<pasta da alteração>`, pois `BACKUPS` é rastreada pelo git), o changelog
-   e os documentos da spec da feature. Em emenda da constituição, somente
+   alteração (`BACKUPS\<pasta da alteração>`, pois `BACKUPS` é rastreada pelo git), o changelog,
+   os documentos da spec da feature e, quando alterado pela feature, o glossário
+   `.specify/memory/glossario-es.md`. Em emenda da constituição, somente
    `.specify/memory/constitution.md`, e a mensagem dispensa o "(feature NNN)". Mensagem no
    formato `<tipo>: <resumo> (feature NNN)`, citando o relatório.
 e) NUNCA usar push forçado, reescrever histórico, pular verificações (`--no-verify`), alterar a
@@ -171,6 +184,10 @@ também uma versão em espanhol, entregue na mesma feature. Relatório específi
 b) O QUE TRADUZIR: somente os textos fixos escritos no relatório: títulos, rótulos, cabeçalhos de
 coluna, legendas de siglas, rodapés, textos de solicitação de parâmetros, títulos de gráficos e
 literais de exibição dentro de fórmulas.
+EXCEÇÃO DE MOEDA: na variante de moeda prevista em (d), além dos textos fixos, troca-se o
+SÍMBOLO e o FORMATO de moeda (nos textos fixos e no formato dos campos numéricos), sem
+converter valores, sem taxa de câmbio e sem alterar fórmulas, campos ou ligações. Qualquer
+outra alteração de formato de campo continua proibida.
 
 c) O QUE NÃO TRADUZIR: campos de dados; nomes de campos, fórmulas, parâmetros, grupos e seções;
 literais de fórmula usados em lógica (comparações e condições); valores que vêm do banco
@@ -183,6 +200,12 @@ SOMENTE a partir da versão em português FINAL e já validada da mesma feature.
 `_ES` e a versão em português correspondente for alterada, a `_ES` é regenerada a partir da nova
 versão, com backup e hash da `_ES` anterior (Princípio IV) e registro no changelog (Princípio
 VIII). Nunca é alterada à mão sem essa regeneração.
+VARIANTE DE MOEDA: além de `<NomeDoRelatório>_ES.rpt`, o relatório que o usuário designar na
+spec da feature, com autorização dele, pode ter a variante `<NomeDoRelatório>_ES_<MOEDA>.rpt`
+(por exemplo `_ES_PESOS`), na mesma pasta. Ela é gerada da versão em português final e
+validada (não da `_ES`), com as mesmas regras de backup, changelog e regeneração desta
+alínea. A designação é feita na spec de cada feature, nunca por iniciativa do agente. A `_ES`
+na moeda original continua obrigatória.
 
 e) GLOSSÁRIO ÚNICO em `.specify/memory/glossario-es.md`, aprovado pelo usuário. Se o arquivo não
 existir, é criado com os termos necessários e só vale após aprovação do usuário. Termo ou sigla
@@ -192,6 +215,8 @@ f) VALIDAÇÃO: com dados fictícios, a versão ES DEVE produzir os mesmos núme
 estrutura (campos, fórmulas, grupos, seções) que a versão PT, diferindo só nos textos fixos.
 Texto que não couber no objeto (corte ou estouro) DEVE ser reportado, e ajuste de largura só com
 aprovação do usuário.
+A variante de moeda prevista em (d) DEVE produzir os mesmos números que a versão PT, diferindo
+só nos textos fixos e no símbolo e formato de moeda; nenhum valor é convertido.
 
 g) Cada spec de feature que cria ou altera relatório GERAL DEVE incluir a versão ES como
 requisito.
@@ -252,4 +277,4 @@ Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário
   registrada; changelog gravado; validação aprovada sem divergência não explicada; versão em espanhol gerada e validada, ou
   relatório de CLIENTE (Princípio XIV). Qualquer item não conforme BLOQUEIA a entrega.
 
-**Version**: 1.6.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
+**Version**: 1.7.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
