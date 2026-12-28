@@ -1,0 +1,594 @@
+﻿PAPEL orientacao=Landscape tamanho=PaperA4 larguraPagina=16384 alturaPagina=11452
+## [PRINCIPAL] Tabelas
+TABELA PRINCIPAL|documento|campos=517
+TABELA PRINCIPAL|Imagens|campos=2
+## [PRINCIPAL] Selecao de registros e grupos
+SELECAO_REGISTROS PRINCIPAL|
+SELECAO_GRUPOS PRINCIPAL|
+## [PRINCIPAL] Ordenacao de registros (SortFields)
+ORDENACAO PRINCIPAL|campo={documento.pessoa_id}|direcao=AscendingOrder
+ORDENACAO PRINCIPAL|campo={documento.id}|direcao=AscendingOrder
+## [PRINCIPAL] Grupos
+## [PRINCIPAL] Resumos (SummaryFields)
+RESUMO PRINCIPAL|Sum ({documento.quantidade}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({@CustoTotalUnitario}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({@DescontoItem}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({@ValorTotalComRateio}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({@MargemValorUnitario}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_total_com_rateio}, {documento.pessoa_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({@DescontoItem})|operacao=Sum
+RESUMO PRINCIPAL|DistinctCount ({documento.id})|operacao=DistinctCount
+## [PRINCIPAL] Formulas (texto integral)
+FORMULA PRINCIPAL|@Titulo|"Relatório Demonstração"
+FORMULA PRINCIPAL|@Empresa|""
+FORMULA PRINCIPAL|@DataInicio|"01/01/2015"
+FORMULA PRINCIPAL|@DataFim|"01/01/2015"
+FORMULA PRINCIPAL|@Filtro|""
+FORMULA PRINCIPAL|@Simplificado|0
+FORMULA PRINCIPAL|@QuantidadeRegistros|RecordNumber
+FORMULA PRINCIPAL|@NomeAplicativo|"TopCar"
+FORMULA PRINCIPAL|@MargemPercentual|if {@CustoTotalUnitario} > 0 and {@ValorTotalComRateio} > 0 then     ({@MargemValorUnitario} / {@ValorTotalComRateio}) * 100  else if {@CustoTotalUnitario} = 0 and {@ValorTotalComRateio} > 0 then     100  else if {@CustoTotalUnitario} > 0 and {@ValorTotalComRateio} = 0 then     -100  else      0 
+FORMULA PRINCIPAL|@MargemValorUnitario|{documento.valor_total} - {@CustoTotalUnitario}
+FORMULA PRINCIPAL|@CustoTotalUnitario|{@CustoUnitario} * {documento.quantidade}     
+FORMULA PRINCIPAL|@CustoUnitario|if {documento.servico} = 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} > 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} = 0 then     {documento.valor_custo_ultima_compra}  else     0.00  
+FORMULA PRINCIPAL|@TotalMargemPercentual|if Sum ({@CustoTotalUnitario}, {documento.pessoa_id}) > 0 and Sum ({@ValorTotalComRateio}, {documento.pessoa_id}) > 0 then     (Sum ({@MargemValorUnitario}, {documento.pessoa_id}) / Sum ({@ValorTotalComRateio}, {documento.pessoa_id})) * 100  else if Sum ({@CustoTotalUnitario}, {documento.pessoa_id}) > 0 and Sum ({@ValorTotalComRateio}, {documento.pessoa_id}) = 0 then     -100.00  else if Sum ({@CustoTotalUnitario}, {documento.pessoa_id}) = 0 and Sum ({@ValorTotalComRateio}, {documento.pessoa_id}) = 0 then     0.00  else      0.00 
+FORMULA PRINCIPAL|@TotalMargemPorcentagemGeral|if {@RT_CustoUnitarioGeral} > 0 and {@RT_TotalVendaGeral} > 0 then             ({@RT_MargemValorUnitarioGeral} / {@RT_TotalVendaGeral}) * 100  else if {@RT_CustoUnitarioGeral} > 0 and {@RT_TotalVendaGeral} = 0 then             -100.00  else      0.00
+FORMULA PRINCIPAL|@ValorTotalLiquido|{@ValorTotalComRateio}
+FORMULA PRINCIPAL|@DescontoItem|if {documento.valor_desconto_rateio} > 0 then     {documento.valor_desconto_rateio} else     {@FaltaM8_valor_desconto_item}
+FORMULA PRINCIPAL|@CodigoProdServ|IF {documento.servico} = 1 THEN    TOTEXT({documento.produto_id},"0") ELSE IF {documento.servico} = 0 AND {@FaltaM8_codigo_importacao} <> '' THEN     {@FaltaM8_codigo_importacao} ELSE         TOTEXT({documento.produto_id},"0") 
+FORMULA PRINCIPAL|@TotalGeralBruto|{@RT_TotalGeralProdutos} + {@RT_TotalGeralServicos}
+FORMULA PRINCIPAL|@TicketMedioLucro|if Sum ({@MargemValorUnitario}) <> 0 then     Sum ({@MargemValorUnitario}) / DistinctCount ({documento.veiculo_placa})  else     0 
+FORMULA PRINCIPAL|@TicketMedioVenda|IF Sum ({@ValorTotalComRateio}) > 0 THEN Sum ({@ValorTotalComRateio}) / DistinctCount ({documento.veiculo_placa}) ELSE 0   
+FORMULA PRINCIPAL|@ValorTotalGeralDesconto|{@TotalGeralBruto} - {@RT_VendaUnitarioGeral}
+FORMULA PRINCIPAL|@cabpagamento|shared booleanvar cabpagamento;
+FORMULA PRINCIPAL|@TicketMedioVendaOS|{@RT_VendaUnitarioGeral} / DistinctCount ({documento.id})
+FORMULA PRINCIPAL|@TicketMedioLucroOS|{@RT_MargemValorUnitarioGeral} / DistinctCount ({documento.id})
+FORMULA PRINCIPAL|@ValorTotalComRateio|(if isnull({documento.valor_total}) then 0 else {documento.valor_total}) - (if isnull({documento.valor_desconto_rateio}) then 0 else {documento.valor_desconto_rateio})
+FORMULA PRINCIPAL|@FaltaM8_codigo_importacao|if isnull({documento.id}) then "" else Left(ToText({documento.id}), 0)
+FORMULA PRINCIPAL|@FaltaM8_valor_desconto_item|if isnull({documento.id}) then 0 else {documento.id} * 0
+FORMULA PRINCIPAL|@RTF_TotalGeralProdutos|if ({documento.servico} = 0) then {documento.valor_total} else 0
+FORMULA PRINCIPAL|@RTF_TotalGeralServicos|if ({documento.servico} = 1) then {documento.valor_total} else 0
+FORMULA PRINCIPAL|@RT_TotalVendaGeral|Sum ({@ValorTotalComRateio})
+FORMULA PRINCIPAL|@RT_MargemValorUnitarioGeral|Sum ({@MargemValorUnitario})
+FORMULA PRINCIPAL|@RT_VendaUnitarioGeral|Sum ({@ValorTotalComRateio})
+FORMULA PRINCIPAL|@RT_ValorUnitarioGeral|Sum ({documento.valor_unitario})
+FORMULA PRINCIPAL|@RT_TotalDescontoGeral|Sum ({documento.valor_desconto_rateio})
+FORMULA PRINCIPAL|@RT_CustoUnitarioGeral|Sum ({@CustoTotalUnitario})
+FORMULA PRINCIPAL|@RT_CustoTotalGeral|Sum ({@CustoUnitario})
+FORMULA PRINCIPAL|@RT_QuantidadeTotalGeral|Sum ({documento.quantidade})
+FORMULA PRINCIPAL|@RT_TotalGeralProdutos|Sum ({@RTF_TotalGeralProdutos})
+FORMULA PRINCIPAL|@RT_TotalGeralServicos|Sum ({@RTF_TotalGeralServicos})
+## [PRINCIPAL] Secoes e objetos
+SECAO PRINCIPAL|TSection6|area=ReportHeader|suprimir=True|altura=0
+SECAO PRINCIPAL|PageHeaderSection2|area=PageHeader|suprimir=False|altura=1876
+OBJETO PRINCIPAL|PageHeaderSection2|Logotipo1|BlobFieldObject|esq=240|topo=120|larg=1560|alt=1440|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection2|Empresa1|FieldObject|esq=1920|topo=240|larg=10320|alt=360|suprimir=False|campo={@Empresa}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Empresa2|FieldObject|esq=120|topo=240|larg=10680|alt=302|suprimir=False|campo={@Empresa}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Text9|TextObject|esq=15000|topo=720|larg=1320|alt=226|suprimir=False|texto={@DataFim}
+OBJETO PRINCIPAL|PageHeaderSection2|Text8|TextObject|esq=15000|topo=480|larg=1320|alt=226|suprimir=False|texto={@DataInicio}
+OBJETO PRINCIPAL|PageHeaderSection2|Text12|TextObject|esq=15000|topo=120|larg=1320|alt=226|suprimir=False|texto=PageNumber de TotalPageCount
+OBJETO PRINCIPAL|PageHeaderSection2|Text4|TextObject|esq=13680|topo=720|larg=1320|alt=226|suprimir=False|texto=Data Final: 
+OBJETO PRINCIPAL|PageHeaderSection2|Text3|TextObject|esq=13680|topo=480|larg=1320|alt=226|suprimir=False|texto=Data Inicial: 
+OBJETO PRINCIPAL|PageHeaderSection2|Text5|TextObject|esq=13680|topo=120|larg=1320|alt=226|suprimir=False|texto=Página: 
+OBJETO PRINCIPAL|PageHeaderSection2|Text14|TextObject|esq=1920|topo=600|larg=10320|alt=226|suprimir=False|texto=Relatório de Ordem de Serviço Agrupado por Cliente
+OBJETO PRINCIPAL|PageHeaderSection2|Box1|BoxObject|esq=2520|topo=960|larg=11760|alt=840|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection2|Text54|TextObject|esq=12240|topo=1080|larg=2040|alt=600|suprimir=False|texto=Q.V.A.    =    Qtde Venda Por          		Atendente  
+OBJETO PRINCIPAL|PageHeaderSection2|Text50|TextObject|esq=9840|topo=1080|larg=2400|alt=600|suprimir=False|texto=V.P.V.    =    Venda Por Veiculo V.P.A.    =    Veiculo por Atendente M.P.V.   =    Media Por Veiculo 
+OBJETO PRINCIPAL|PageHeaderSection2|Text7|TextObject|esq=7320|topo=1080|larg=2520|alt=600|suprimir=False|texto=V.V.T.    =    Valor Venda Total L.B.%   =     Lucro Bruto Percentual Q.D.S.   = Qtde Doc. Por Situação
+OBJETO PRINCIPAL|PageHeaderSection2|Text30|TextObject|esq=4920|topo=1080|larg=2400|alt=600|suprimir=False|texto=L.B.$     = Lucro Bruto Valor DESC.    =    Desconto V.V.U.  =    Valor Venda Unitario 
+OBJETO PRINCIPAL|PageHeaderSection2|Text29|TextObject|esq=2640|topo=1080|larg=2280|alt=600|suprimir=False|texto=DOC.   = Documento	                V.C.U.   = Valor Custo Unitário	 V.C.T.     =       Valor Custo Total 	 		 
+SECAO PRINCIPAL|PageHeaderSection1|area=PageHeader|suprimir=False|altura=850
+OBJETO PRINCIPAL|PageHeaderSection1|Line11|LineObject|esq=0|topo=0|larg=16385|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection1|Line1|LineObject|esq=0|topo=840|larg=16385|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection1|Text24|TextObject|esq=120|topo=120|larg=14880|alt=226|suprimir=False|texto=Relatório Completo/Detalhado
+OBJETO PRINCIPAL|PageHeaderSection1|Text23|TextObject|esq=15000|topo=360|larg=1320|alt=360|suprimir=False|texto=L.B. % 
+OBJETO PRINCIPAL|PageHeaderSection1|Text17|TextObject|esq=13680|topo=367|larg=1320|alt=353|suprimir=False|texto=L.B.$ 
+OBJETO PRINCIPAL|PageHeaderSection1|Text28|TextObject|esq=12240|topo=357|larg=1440|alt=363|suprimir=False|texto=V.V.T.
+OBJETO PRINCIPAL|PageHeaderSection1|Text16|TextObject|esq=10800|topo=360|larg=1440|alt=360|suprimir=False|texto=V.V.U.
+OBJETO PRINCIPAL|PageHeaderSection1|Text20|TextObject|esq=9480|topo=357|larg=1320|alt=363|suprimir=False|texto=DESC. 
+OBJETO PRINCIPAL|PageHeaderSection1|Text6|TextObject|esq=8160|topo=357|larg=1320|alt=363|suprimir=False|texto=V.C.T. 
+OBJETO PRINCIPAL|PageHeaderSection1|Text27|TextObject|esq=6840|topo=360|larg=1320|alt=360|suprimir=False|texto=V.C.U.
+OBJETO PRINCIPAL|PageHeaderSection1|Text25|TextObject|esq=5760|topo=357|larg=1080|alt=363|suprimir=False|texto=QTD.
+OBJETO PRINCIPAL|PageHeaderSection1|Text18|TextObject|esq=4800|topo=357|larg=960|alt=363|suprimir=False|texto=DOC.
+OBJETO PRINCIPAL|PageHeaderSection1|Text21|TextObject|esq=120|topo=360|larg=4680|alt=360|suprimir=False|texto=        Cod.  -   Produto
+OBJETO PRINCIPAL|PageHeaderSection1|cabpagamento1|FieldObject|esq=15557|topo=120|larg=763|alt=216|suprimir=True|campo={@cabpagamento}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|PageHeaderSection3|area=PageHeader|suprimir=False|altura=807
+OBJETO PRINCIPAL|PageHeaderSection3|Line10|LineObject|esq=0|topo=0|larg=16385|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection3|Line3|LineObject|esq=0|topo=797|larg=16385|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection3|Text15|TextObject|esq=120|topo=120|larg=14880|alt=226|suprimir=False|texto=Relatório Simplificado/Resumido
+OBJETO PRINCIPAL|PageHeaderSection3|Text46|TextObject|esq=15000|topo=360|larg=1320|alt=345|suprimir=False|texto=L.B. % 
+OBJETO PRINCIPAL|PageHeaderSection3|Text45|TextObject|esq=13680|topo=360|larg=1320|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO PRINCIPAL|PageHeaderSection3|Text44|TextObject|esq=12240|topo=360|larg=1440|alt=345|suprimir=False|texto=V.V.T.
+OBJETO PRINCIPAL|PageHeaderSection3|Text35|TextObject|esq=10800|topo=360|larg=1440|alt=345|suprimir=False|texto=DESC. 
+OBJETO PRINCIPAL|PageHeaderSection3|Text34|TextObject|esq=9480|topo=360|larg=1320|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO PRINCIPAL|PageHeaderSection3|Text32|TextObject|esq=8160|topo=360|larg=1320|alt=345|suprimir=False|texto=QTD.
+OBJETO PRINCIPAL|PageHeaderSection3|Text10|TextObject|esq=120|topo=360|larg=8040|alt=360|suprimir=False|texto=    Cod.  -   Cliente
+OBJETO PRINCIPAL|PageHeaderSection3|cabpagamento3|FieldObject|esq=15557|topo=120|larg=763|alt=216|suprimir=True|campo={@cabpagamento}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|GroupHeaderSection1|area=GroupHeader|suprimir=False|altura=365
+OBJETO PRINCIPAL|GroupHeaderSection1|Text1|TextObject|esq=120|topo=75|larg=16200|alt=226|suprimir=False|texto=Cliente : {documento.pessoa_id}  -  {documento.cliente_razao_social}
+SECAO PRINCIPAL|TSection4|area=Detail|suprimir=False|altura=246
+OBJETO PRINCIPAL|TSection4|MargemPercentual1|FieldObject|esq=15000|topo=0|larg=1320|alt=240|suprimir=False|campo={@MargemPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|MargemValorUnitario1|FieldObject|esq=13680|topo=0|larg=1320|alt=240|suprimir=False|campo={@MargemValorUnitario}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|valorunitario1|FieldObject|esq=10800|topo=0|larg=1440|alt=240|suprimir=False|campo={documento.valor_unitario}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|CustoTotalUnitario1|FieldObject|esq=8160|topo=0|larg=1320|alt=240|suprimir=False|campo={@CustoTotalUnitario}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|CustoUnitario1|FieldObject|esq=6840|topo=0|larg=1320|alt=240|suprimir=False|campo={@CustoUnitario}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|quantidade1|FieldObject|esq=5760|topo=0|larg=1080|alt=240|suprimir=False|campo={documento.quantidade}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|Text26|TextObject|esq=1080|topo=0|larg=240|alt=240|suprimir=False|texto= -
+OBJETO PRINCIPAL|TSection4|nomeproduto2|FieldObject|esq=1320|topo=0|larg=3480|alt=240|suprimir=False|campo={documento.nome_produto}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|DescontoItem1|FieldObject|esq=9480|topo=0|larg=1320|alt=240|suprimir=False|campo={@DescontoItem}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|CodigoProdServ1|FieldObject|esq=120|topo=0|larg=960|alt=240|suprimir=False|campo={@CodigoProdServ}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|Line9|LineObject|esq=60|topo=239|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|TSection4|nrdocumento1|FieldObject|esq=4800|topo=0|larg=960|alt=240|suprimir=False|campo={documento.id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO PRINCIPAL|TSection4|valortotalcomrateio1|FieldObject|esq=12240|topo=0|larg=1440|alt=240|suprimir=False|campo={@ValorTotalComRateio}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|GroupFooterSection2|area=GroupFooter|suprimir=False|altura=255
+OBJETO PRINCIPAL|GroupFooterSection2|TotalMargemPercentual1|FieldObject|esq=15000|topo=0|larg=1320|alt=240|suprimir=False|campo={@TotalMargemPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|SomadeMargemValorUnitario1|FieldObject|esq=13680|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@MargemValorUnitario}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|SomadeCustoTotalUnitario1|FieldObject|esq=8160|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|Somadequantidade1|FieldObject|esq=5760|topo=0|larg=1080|alt=240|suprimir=False|campo=Sum ({documento.quantidade}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|Text2|TextObject|esq=120|topo=0|larg=5640|alt=240|suprimir=False|texto=Subtotal  {documento.cliente_razao_social}:  
+OBJETO PRINCIPAL|GroupFooterSection2|Line5|LineObject|esq=120|topo=240|larg=16200|alt=0|suprimir=False
+OBJETO PRINCIPAL|GroupFooterSection2|Somadevalortotalcomrateio2|FieldObject|esq=12240|topo=0|larg=1440|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|SomadeDescontoItem1|FieldObject|esq=9480|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@DescontoItem}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=247
+OBJETO PRINCIPAL|GroupFooterSection1|TotalMargemPercentual2|FieldObject|esq=15000|topo=0|larg=1320|alt=240|suprimir=False|campo={@TotalMargemPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|SomadeMargemValorUnitario2|FieldObject|esq=13680|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@MargemValorUnitario}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|SomadeCustoTotalUnitario2|FieldObject|esq=9480|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|Somadequantidade2|FieldObject|esq=8160|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({documento.quantidade}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|Text13|TextObject|esq=720|topo=0|larg=360|alt=240|suprimir=False|texto= -
+OBJETO PRINCIPAL|GroupFooterSection1|pessoaid1|FieldObject|esq=120|topo=0|larg=600|alt=240|suprimir=False|campo={documento.pessoa_id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO PRINCIPAL|GroupFooterSection1|Somadevalortotalcomrateio1|FieldObject|esq=12240|topo=0|larg=1440|alt=240|suprimir=False|campo=Sum ({documento.valor_total_com_rateio}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|SomadeDescontoItem2|FieldObject|esq=10800|topo=0|larg=1440|alt=240|suprimir=False|campo=Sum ({@DescontoItem}, {documento.pessoa_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|Line8|LineObject|esq=120|topo=239|larg=16200|alt=0|suprimir=False
+OBJETO PRINCIPAL|GroupFooterSection1|pessoarazaosocial1|FieldObject|esq=1080|topo=0|larg=7080|alt=240|suprimir=False|campo={documento.cliente_razao_social}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|TSection7|area=ReportFooter|suprimir=False|altura=1425
+OBJETO PRINCIPAL|TSection7|Text43|TextObject|esq=15000|topo=360|larg=1320|alt=345|suprimir=False|texto=L.B. % 
+OBJETO PRINCIPAL|TSection7|Text41|TextObject|esq=13680|topo=360|larg=1320|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO PRINCIPAL|TSection7|Text39|TextObject|esq=12240|topo=360|larg=1440|alt=345|suprimir=False|texto=V.V.T.
+OBJETO PRINCIPAL|TSection7|Text37|TextObject|esq=9480|topo=360|larg=1320|alt=345|suprimir=False|texto=DESC. 
+OBJETO PRINCIPAL|TSection7|Text36|TextObject|esq=8160|topo=360|larg=1320|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO PRINCIPAL|TSection7|Text22|TextObject|esq=5760|topo=360|larg=1080|alt=345|suprimir=False|texto=QTD.
+OBJETO PRINCIPAL|TSection7|Text19|TextObject|esq=4320|topo=360|larg=1440|alt=345|suprimir=False|texto=Totalizadores:
+OBJETO PRINCIPAL|TSection7|Line7|LineObject|esq=60|topo=600|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|TSection7|TotalMargemPorcentagemGeral1|FieldObject|esq=15000|topo=600|larg=1320|alt=240|suprimir=False|campo={@TotalMargemPorcentagemGeral}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Line4|LineObject|esq=60|topo=1080|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|TSection7|MáxdeDescontoItem1|FieldObject|esq=9480|topo=600|larg=1320|alt=240|suprimir=False|campo=Sum ({@DescontoItem})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Line6|LineObject|esq=60|topo=1240|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|TSection7|MargemValorTotal1|FieldObject|esq=13680|topo=600|larg=1320|alt=240|suprimir=False|campo={@RT_MargemValorUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|CustoUnitarioTotal1|FieldObject|esq=8160|topo=600|larg=1320|alt=240|suprimir=False|campo={@RT_CustoUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|QuantidadeTotalGeral1|FieldObject|esq=5760|topo=600|larg=1080|alt=240|suprimir=False|campo={@RT_QuantidadeTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|ValorTotal1|FieldObject|esq=12240|topo=600|larg=1440|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|ReportFooterSection6|area=ReportFooter|suprimir=False|altura=1560
+OBJETO PRINCIPAL|ReportFooterSection6|Text31|TextObject|esq=15000|topo=480|larg=1320|alt=345|suprimir=False|texto=L.B. % 
+OBJETO PRINCIPAL|ReportFooterSection6|Text33|TextObject|esq=13680|topo=480|larg=1320|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO PRINCIPAL|ReportFooterSection6|Text38|TextObject|esq=12240|topo=480|larg=1440|alt=345|suprimir=False|texto=V.V.T.
+OBJETO PRINCIPAL|ReportFooterSection6|Text40|TextObject|esq=10800|topo=480|larg=1440|alt=345|suprimir=False|texto=DESC. 
+OBJETO PRINCIPAL|ReportFooterSection6|Text42|TextObject|esq=9480|topo=480|larg=1320|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO PRINCIPAL|ReportFooterSection6|Text47|TextObject|esq=8160|topo=480|larg=1320|alt=345|suprimir=False|texto=QTD.
+OBJETO PRINCIPAL|ReportFooterSection6|Text48|TextObject|esq=4320|topo=480|larg=3840|alt=345|suprimir=False|texto=Totalizadores:
+OBJETO PRINCIPAL|ReportFooterSection6|Line12|LineObject|esq=60|topo=720|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection6|TotalMargemPorcentagemGeral2|FieldObject|esq=15000|topo=720|larg=1320|alt=240|suprimir=False|campo={@TotalMargemPorcentagemGeral}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection6|Line13|LineObject|esq=60|topo=1200|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection6|SomadeDescontoItem3|FieldObject|esq=10800|topo=720|larg=1440|alt=240|suprimir=False|campo=Sum ({@DescontoItem})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection6|Line14|LineObject|esq=60|topo=1360|larg=16260|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection6|MargemValorUnitarioGeral1|FieldObject|esq=13680|topo=720|larg=1320|alt=240|suprimir=False|campo={@RT_MargemValorUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection6|CustoUnitarioGeral1|FieldObject|esq=9480|topo=720|larg=1320|alt=240|suprimir=False|campo={@RT_CustoUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection6|QuantidadeTotalGeral2|FieldObject|esq=8160|topo=720|larg=1320|alt=240|suprimir=False|campo={@RT_QuantidadeTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection6|VendaUnitarioGeral2|FieldObject|esq=12240|topo=720|larg=1440|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|ReportFooterSection4|area=ReportFooter|suprimir=False|altura=330
+OBJETO PRINCIPAL|ReportFooterSection4|Subreport2|SubreportObject|esq=0|topo=0|larg=16113|alt=308|suprimir=False|subrelatorio=SubOcultar
+SECAO PRINCIPAL|ReportFooterSection1|area=ReportFooter|suprimir=False|altura=330
+OBJETO PRINCIPAL|ReportFooterSection1|ResumoCondicaoPagamento|SubreportObject|esq=0|topo=0|larg=16113|alt=308|suprimir=False|subrelatorio=Resumo Condição de Pagamento
+SECAO PRINCIPAL|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=330
+OBJETO PRINCIPAL|ReportFooterSection2|ResumoAtendente|SubreportObject|esq=0|topo=0|larg=16113|alt=308|suprimir=False|subrelatorio=Resumo Atendente
+SECAO PRINCIPAL|ReportFooterSection5|area=ReportFooter|suprimir=False|altura=308
+OBJETO PRINCIPAL|ReportFooterSection5|Subreport3|SubreportObject|esq=0|topo=0|larg=16097|alt=308|suprimir=False|subrelatorio=Resumo por Situação
+SECAO PRINCIPAL|ReportFooterSection3|area=ReportFooter|suprimir=False|altura=5040
+OBJETO PRINCIPAL|ReportFooterSection3|Subreport1|SubreportObject|esq=0|topo=0|larg=16080|alt=360|suprimir=False|subrelatorio=Resumo Ticket Médio Veículo
+OBJETO PRINCIPAL|ReportFooterSection3|cabpagamento2|FieldObject|esq=120|topo=360|larg=6720|alt=216|suprimir=True|campo={@cabpagamento}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|Text52|TextObject|esq=720|topo=3360|larg=2040|alt=240|suprimir=False|texto=Total Geral Liquido:
+OBJETO PRINCIPAL|ReportFooterSection3|Text53|TextObject|esq=720|topo=3000|larg=2040|alt=240|suprimir=False|texto=Total Descontos:
+OBJETO PRINCIPAL|ReportFooterSection3|Text55|TextObject|esq=720|topo=2640|larg=2040|alt=240|suprimir=False|texto=Total Geral Bruto:
+OBJETO PRINCIPAL|ReportFooterSection3|Text56|TextObject|esq=720|topo=2280|larg=2040|alt=240|suprimir=False|texto=Total Serviços:
+OBJETO PRINCIPAL|ReportFooterSection3|Text57|TextObject|esq=720|topo=1920|larg=2040|alt=240|suprimir=False|texto=Total Produtos:
+OBJETO PRINCIPAL|ReportFooterSection3|TotalGeralBruto1|FieldObject|esq=2760|topo=2640|larg=1920|alt=240|suprimir=False|campo={@TotalGeralBruto}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|ValorTotalGeralDesconto1|FieldObject|esq=2760|topo=3000|larg=1920|alt=240|suprimir=False|campo={@ValorTotalGeralDesconto}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|Line20|LineObject|esq=720|topo=2160|larg=3960|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line21|LineObject|esq=720|topo=2520|larg=3960|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line22|LineObject|esq=720|topo=2880|larg=3960|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line23|LineObject|esq=720|topo=3240|larg=3960|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line24|LineObject|esq=720|topo=3600|larg=3960|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Text51|TextObject|esq=720|topo=1440|larg=3960|alt=360|suprimir=False|texto=VALOR GERAL
+OBJETO PRINCIPAL|ReportFooterSection3|Text58|TextObject|esq=6000|topo=2280|larg=2160|alt=240|suprimir=False|texto=Lucratividade:
+OBJETO PRINCIPAL|ReportFooterSection3|Text59|TextObject|esq=6000|topo=3000|larg=2160|alt=240|suprimir=False|texto=Ticket Médio S/Lucro:
+OBJETO PRINCIPAL|ReportFooterSection3|Text60|TextObject|esq=6000|topo=2640|larg=2160|alt=240|suprimir=False|texto=Ticket Médio S/Venda:
+OBJETO PRINCIPAL|ReportFooterSection3|Text61|TextObject|esq=6000|topo=1920|larg=2160|alt=240|suprimir=False|texto=Total Vendas Orçadas:
+OBJETO PRINCIPAL|ReportFooterSection3|DistinctCountdenrdocumento2|FieldObject|esq=8160|topo=1920|larg=1920|alt=240|suprimir=False|campo=DistinctCount ({documento.id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|TicketMedioVendaOS2|FieldObject|esq=8160|topo=2640|larg=1920|alt=240|suprimir=False|campo={@TicketMedioVendaOS}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|TicketMedioLucroOS2|FieldObject|esq=8160|topo=3000|larg=1920|alt=240|suprimir=False|campo={@TicketMedioLucroOS}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|Line19|LineObject|esq=6000|topo=2160|larg=4080|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line25|LineObject|esq=6000|topo=2520|larg=4080|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line26|LineObject|esq=6000|topo=2880|larg=4080|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Line27|LineObject|esq=6000|topo=3240|larg=4080|alt=0|suprimir=False
+OBJETO PRINCIPAL|ReportFooterSection3|Text62|TextObject|esq=6000|topo=1440|larg=4080|alt=360|suprimir=False|texto=TOTAL ORÇADO
+OBJETO PRINCIPAL|ReportFooterSection3|Text63|TextObject|esq=11400|topo=1440|larg=4080|alt=360|suprimir=False|texto=TOTAL DE VEICULOS
+OBJETO PRINCIPAL|ReportFooterSection3|TotalGeralProdutos1|FieldObject|esq=2760|topo=1920|larg=1920|alt=240|suprimir=False|campo={@RT_TotalGeralProdutos}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|TotalGeralServicos1|FieldObject|esq=2760|topo=2280|larg=1920|alt=240|suprimir=False|campo={@RT_TotalGeralServicos}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|VendaUnitarioGeral1|FieldObject|esq=2760|topo=3360|larg=1920|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|ReportFooterSection3|MargemValorUnitarioGeral2|FieldObject|esq=8160|topo=2280|larg=1920|alt=240|suprimir=False|campo={@RT_MargemValorUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|TSection3|area=PageFooter|suprimir=False|altura=346
+OBJETO PRINCIPAL|TSection3|Text11|TextObject|esq=120|topo=120|larg=4158|alt=226|suprimir=False|texto=PrintDate - PrintTime
+OBJETO PRINCIPAL|TSection3|NomeAplicativo1|FieldObject|esq=120|topo=120|larg=16200|alt=221|suprimir=False|campo={@NomeAplicativo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection3|Line2|LineObject|esq=60|topo=0|larg=16260|alt=0|suprimir=False
+## [PRINCIPAL] Condicoes de supressao (RAS)
+CONDOBJ PRINCIPAL|PageHeaderSection2|Logotipo1|[] pagenumber <> 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Empresa1|[] PageNumber <> 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Empresa2|[] PageNumber = 1
+CONDSEC PRINCIPAL|PageHeaderSection1|[] {@Simplificado} = 1 or {@cabpagamento} = true
+CONDSEC PRINCIPAL|PageHeaderSection3|[] {@Simplificado} = 0 or {@cabpagamento} = true
+CONDSEC PRINCIPAL|GroupHeaderSection1|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|TSection4|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|TSection4|[] 
+CONDSEC PRINCIPAL|GroupFooterSection2|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|GroupFooterSection1|[] {@Simplificado} = 0
+CONDSEC PRINCIPAL|TSection7|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|ReportFooterSection6|[] {@Simplificado} = 0
+## [SUB:Resumo Atendente] Tabelas
+TABELA SUB:Resumo Atendente|documento|campos=517
+## [SUB:Resumo Atendente] Selecao de registros e grupos
+SELECAO_REGISTROS SUB:Resumo Atendente|
+SELECAO_GRUPOS SUB:Resumo Atendente|
+## [SUB:Resumo Atendente] Ordenacao de registros (SortFields)
+ORDENACAO SUB:Resumo Atendente|campo={documento.vendedor_id}|direcao=AscendingOrder
+## [SUB:Resumo Atendente] Grupos
+## [SUB:Resumo Atendente] Resumos (SummaryFields)
+RESUMO SUB:Resumo Atendente|DistinctCount ({documento.id}, {documento.vendedor_id})|operacao=DistinctCount
+RESUMO SUB:Resumo Atendente|Sum ({@CustoTotalUnitario}, {documento.vendedor_id})|operacao=Sum
+RESUMO SUB:Resumo Atendente|Sum ({@DescontoItem}, {documento.vendedor_id})|operacao=Sum
+RESUMO SUB:Resumo Atendente|Sum ({@ValorTotalComRateio}, {documento.vendedor_id})|operacao=Sum
+RESUMO SUB:Resumo Atendente|DistinctCount ({documento.id})|operacao=DistinctCount
+RESUMO SUB:Resumo Atendente|Sum ({@DescontoItem})|operacao=Sum
+## [SUB:Resumo Atendente] Formulas (texto integral)
+FORMULA SUB:Resumo Atendente|@MargemValorUnitario|{documento.valor_total} - {@CustoTotalUnitario}
+FORMULA SUB:Resumo Atendente|@DescontoItem|if {documento.valor_desconto_rateio} > 0 then     {documento.valor_desconto_rateio} else     {@FaltaM8_valor_desconto_item}
+FORMULA SUB:Resumo Atendente|@CustoTotalUnitario|{@CustoUnitario} * {documento.quantidade}     
+FORMULA SUB:Resumo Atendente|@CustoUnitario|if {documento.servico} = 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} > 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} = 0 then     {documento.valor_custo_ultima_compra}  else     0.00 
+FORMULA SUB:Resumo Atendente|@LucroAtendente|Sum ({@ValorTotalComRateio}, {documento.vendedor_id})  - Sum ({@CustoTotalUnitario}, {documento.vendedor_id}) 
+FORMULA SUB:Resumo Atendente|@LucroAtendentePercentual|if {@LucroAtendente} > 0 and Sum ({@ValorTotalComRateio}, {documento.vendedor_id}) > 0 then     ({@LucroAtendente} / Sum ({@ValorTotalComRateio}, {documento.vendedor_id}))*100  else if {@LucroAtendente} = 0 then    0  else     -100 
+FORMULA SUB:Resumo Atendente|@TotalLucroAtendentePercentual|if {@TotalMargemAtendente} <> 0 and {@RT_VendaUnitarioGeral} > 0 then     ({@TotalMargemAtendente} / {@RT_VendaUnitarioGeral}) * 100  else if {@TotalMargemAtendente} = 0 then     0  else     -100 
+FORMULA SUB:Resumo Atendente|@TotalMargemAtendente|{@RT_VendaUnitarioGeral} - {@RT_CustoTotalGeral}
+FORMULA SUB:Resumo Atendente|@RankingAtendente|Sum ({@ValorTotalComRateio}, {documento.vendedor_id}) / sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Atendente|@RankingAtendentes|Sum ({@ValorTotalComRateio}, {documento.vendedor_id}) / sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Atendente|@MediaVeiculo|({@RT_ValorVendaPorVeiculo} / {@RT_VeiculoAtendente})
+FORMULA SUB:Resumo Atendente|@ValorTotalComRateio|(if isnull({documento.valor_total}) then 0 else {documento.valor_total}) - (if isnull({documento.valor_desconto_rateio}) then 0 else {documento.valor_desconto_rateio})
+FORMULA SUB:Resumo Atendente|@FaltaM8_valor_desconto_item|if isnull({documento.id}) then 0 else {documento.id} * 0
+FORMULA SUB:Resumo Atendente|@RTF_VeiculoAtendente|if ({documento.veiculo_placa} <> ' ' or {documento.veiculo_placa} <> '') then {documento.id} else 0
+FORMULA SUB:Resumo Atendente|@RTF_ValorVendaPorVeiculo|if ({documento.veiculo_placa} <> ' ') then {@ValorTotalComRateio} else 0
+FORMULA SUB:Resumo Atendente|@RTF_GeralValorVendaPorVeiculo|if ({documento.veiculo_placa} <> ' ') then {@ValorTotalComRateio} else 0
+FORMULA SUB:Resumo Atendente|@RTF_GeralVeiculoAtendente|if ({documento.veiculo_placa} <> ' ' or {documento.veiculo_placa} <> '') then {documento.id} else 0
+FORMULA SUB:Resumo Atendente|@RT_ValorUnitarioGeral|Sum ({documento.valor_unitario})
+FORMULA SUB:Resumo Atendente|@RT_VendaUnitarioGeral|Sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Atendente|@RT_MargemValorUnitarioGeral|Sum ({@MargemValorUnitario})
+FORMULA SUB:Resumo Atendente|@RT_CustoUnitarioGeral|Sum ({@CustoUnitario})
+FORMULA SUB:Resumo Atendente|@RT_CustoTotalGeral|Sum ({@CustoTotalUnitario})
+FORMULA SUB:Resumo Atendente|@RT_TotalVendaGeral|Sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Atendente|@RT_VeiculoAtendente|DistinctCount ({@RTF_VeiculoAtendente}, {documento.vendedor_id})
+FORMULA SUB:Resumo Atendente|@RT_ValorVendaPorVeiculo|Sum ({@RTF_ValorVendaPorVeiculo}, {documento.vendedor_id})
+FORMULA SUB:Resumo Atendente|@RT_GeralValorVendaPorVeiculo|Sum ({@RTF_GeralValorVendaPorVeiculo})
+FORMULA SUB:Resumo Atendente|@RT_GeralVeiculoAtendente|DistinctCount ({@RTF_GeralVeiculoAtendente})
+## [SUB:Resumo Atendente] Secoes e objetos
+SECAO SUB:Resumo Atendente|ReportHeaderSection1|area=ReportHeader|suprimir=False|altura=270
+SECAO SUB:Resumo Atendente|ReportHeaderSection2|area=ReportHeader|suprimir=False|altura=868
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text46|TextObject|esq=14880|topo=480|larg=1080|alt=240|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text45|TextObject|esq=13680|topo=480|larg=1200|alt=240|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text44|TextObject|esq=12480|topo=480|larg=1200|alt=240|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text35|TextObject|esq=11340|topo=480|larg=1140|alt=240|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text34|TextObject|esq=9945|topo=480|larg=1395|alt=240|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text2|TextObject|esq=1080|topo=480|larg=4605|alt=240|suprimir=False|texto=ATENDENTE
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text3|TextObject|esq=120|topo=480|larg=600|alt=240|suprimir=False|texto=ID
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text1|TextObject|esq=120|topo=120|larg=15840|alt=240|suprimir=False|texto=RESUMO POR ATENDENTES
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text6|TextObject|esq=720|topo=480|larg=360|alt=240|suprimir=False|texto=-
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Line4|LineObject|esq=0|topo=851|larg=16119|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Line2|LineObject|esq=0|topo=0|larg=16119|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text5|TextObject|esq=5685|topo=480|larg=855|alt=240|suprimir=False|texto=Q.V.A
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text13|TextObject|esq=6540|topo=480|larg=1125|alt=240|suprimir=False|texto=V.P.A
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text8|TextObject|esq=7665|topo=480|larg=1140|alt=240|suprimir=False|texto=V.P.V
+OBJETO SUB:Resumo Atendente|ReportHeaderSection2|Text14|TextObject|esq=8805|topo=480|larg=1140|alt=240|suprimir=False|texto=M.P.V
+SECAO SUB:Resumo Atendente|GroupHeaderSection1|area=GroupHeader|suprimir=False|altura=0
+SECAO SUB:Resumo Atendente|DetailSection1|area=Detail|suprimir=False|altura=0
+SECAO SUB:Resumo Atendente|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=242
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|Text4|TextObject|esq=720|topo=0|larg=360|alt=240|suprimir=False|texto=-
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|Line1|LineObject|esq=120|topo=239|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|LucroAtendente1|FieldObject|esq=13680|topo=0|larg=1200|alt=214|suprimir=False|campo={@LucroAtendente}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|LucroAtendentePercentual1|FieldObject|esq=14880|topo=0|larg=1080|alt=214|suprimir=False|campo={@LucroAtendentePercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|Text9|TextObject|esq=6540|topo=0|larg=1125|alt=240|suprimir=False|texto={@RT_VeiculoAtendente}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|MediaVeiculo1|FieldObject|esq=8805|topo=0|larg=1140|alt=240|suprimir=False|campo={@MediaVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|atendenteid1|FieldObject|esq=120|topo=0|larg=600|alt=216|suprimir=False|campo={documento.vendedor_id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|atendenterazaosocial1|FieldObject|esq=1080|topo=0|larg=4605|alt=240|suprimir=False|campo={documento.vendedor_razao_social}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|ValorVendaPorVeiculo1|FieldObject|esq=7665|topo=0|larg=1140|alt=240|suprimir=False|campo={@RT_ValorVendaPorVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|Somadevalortotalcomrateio2|FieldObject|esq=12480|topo=0|larg=1200|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio}, {documento.vendedor_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|SomadeDescontoItem2|FieldObject|esq=11340|topo=0|larg=1140|alt=240|suprimir=False|campo=Sum ({@DescontoItem}, {documento.vendedor_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|SomadeCustoTotalUnitario1|FieldObject|esq=9945|topo=0|larg=1395|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.vendedor_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|GroupFooterSection1|DistinctCountdeid1|FieldObject|esq=5685|topo=0|larg=855|alt=240|suprimir=False|campo=DistinctCount ({documento.id}, {documento.vendedor_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+SECAO SUB:Resumo Atendente|ReportFooterSection1|area=ReportFooter|suprimir=False|altura=1080
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|SomadeDescontoItem1|FieldObject|esq=11340|topo=360|larg=1140|alt=240|suprimir=False|campo=Sum ({@DescontoItem})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Line7|LineObject|esq=120|topo=360|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text43|TextObject|esq=14880|topo=120|larg=1080|alt=345|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text41|TextObject|esq=13680|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text39|TextObject|esq=12480|topo=120|larg=1200|alt=345|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text37|TextObject|esq=11340|topo=120|larg=1140|alt=345|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text36|TextObject|esq=9945|topo=120|larg=1395|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text19|TextObject|esq=120|topo=120|larg=5565|alt=345|suprimir=False|texto=Totalizadores:
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Line6|LineObject|esq=120|topo=775|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Line5|LineObject|esq=120|topo=895|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|TotalMargemAtendente1|FieldObject|esq=13680|topo=360|larg=1200|alt=240|suprimir=False|campo={@TotalMargemAtendente}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|TotalLucroCondicaoPercentual1|FieldObject|esq=14880|topo=360|larg=1080|alt=214|suprimir=False|campo={@TotalLucroAtendentePercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text11|TextObject|esq=7665|topo=120|larg=1140|alt=360|suprimir=False|texto=V.P.V
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text12|TextObject|esq=6540|topo=120|larg=1125|alt=360|suprimir=False|texto=V.P.A
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text7|TextObject|esq=5685|topo=120|larg=855|alt=360|suprimir=False|texto=Q.V.A
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|Text10|TextObject|esq=6540|topo=360|larg=1125|alt=240|suprimir=False|texto={@RT_GeralVeiculoAtendente}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|DistinctCountdeid2|FieldObject|esq=5685|topo=360|larg=855|alt=240|suprimir=False|campo=DistinctCount ({documento.id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|VendaUnitarioGeral1|FieldObject|esq=12480|topo=360|larg=1200|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|CustoTotalGeral1|FieldObject|esq=9945|topo=360|larg=1395|alt=245|suprimir=False|campo={@RT_CustoTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Atendente|ReportFooterSection1|GeralValorVendaPorVeiculo1|FieldObject|esq=7665|topo=360|larg=1140|alt=245|suprimir=False|campo={@RT_GeralValorVendaPorVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo Atendente|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=5640
+OBJETO SUB:Resumo Atendente|ReportFooterSection2|Ranking_Atendentes|ChartObject|esq=1320|topo=360|larg=12840|alt=5040|suprimir=False|membros=Border,Height,Kind,Left,Name,ObjectFormat,Top,Width
+SUB SUB:Resumo Atendente erro RAS: Falha na invocação do método porque [CrystalDecisions.ReportAppServer.Controllers.SubreportControllerClass] não contém um método denominado 'GetSubreportDocument'.
+## [SUB:Resumo Condição de Pagamento] Tabelas
+TABELA SUB:Resumo Condição de Pagamento|documento|campos=517
+## [SUB:Resumo Condição de Pagamento] Selecao de registros e grupos
+SELECAO_REGISTROS SUB:Resumo Condição de Pagamento|
+SELECAO_GRUPOS SUB:Resumo Condição de Pagamento|
+## [SUB:Resumo Condição de Pagamento] Ordenacao de registros (SortFields)
+ORDENACAO SUB:Resumo Condição de Pagamento|campo={documento.condicao_pagamento_id}|direcao=AscendingOrder
+## [SUB:Resumo Condição de Pagamento] Grupos
+## [SUB:Resumo Condição de Pagamento] Resumos (SummaryFields)
+RESUMO SUB:Resumo Condição de Pagamento|Sum ({@CustoTotalUnitario}, {documento.condicao_pagamento_id})|operacao=Sum
+RESUMO SUB:Resumo Condição de Pagamento|Sum ({@DescontoItem}, {documento.condicao_pagamento_id})|operacao=Sum
+RESUMO SUB:Resumo Condição de Pagamento|Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id})|operacao=Sum
+RESUMO SUB:Resumo Condição de Pagamento|Sum ({@DescontoItem})|operacao=Sum
+## [SUB:Resumo Condição de Pagamento] Formulas (texto integral)
+FORMULA SUB:Resumo Condição de Pagamento|@MargemValorUnitario|{documento.valor_total} - {@CustoTotalUnitario}
+FORMULA SUB:Resumo Condição de Pagamento|@CustoUnitario|if {documento.servico} = 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} > 0 then     {documento.custo_item}  else if {documento.servico} = 1 and {documento.custo_item} = 0 then     {documento.valor_custo_ultima_compra}  else     0.00 
+FORMULA SUB:Resumo Condição de Pagamento|@CustoTotalUnitario|{@CustoUnitario} * {documento.quantidade}                
+FORMULA SUB:Resumo Condição de Pagamento|@DescontoItem|if {documento.valor_desconto_rateio} > 0 then     {documento.valor_desconto_rateio} else     {@FaltaM8_valor_desconto_item}
+FORMULA SUB:Resumo Condição de Pagamento|@LucroCondicao|Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id})  - Sum ({@CustoTotalUnitario}, {documento.condicao_pagamento_id})
+FORMULA SUB:Resumo Condição de Pagamento|@TotalMargemCondicao|{@RT_VendaUnitarioGeral} - {@RT_CustoTotalGeral}
+FORMULA SUB:Resumo Condição de Pagamento|@LucroCondicaoPercentual|if {@LucroCondicao} > 0 and Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id}) > 0 then     ({@LucroCondicao} / Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id}))*100  else if {@LucroCondicao} = 0 then    0  else     -100        
+FORMULA SUB:Resumo Condição de Pagamento|@TotalLucroCondicaoPercentual|if {@TotalMargemCondicao} <> 0 and {@RT_VendaUnitarioGeral} > 0 then     ({@TotalMargemCondicao} / {@RT_VendaUnitarioGeral}) * 100  else if {@TotalMargemCondicao} = 0 then     0  else     -100 
+FORMULA SUB:Resumo Condição de Pagamento|@RankingCondPagamento|Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id}) / sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Condição de Pagamento|@ValorTotalComRateio|(if isnull({documento.valor_total}) then 0 else {documento.valor_total}) - (if isnull({documento.valor_desconto_rateio}) then 0 else {documento.valor_desconto_rateio})
+FORMULA SUB:Resumo Condição de Pagamento|@FaltaM8_valor_desconto_item|if isnull({documento.id}) then 0 else {documento.id} * 0
+FORMULA SUB:Resumo Condição de Pagamento|@RT_MargemValorUnitarioGeral|Sum ({@MargemValorUnitario})
+FORMULA SUB:Resumo Condição de Pagamento|@RT_VendaUnitarioGeral|Sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Condição de Pagamento|@RT_ValorUnitarioGeral|Sum ({documento.valor_unitario})
+FORMULA SUB:Resumo Condição de Pagamento|@RT_CustoUnitarioGeral|Sum ({@CustoUnitario})
+FORMULA SUB:Resumo Condição de Pagamento|@RT_CustoTotalGeral|Sum ({@CustoTotalUnitario})
+FORMULA SUB:Resumo Condição de Pagamento|@RT_TotalVendaGeral|Sum ({@ValorTotalComRateio})
+## [SUB:Resumo Condição de Pagamento] Secoes e objetos
+SECAO SUB:Resumo Condição de Pagamento|ReportHeaderSection2|area=ReportHeader|suprimir=False|altura=290
+SECAO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|area=ReportHeader|suprimir=False|altura=896
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text46|TextObject|esq=14760|topo=480|larg=1200|alt=360|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text45|TextObject|esq=13560|topo=480|larg=1200|alt=360|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text44|TextObject|esq=12360|topo=480|larg=1200|alt=360|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text35|TextObject|esq=11070|topo=480|larg=1290|alt=360|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text34|TextObject|esq=9660|topo=480|larg=1410|alt=360|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text2|TextObject|esq=1200|topo=480|larg=8460|alt=360|suprimir=False|texto=COND. DE PAGAMENTO
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text3|TextObject|esq=120|topo=480|larg=720|alt=360|suprimir=False|texto=ID
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text1|TextObject|esq=120|topo=60|larg=15840|alt=240|suprimir=False|texto=RESUMO CONDIÇÃO DE PAGAMENTO
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Text6|TextObject|esq=840|topo=480|larg=360|alt=360|suprimir=False|texto=-
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Line2|LineObject|esq=0|topo=0|larg=16117|alt=0|suprimir=False
+OBJETO SUB:Resumo Condição de Pagamento|ReportHeaderSection1|Line3|LineObject|esq=0|topo=876|larg=16119|alt=0|suprimir=False
+SECAO SUB:Resumo Condição de Pagamento|GroupHeaderSection1|area=GroupHeader|suprimir=False|altura=0
+SECAO SUB:Resumo Condição de Pagamento|DetailSection1|area=Detail|suprimir=False|altura=0
+SECAO SUB:Resumo Condição de Pagamento|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=242
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|condicaopagamentonome1|FieldObject|esq=1200|topo=0|larg=8460|alt=240|suprimir=False|campo={documento.condicao_pagamento_nome}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|Somadevalortotalcomrateio2|FieldObject|esq=12360|topo=0|larg=1200|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio}, {documento.condicao_pagamento_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|SomadeCustoTotalUnitario1|FieldObject|esq=9660|topo=0|larg=1410|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.condicao_pagamento_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|condicaopagamentoid1|FieldObject|esq=120|topo=0|larg=720|alt=240|suprimir=False|campo={documento.condicao_pagamento_id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|SomadeDescontoItem2|FieldObject|esq=11070|topo=0|larg=1290|alt=240|suprimir=False|campo=Sum ({@DescontoItem}, {documento.condicao_pagamento_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|Text7|TextObject|esq=840|topo=0|larg=360|alt=240|suprimir=False|texto=-
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|Line1|LineObject|esq=120|topo=239|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|LucroCondicao1|FieldObject|esq=13560|topo=0|larg=1200|alt=214|suprimir=False|campo={@LucroCondicao}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|GroupFooterSection1|LucroCondicaoPercentual1|FieldObject|esq=14760|topo=0|larg=1200|alt=214|suprimir=False|campo={@LucroCondicaoPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo Condição de Pagamento|ReportFooterSection1|area=ReportFooter|suprimir=False|altura=1080
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|SomadeDescontoItem1|FieldObject|esq=11070|topo=360|larg=1290|alt=240|suprimir=False|campo=Sum ({@DescontoItem})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Line7|LineObject|esq=120|topo=360|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text43|TextObject|esq=14760|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text41|TextObject|esq=13560|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text39|TextObject|esq=12360|topo=120|larg=1200|alt=345|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text37|TextObject|esq=11070|topo=120|larg=1290|alt=345|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text36|TextObject|esq=9660|topo=120|larg=1410|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Text19|TextObject|esq=120|topo=120|larg=9540|alt=480|suprimir=False|texto=Totalizadores:
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Line6|LineObject|esq=120|topo=775|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|Line5|LineObject|esq=120|topo=895|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|TotalMargemCondicao1|FieldObject|esq=13560|topo=360|larg=1200|alt=240|suprimir=False|campo={@TotalMargemCondicao}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|TotalLucroCondicaoPercentual1|FieldObject|esq=14760|topo=360|larg=1200|alt=240|suprimir=False|campo={@TotalLucroCondicaoPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|VendaUnitarioGeral1|FieldObject|esq=12360|topo=360|larg=1200|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection1|CustoTotalGeral1|FieldObject|esq=9660|topo=360|larg=1410|alt=245|suprimir=False|campo={@RT_CustoTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo Condição de Pagamento|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=5640
+OBJETO SUB:Resumo Condição de Pagamento|ReportFooterSection2|Ranking_Atendentes|ChartObject|esq=1440|topo=240|larg=12720|alt=5160|suprimir=False|membros=Border,Height,Kind,Left,Name,ObjectFormat,Top,Width
+SUB SUB:Resumo Condição de Pagamento erro RAS: Falha na invocação do método porque [CrystalDecisions.ReportAppServer.Controllers.SubreportControllerClass] não contém um método denominado 'GetSubreportDocument'.
+## [SUB:Resumo Ticket Médio Veículo] Tabelas
+TABELA SUB:Resumo Ticket Médio Veículo|documento|campos=517
+## [SUB:Resumo Ticket Médio Veículo] Selecao de registros e grupos
+SELECAO_REGISTROS SUB:Resumo Ticket Médio Veículo| (  {documento.veiculo_placa} <> ""  )  
+SELECAO_GRUPOS SUB:Resumo Ticket Médio Veículo|
+## [SUB:Resumo Ticket Médio Veículo] Ordenacao de registros (SortFields)
+ORDENACAO SUB:Resumo Ticket Médio Veículo|campo={documento.veiculo_placa}|direcao=AscendingOrder
+## [SUB:Resumo Ticket Médio Veículo] Grupos
+## [SUB:Resumo Ticket Médio Veículo] Resumos (SummaryFields)
+RESUMO SUB:Resumo Ticket Médio Veículo|Sum ({@CustoTotalUnitario}, {documento.veiculo_placa})|operacao=Sum
+RESUMO SUB:Resumo Ticket Médio Veículo|Sum ({@ValorTotalComRateio}, {documento.veiculo_placa})|operacao=Sum
+RESUMO SUB:Resumo Ticket Médio Veículo|DistinctCount ({documento.veiculo_placa})|operacao=DistinctCount
+RESUMO SUB:Resumo Ticket Médio Veículo|Sum ({@ValorTotalComRateio})|operacao=Sum
+## [SUB:Resumo Ticket Médio Veículo] Formulas (texto integral)
+FORMULA SUB:Resumo Ticket Médio Veículo|@LucroPercentagemTotal|sum({@LucroReais}, {documento.veiculo_placa}) / sum({@VendaTotal},{documento.veiculo_placa}) * 100
+FORMULA SUB:Resumo Ticket Médio Veículo|@LucroReais|//{documento.valor_total} - {@CustoTotal} - ({@FaltaM8_valor_desconto_item} + {documento.valor_desconto_rateio}) {@ValorTotalComRateio} - {@CustoTotal} //{documento.valor_total} - ({documento.quantidade} * {documento.custo_item})
+FORMULA SUB:Resumo Ticket Médio Veículo|@VendaTotal|//({documento.valor_unitario} * {documento.quantidade}) {@ValorTotalComRateio}
+FORMULA SUB:Resumo Ticket Médio Veículo|@CustoTotal|//{documento.custo_item} * {documento.quantidade}  if {documento.servico} = 0 and {documento.valor_custo_ultima_compra} > 0 then          {documento.valor_custo_ultima_compra} * {documento.quantidade}  else  0.00         
+FORMULA SUB:Resumo Ticket Médio Veículo|@TicketMedioLucro|if {@TotalMargemVeiculo} <> 0 then    {@TotalMargemVeiculo} / DistinctCount ({documento.veiculo_placa})  else     0 
+FORMULA SUB:Resumo Ticket Médio Veículo|@TicketMedioVenda|IF Sum ({@VendaTotal}) > 0 THEN Sum ({@ValorTotalComRateio}) / DistinctCount ({documento.veiculo_placa}) ELSE 0   
+FORMULA SUB:Resumo Ticket Médio Veículo|@CustoTotalUnitario|if {documento.servico} = 0 and {documento.custo_item} > 0 then          {documento.custo_item} * {documento.quantidade}  else if {documento.servico} = 1 and {documento.custo_item} > 0 then          {documento.custo_item} * {documento.quantidade}  else if {documento.servico} = 1 and {documento.custo_item} = 0 then          {documento.valor_custo_ultima_compra} * {documento.quantidade}  else 0.00               
+FORMULA SUB:Resumo Ticket Médio Veículo|@MargemValorUnitario|{documento.valor_total} - {@CustoTotalUnitario}
+FORMULA SUB:Resumo Ticket Médio Veículo|@TotalMargemPercentual|if Sum ({@CustoTotalUnitario}, {documento.veiculo_placa}) > 0 and Sum ({@ValorTotalComRateio}, {documento.veiculo_placa}) > 0 then    (Sum ({@MargemValorUnitario}, {documento.veiculo_placa}) / Sum ({@ValorTotalComRateio}, {documento.veiculo_placa})) * 100  else if Sum ({@CustoTotalUnitario}, {documento.veiculo_placa}) > 0 and Sum ({@ValorTotalComRateio}, {documento.veiculo_placa}) = 0 then     -100.00  else      0.00
+FORMULA SUB:Resumo Ticket Médio Veículo|@TotalMargemPorcentagemGeral|if {@RT_CustoUnitarioGeral} > 0 then             ({@RT_MargemValorUnitarioGeral} / {@RT_TotalVendaGeral}) * 100  else      0.00
+FORMULA SUB:Resumo Ticket Médio Veículo|@TotalDeProdutos|
+FORMULA SUB:Resumo Ticket Médio Veículo|@LucroVeiculo|Sum ({@ValorTotalComRateio}, {documento.veiculo_placa}) - Sum ({@CustoTotalUnitario}, {documento.veiculo_placa})
+FORMULA SUB:Resumo Ticket Médio Veículo|@LucroVeiculoPercentual|if {@LucroVeiculo} > 0 and Sum ({@ValorTotalComRateio}, {documento.veiculo_placa}) > 0 then     ({@LucroVeiculo} / Sum ({@ValorTotalComRateio}, {documento.veiculo_placa}))*100  else if {@LucroVeiculo} = 0 then    0  else     -100
+FORMULA SUB:Resumo Ticket Médio Veículo|@TotalLucroVeiculoPercentual|if {@TotalMargemVeiculo} <> 0 and {@RT_VendaUnitarioGeral} > 0 then     ({@TotalMargemVeiculo} / {@RT_VendaUnitarioGeral}) * 100  else if {@TotalMargemVeiculo} = 0 then     0  else     -100 
+FORMULA SUB:Resumo Ticket Médio Veículo|@TotalMargemVeiculo|{@RT_VendaUnitarioGeral} - {@RT_CustoTotalGeral}
+FORMULA SUB:Resumo Ticket Médio Veículo|@ValorTotalComRateio|(if isnull({documento.valor_total}) then 0 else {documento.valor_total}) - (if isnull({documento.valor_desconto_rateio}) then 0 else {documento.valor_desconto_rateio})
+FORMULA SUB:Resumo Ticket Médio Veículo|@FaltaM8_valor_desconto_item|if isnull({documento.id}) then 0 else {documento.id} * 0
+FORMULA SUB:Resumo Ticket Médio Veículo|@RT_MargemValorUnitarioGeral|Sum ({@MargemValorUnitario})
+FORMULA SUB:Resumo Ticket Médio Veículo|@RT_VendaUnitarioGeral|Sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo Ticket Médio Veículo|@RT_CustoTotalGeral|Sum ({@CustoTotalUnitario})
+FORMULA SUB:Resumo Ticket Médio Veículo|@RT_CustoUnitarioGeral|Sum ({@CustoTotalUnitario})
+FORMULA SUB:Resumo Ticket Médio Veículo|@RT_TotalVendaGeral|Sum ({@ValorTotalComRateio})
+## [SUB:Resumo Ticket Médio Veículo] Secoes e objetos
+SECAO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection1|area=ReportHeader|suprimir=False|altura=263
+SECAO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|area=ReportHeader|suprimir=False|altura=837
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text46|TextObject|esq=14760|topo=480|larg=1200|alt=225|suprimir=True|texto=L.B. % 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text45|TextObject|esq=13560|topo=480|larg=1200|alt=225|suprimir=True|texto=L.B.$ 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text44|TextObject|esq=12240|topo=480|larg=1320|alt=225|suprimir=True|texto=V.V.T.
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text34|TextObject|esq=11160|topo=480|larg=1080|alt=240|suprimir=True|texto=V.C.T. 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text2|TextObject|esq=120|topo=120|larg=15840|alt=240|suprimir=False|texto=RESUMO GERAL
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Text4|TextObject|esq=120|topo=480|larg=11040|alt=240|suprimir=True|texto=VEÍCULO - PLACA
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Line9|LineObject|esq=0|topo=0|larg=16119|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportHeaderSection2|Line6|LineObject|esq=0|topo=817|larg=16119|alt=0|suprimir=False
+SECAO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|area=GroupHeader|suprimir=True|altura=259
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|Text3|TextObject|esq=120|topo=0|larg=11040|alt=218|suprimir=False|texto={documento.veiculo_modelo} - {documento.veiculo_placa}
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|Line19|LineObject|esq=120|topo=239|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|LucroVeiculo1|FieldObject|esq=13560|topo=0|larg=1200|alt=214|suprimir=False|campo={@LucroVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|LucroVeiculoPercentual1|FieldObject|esq=14760|topo=0|larg=1200|alt=214|suprimir=False|campo={@LucroVeiculoPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|SomadeCustoTotalUnitario1|FieldObject|esq=11160|topo=0|larg=1080|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.veiculo_placa})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|GroupHeaderSection1|Somadevalortotalcomrateio2|FieldObject|esq=12240|topo=0|larg=1320|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio}, {documento.veiculo_placa})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo Ticket Médio Veículo|DetailSection1|area=Detail|suprimir=False|altura=0
+SECAO SUB:Resumo Ticket Médio Veículo|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=0
+SECAO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|area=ReportFooter|suprimir=True|altura=1020
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Text9|TextObject|esq=14760|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Text10|TextObject|esq=13560|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Text11|TextObject|esq=12240|topo=120|larg=1320|alt=345|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Text12|TextObject|esq=11160|topo=120|larg=1080|alt=360|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Text13|TextObject|esq=120|topo=120|larg=11040|alt=345|suprimir=False|texto=Totalizadores:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Line16|LineObject|esq=120|topo=360|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Line17|LineObject|esq=120|topo=840|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|Line18|LineObject|esq=120|topo=960|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|TotalMargemVeiculo1|FieldObject|esq=13560|topo=360|larg=1200|alt=240|suprimir=False|campo={@TotalMargemVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|TotalLucroVeiculoPercentual1|FieldObject|esq=14760|topo=360|larg=1200|alt=214|suprimir=False|campo={@TotalLucroVeiculoPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|VendaUnitarioGeral2|FieldObject|esq=12240|topo=360|larg=1320|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection1|CustoTotalGeral2|FieldObject|esq=11160|topo=360|larg=1080|alt=245|suprimir=False|campo={@RT_CustoTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=4725
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Text1|TextObject|esq=11400|topo=2280|larg=2160|alt=240|suprimir=False|texto=Ticket Médio P/Lucro:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Text5|TextObject|esq=11400|topo=1920|larg=2160|alt=240|suprimir=False|texto=Ticket Médio S/Venda:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Text6|TextObject|esq=11400|topo=1560|larg=2160|alt=240|suprimir=False|texto=Lucratividade:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Text7|TextObject|esq=11400|topo=1200|larg=2160|alt=240|suprimir=False|texto=Total Vendas:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Text8|TextObject|esq=11400|topo=840|larg=2160|alt=240|suprimir=False|texto=Total Veículos:
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Line3|LineObject|esq=11400|topo=1080|larg=4080|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Line1|LineObject|esq=11400|topo=1440|larg=4080|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Line8|LineObject|esq=11400|topo=1800|larg=4080|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Line4|LineObject|esq=11400|topo=2160|larg=4080|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Line5|LineObject|esq=11400|topo=2520|larg=4080|alt=0|suprimir=False
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|DistinctCountdeveiculomanutencaoplaca1|FieldObject|esq=13560|topo=840|larg=1920|alt=240|suprimir=False|campo=DistinctCount ({documento.veiculo_placa})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|TicketMedioLucro2|FieldObject|esq=13560|topo=2280|larg=1920|alt=240|suprimir=False|campo={@TicketMedioLucro}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|TicketMedioVenda2|FieldObject|esq=13560|topo=1920|larg=1920|alt=240|suprimir=False|campo={@TicketMedioVenda}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|TotalMargemVeiculo2|FieldObject|esq=13560|topo=1560|larg=1920|alt=240|suprimir=False|campo={@TotalMargemVeiculo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo Ticket Médio Veículo|ReportFooterSection2|Somadevalortotalcomrateio3|FieldObject|esq=13560|topo=1200|larg=1920|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SUB SUB:Resumo Ticket Médio Veículo erro RAS: Falha na invocação do método porque [CrystalDecisions.ReportAppServer.Controllers.SubreportControllerClass] não contém um método denominado 'GetSubreportDocument'.
+## [SUB:Resumo por Situação] Tabelas
+TABELA SUB:Resumo por Situação|documento|campos=517
+## [SUB:Resumo por Situação] Selecao de registros e grupos
+SELECAO_REGISTROS SUB:Resumo por Situação|
+SELECAO_GRUPOS SUB:Resumo por Situação|
+## [SUB:Resumo por Situação] Ordenacao de registros (SortFields)
+ORDENACAO SUB:Resumo por Situação|campo={documento.status}|direcao=AscendingOrder
+## [SUB:Resumo por Situação] Grupos
+## [SUB:Resumo por Situação] Resumos (SummaryFields)
+RESUMO SUB:Resumo por Situação|DistinctCount ({documento.id}, {documento.status})|operacao=DistinctCount
+RESUMO SUB:Resumo por Situação|Sum ({@CustoTotalUnitario}, {documento.status})|operacao=Sum
+RESUMO SUB:Resumo por Situação|Sum ({@DescontoItem}, {documento.status})|operacao=Sum
+RESUMO SUB:Resumo por Situação|Sum ({@ValorTotalComRateio}, {documento.status})|operacao=Sum
+RESUMO SUB:Resumo por Situação|DistinctCount ({documento.id})|operacao=DistinctCount
+RESUMO SUB:Resumo por Situação|Sum ({@DescontoItem})|operacao=Sum
+## [SUB:Resumo por Situação] Formulas (texto integral)
+FORMULA SUB:Resumo por Situação|@LucroStatusPercentual|if {@LucroStatus} > 0 and Sum ({@ValorTotalComRateio}, {documento.status}) > 0 then     ({@LucroStatus} / Sum ({@ValorTotalComRateio}, {documento.status}))*100  else if {@LucroStatus} = 0 then    0  else     -100 
+FORMULA SUB:Resumo por Situação|@LucroStatus|Sum ({@ValorTotalComRateio}, {documento.status})  - Sum ({@CustoTotalUnitario}, {documento.status}) 
+FORMULA SUB:Resumo por Situação|@DescontoItem|if {documento.valor_desconto_rateio} > 0 then     {documento.valor_desconto_rateio} else     {@FaltaM8_valor_desconto_item}
+FORMULA SUB:Resumo por Situação|@CustoTotalUnitario|{@CustoUnitario} * {documento.quantidade}     
+FORMULA SUB:Resumo por Situação|@CustoUnitario|//if {documento.servico} = 0 then //    {documento.custo_item}  //else if {documento.servico} = 1 and {documento.custo_item} > 0 then //    {documento.custo_item}  //else if {documento.servico} = 1 and {documento.custo_item} = 0 then //    {@FaltaM8_preco_compra} //else //    0.00  {documento.custo_item}
+FORMULA SUB:Resumo por Situação|@NomeStatus|select {documento.status}   case 1: "Pendente"  case 2: "Faturado"  case 3: "Cancelado"  case 4: "Aprovado"  case 6: "Agrupado"  case 7: "Agrupado/Faturado"  case 8: "Agrupado/Faturado/NF"  case 9: "Agrupado/Pendente"  case 10: "Agrupado/Fechado" 
+FORMULA SUB:Resumo por Situação|@TotalLucroCondicaoPercentual|if {@TotalMargemCondicao} <> 0 and {@RT_VendaUnitarioGeral} > 0 then     ({@TotalMargemCondicao} / {@RT_VendaUnitarioGeral}) * 100  else if {@TotalMargemCondicao} = 0 then     0  else     -100 
+FORMULA SUB:Resumo por Situação|@TotalMargemCondicao|{@RT_VendaUnitarioGeral} - {@RT_CustoTotalGeral}
+FORMULA SUB:Resumo por Situação|@RankingStatus|DistinctCount ({documento.id}, {documento.status}) / DistinctCount ({documento.id})
+FORMULA SUB:Resumo por Situação|@ValorTotalComRateio|(if isnull({documento.valor_total}) then 0 else {documento.valor_total}) - (if isnull({documento.valor_desconto_rateio}) then 0 else {documento.valor_desconto_rateio})
+FORMULA SUB:Resumo por Situação|@FaltaM8_valor_desconto_item|if isnull({documento.id}) then 0 else {documento.id} * 0
+FORMULA SUB:Resumo por Situação|@FaltaM8_preco_compra|if isnull({documento.id}) then "" else Left(ToText({documento.id}), 0)
+FORMULA SUB:Resumo por Situação|@RT_VendaUnitarioGeral|Sum ({@ValorTotalComRateio})
+FORMULA SUB:Resumo por Situação|@RT_ValorUnitarioGeral|Sum ({documento.valor_unitario})
+FORMULA SUB:Resumo por Situação|@RT_CustoTotalGeral|Sum ({@CustoTotalUnitario})
+FORMULA SUB:Resumo por Situação|@RT_CustoUnitarioGeral|Sum ({@CustoUnitario})
+## [SUB:Resumo por Situação] Secoes e objetos
+SECAO SUB:Resumo por Situação|ReportHeaderSection1|area=ReportHeader|suprimir=False|altura=237
+SECAO SUB:Resumo por Situação|ReportHeaderSection2|area=ReportHeader|suprimir=False|altura=851
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Line2|LineObject|esq=0|topo=0|larg=16117|alt=0|suprimir=False
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Line3|LineObject|esq=0|topo=840|larg=16117|alt=0|suprimir=False
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text1|TextObject|esq=120|topo=120|larg=15840|alt=240|suprimir=False|texto=RESUMO POR SITUAÇÃO
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text46|TextObject|esq=14760|topo=480|larg=1200|alt=240|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text45|TextObject|esq=13680|topo=480|larg=1080|alt=240|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text44|TextObject|esq=12480|topo=480|larg=1200|alt=240|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text35|TextObject|esq=11340|topo=480|larg=1140|alt=240|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text34|TextObject|esq=9945|topo=480|larg=1395|alt=240|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text5|TextObject|esq=8790|topo=480|larg=1155|alt=240|suprimir=False|texto=Q.D.S
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text2|TextObject|esq=840|topo=480|larg=7950|alt=240|suprimir=False|texto=SITUAÇÃO
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text6|TextObject|esq=600|topo=480|larg=240|alt=240|suprimir=False|texto=-
+OBJETO SUB:Resumo por Situação|ReportHeaderSection2|Text3|TextObject|esq=120|topo=480|larg=480|alt=240|suprimir=False|texto=ID
+SECAO SUB:Resumo por Situação|GroupHeaderSection1|area=GroupHeader|suprimir=False|altura=0
+SECAO SUB:Resumo por Situação|DetailSection1|area=Detail|suprimir=False|altura=0
+SECAO SUB:Resumo por Situação|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=269
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|LucroAtendentePercentual1|FieldObject|esq=14760|topo=0|larg=1200|alt=240|suprimir=False|campo={@LucroStatusPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|LucroAtendente1|FieldObject|esq=13680|topo=0|larg=1080|alt=240|suprimir=False|campo={@LucroStatus}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|Somadevalortotalcomrateio2|FieldObject|esq=12480|topo=0|larg=1200|alt=240|suprimir=False|campo=Sum ({@ValorTotalComRateio}, {documento.status})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|SomadeDescontoItem2|FieldObject|esq=11340|topo=0|larg=1140|alt=240|suprimir=False|campo=Sum ({@DescontoItem}, {documento.status})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|SomadeCustoTotalUnitario1|FieldObject|esq=9945|topo=0|larg=1395|alt=240|suprimir=False|campo=Sum ({@CustoTotalUnitario}, {documento.status})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|DistinctCountdestatus1|FieldObject|esq=8790|topo=0|larg=1155|alt=240|suprimir=False|campo=DistinctCount ({documento.id}, {documento.status})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=Bracketed;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|NomeStatus1|FieldObject|esq=840|topo=0|larg=7950|alt=240|suprimir=False|campo={@NomeStatus}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|Text4|TextObject|esq=600|topo=0|larg=240|alt=240|suprimir=False|texto=-
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|status1|FieldObject|esq=120|topo=0|larg=480|alt=240|suprimir=False|campo={documento.status}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo por Situação|GroupFooterSection1|Line1|LineObject|esq=114|topo=244|larg=15848|alt=0|suprimir=False
+SECAO SUB:Resumo por Situação|ReportFooterSection1|area=ReportFooter|suprimir=False|altura=1182
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text43|TextObject|esq=14760|topo=120|larg=1200|alt=345|suprimir=False|texto=L.B. % 
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text41|TextObject|esq=13680|topo=120|larg=1080|alt=345|suprimir=False|texto=L.B.$ 
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text39|TextObject|esq=12480|topo=120|larg=1200|alt=345|suprimir=False|texto=V.V.T.
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text37|TextObject|esq=11340|topo=120|larg=1140|alt=345|suprimir=False|texto=DESC. 
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text36|TextObject|esq=9945|topo=120|larg=1395|alt=345|suprimir=False|texto=V.C.T. 
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text7|TextObject|esq=8790|topo=120|larg=1155|alt=360|suprimir=False|texto=Q.D.S
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Text19|TextObject|esq=120|topo=120|larg=8670|alt=345|suprimir=False|texto=Totalizadores:
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Line7|LineObject|esq=120|topo=360|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|TotalLucroCondicaoPercentual1|FieldObject|esq=14760|topo=360|larg=1200|alt=240|suprimir=False|campo={@TotalLucroCondicaoPercentual}|fmtNum{CurrencySymbolFormat=FloatingSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|TotalMargemCondicao1|FieldObject|esq=13680|topo=360|larg=1080|alt=240|suprimir=False|campo={@TotalMargemCondicao}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|SomadeDescontoItem1|FieldObject|esq=11340|topo=360|larg=1140|alt=240|suprimir=False|campo=Sum ({@DescontoItem})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|DistinctCountdeid1|FieldObject|esq=8790|topo=360|larg=1155|alt=240|suprimir=False|campo=DistinctCount ({documento.id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=Bracketed;RoundingFormat=RoundToUnit}
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Line5|LineObject|esq=120|topo=960|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|Line6|LineObject|esq=120|topo=840|larg=15840|alt=0|suprimir=False
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|VendaUnitarioGeral1|FieldObject|esq=12480|topo=360|larg=1200|alt=240|suprimir=False|campo={@RT_VendaUnitarioGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO SUB:Resumo por Situação|ReportFooterSection1|CustoTotalGeral1|FieldObject|esq=9945|topo=360|larg=1395|alt=245|suprimir=False|campo={@RT_CustoTotalGeral}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:Resumo por Situação|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=5640
+OBJETO SUB:Resumo por Situação|ReportFooterSection2|Ranking_Atendentes|ChartObject|esq=1440|topo=240|larg=12720|alt=5040|suprimir=False|membros=Border,Height,Kind,Left,Name,ObjectFormat,Top,Width
+SUB SUB:Resumo por Situação erro RAS: Falha na invocação do método porque [CrystalDecisions.ReportAppServer.Controllers.SubreportControllerClass] não contém um método denominado 'GetSubreportDocument'.
+## [SUB:SubOcultar] Tabelas
+## [SUB:SubOcultar] Selecao de registros e grupos
+SELECAO_REGISTROS SUB:SubOcultar|
+SELECAO_GRUPOS SUB:SubOcultar|
+## [SUB:SubOcultar] Ordenacao de registros (SortFields)
+## [SUB:SubOcultar] Grupos
+## [SUB:SubOcultar] Resumos (SummaryFields)
+## [SUB:SubOcultar] Formulas (texto integral)
+FORMULA SUB:SubOcultar|@cabpagamento|shared booleanvar cabpagamento := true; 
+## [SUB:SubOcultar] Secoes e objetos
+SECAO SUB:SubOcultar|ReportHeaderSection1|area=ReportHeader|suprimir=False|altura=255
+OBJETO SUB:SubOcultar|ReportHeaderSection1|cabpagamento1|FieldObject|esq=0|topo=0|larg=11160|alt=240|suprimir=False|campo={@cabpagamento}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO SUB:SubOcultar|ReportHeaderSection2|area=ReportHeader|suprimir=False|altura=0
+SECAO SUB:SubOcultar|DetailSection1|area=Detail|suprimir=False|altura=0
+SECAO SUB:SubOcultar|ReportFooterSection1|area=ReportFooter|suprimir=False|altura=0
+SECAO SUB:SubOcultar|ReportFooterSection2|area=ReportFooter|suprimir=False|altura=0
+SUB SUB:SubOcultar erro RAS: Falha na invocação do método porque [CrystalDecisions.ReportAppServer.Controllers.SubreportControllerClass] não contém um método denominado 'GetSubreportDocument'.
+HASH antes=8D1259386C171728C18ED1D0ACC8BCACC44B86C16AB06F3395320C70640F84F6 depois=8D1259386C171728C18ED1D0ACC8BCACC44B86C16AB06F3395320C70640F84F6 inalterado=True
