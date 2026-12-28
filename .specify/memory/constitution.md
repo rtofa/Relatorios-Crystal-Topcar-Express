@@ -1,6 +1,14 @@
 <!--
 Sync Impact Report
-Versão: 1.3.0 -> 1.4.0 (MINOR: nova pasta GERAL `Relatórios Padrões`)
+Versão: 1.4.0 -> 1.5.0 (MINOR: novo Princípio XIII, Controle de Versão)
+Adicionado: Princípio XIII. Controle de Versão.
+Alterados: Princípio X (git permitido nos termos do XIII), Princípio XII (push ao repositório do
+  projeto não é envio a clientes), Fluxo Obrigatório de Alteração (passos 0 e 8), Governance
+  (revisão de conformidade inclui pull feito e push concluído).
+Pendente: nenhum. Trechos que ainda usam "raiz" para localizar relatórios NÃO foram alterados
+  nesta emenda (listados ao usuário para decisão posterior).
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.3.0 -> 1.4.0 (MINOR: nova pasta GERAL `Relatórios Padrões`)
 Alterado: Princípio II e Restrições de Pastas e Ambiente (lista de pastas GERAIS). Aprovada em 2026-12-22.
 Histórico: 1.2.0 -> 1.3.0 (MINOR: expansão material da regra GERAL/CLIENTE)
 Alterados: Princípio II (classificação por pasta de primeiro nível, listas explícitas),
@@ -84,6 +92,8 @@ confirmado conforme o Princípio IV.
 Scripts do SDK DEVEM ficar FORA de RELATÓRIOS (por exemplo, em uma pasta `tools`). Dentro de
 RELATÓRIOS, o agente SOMENTE PODE alterar os .rpt solicitados e gravar o changelog em
 `BACKUPS\CHANGELOG.md`.
+Operações de git no repositório do projeto (verificar estado, `git pull --ff-only`, commit e
+push) são permitidas ao agente, exclusivamente nos termos do Princípio XIII.
 Exceção: em reorganização pedida explicitamente pelo usuário, o agente PODE criar as pastas de
 módulo e de tipo, mover os `.rpt` aprovados e atualizar os caminhos citados em `specs`,
 `evidence`, changelog e `CLAUDE.md`. Nada além disso.
@@ -104,6 +114,38 @@ apresentar ao usuário, para revisão: o arquivo alterado, o changelog atualizad
 validação, indicando explicitamente se o arquivo é GERAL ou de CLIENTE.
 Mover um `.rpt` entre pastas só é permitido por pedido explícito do usuário, sem alterar conteúdo
 nem nome, com hash conferido antes e depois (Princípio VI).
+O push para o repositório do projeto NÃO é envio a clientes e é permitido conforme o
+Princípio XIII. Enviar, publicar ou sincronizar arquivos com bases ou sistemas de clientes
+continua PROIBIDO.
+
+### XIII. Controle de Versão
+O projeto usa git, com branch `main` e remoto `origin`.
+a) Antes de iniciar qualquer alteração, e antes do backup do Princípio IV, o agente DEVE verificar
+   o estado do repositório e executar `git pull --ff-only` na `main`. Pré-condições: o repositório
+   tem remoto configurado, a branch atual é `main` e não há alterações locais não commitadas,
+   EXCETO os arquivos da própria feature em andamento (pasta `specs/NNN-.../`), criados nas
+   etapas de spec, plan e tasks e commitados ao final conforme (d). Qualquer outra alteração
+   local não commitada: PARAR e perguntar. Se alguma pré-condição falhar, ou se o pull não for
+   fast-forward (divergência) ou trouxer conflito, o agente PARA e pergunta (Princípio XI).
+   NUNCA DEVE descartar, guardar (stash), reescrever ou resolver à força alterações locais ou
+   remotas.
+b) Se o pull trouxer mudanças em `.rpt`, o agente DEVE reportar quais arquivos mudaram, usar a
+   versão puxada como base do backup e atualizar os hashes de referência antes de qualquer
+   alteração.
+c) Ao FINALIZAR uma alteração (validação aprovada, changelog gravado e conformidade verificada),
+   o agente DEVE criar um commit e dar push na `main`. Trabalho parcial ou com validação falha
+   NÃO é commitado.
+d) O commit DEVE incluir somente os arquivos da alteração, adicionados por caminho (NUNCA
+   `git add -A` nem `git add .`): os `.rpt` alterados ou criados, a pasta de backup criada pela
+   alteração (`BACKUPS\<pasta da alteração>`, pois `BACKUPS` é rastreada pelo git), o changelog
+   e os documentos da spec da feature. Em emenda da constituição, somente
+   `.specify/memory/constitution.md`, e a mensagem dispensa o "(feature NNN)". Mensagem no
+   formato `<tipo>: <resumo> (feature NNN)`, citando o relatório.
+e) NUNCA usar push forçado, reescrever histórico, pular verificações (`--no-verify`), alterar a
+   configuração do git, apagar branches ou tags. Se o push for rejeitado, o agente PARA e
+   informa, sem tentar contornar.
+f) NÃO commitar credenciais, PDFs de `REFERENCIAS` nem saídas de teste com dados reais de
+   cliente, salvo autorização do usuário. Em dúvida, PARAR e perguntar.
 
 ## Restrições de Pastas e Ambiente
 
@@ -132,6 +174,7 @@ nem nome, com hash conferido antes e depois (Princípio VI).
 
 ## Fluxo Obrigatório de Alteração
 
+0. Verificar o repositório e fazer `git pull --ff-only` (Princípio XIII).
 1. Interpretar a solicitação. Se for ambígua, PARAR (Princípio XI).
 2. Classificar o arquivo como GERAL ou de CLIENTE (Princípio II). Se for GERAL, obter confirmação
    explícita com a lista de clientes afetados.
@@ -140,6 +183,7 @@ nem nome, com hash conferido antes e depois (Princípio VI).
 5. Validar: carregar, executar com dados de teste e comparar com o backup (Princípios VI e VII).
 6. Registrar a alteração no changelog (Princípio VIII).
 7. Entregar para revisão, sem envio (Princípio XII).
+8. Commit e push na `main` após a entrega validada (Princípio XIII).
 
 Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário.
 
@@ -154,7 +198,7 @@ Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário
   - MINOR: novo princípio ou seção, ou expansão material de regra existente.
   - PATCH: esclarecimentos, correções de texto ou ajustes não semânticos.
 - Revisão de conformidade: antes de cada entrega, o agente DEVE verificar e informar:
-  backup criado e confirmado; classificação GERAL/CLIENTE registrada; changelog gravado;
-  validação aprovada sem divergência não explicada. Qualquer item não conforme BLOQUEIA a entrega.
+  pull feito e push concluído; backup criado e confirmado; classificação GERAL/CLIENTE
+  registrada; changelog gravado; validação aprovada sem divergência não explicada. Qualquer item não conforme BLOQUEIA a entrega.
 
-**Version**: 1.4.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-22
+**Version**: 1.5.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
