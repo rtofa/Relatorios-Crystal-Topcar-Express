@@ -22,7 +22,7 @@ Estados: **respondida** (decisão do usuário registrada), **aberta** (precisa d
 | D-14 | Autorizado alargar o PRÓPRIO objeto de texto até o espaço livre, sem sobrepor outro objeto nem passar da margem da página. Qualquer outra solução (fonte menor, mexer em objeto vizinho): perguntar | respondida |
 | D-15 | Laudo → DIAGNÓSTICO; Fechamento → Cierre. "Apontamentos": você não escolheu entre "Anotaciones" e "Registros de trabajo" | respondida (rodada 2): Apontamentos = "Registros de trabajo" (APONTAMENTOS → REGISTROS DE TRABAJO); se estourar, D-14 e reportar |
 | D-16 | Siglas sem legenda: propor sigla e legenda (feito, seção 3/3b/4 do glossário) | respondida |
-| D-18 | Lucro Bruto: Ganancia (G.B.) ou Utilidad (U.B.)? Você não escolheu | respondida (rodada 2): Ganancia (G.B.), como está |
+| D-18 | Lucro Bruto: **decisão revisada (rodada 3): "Beneficio Bruto", sigla B.B.** (substitui Ganancia/G.B.). L.B.$ → B.B.$ ("Beneficio Bruto Valor"), L.B.% e "L.B. %" → B.B.% ("Beneficio Bruto Porcentual"); toda "Ganancia" → "Beneficio" (Ticket Promedio P/Beneficio:, S/Beneficio:, sobre beneficio (OS) e (vehículos)); "Lucratividade" segue "Rentabilidad" | respondida (rodada 3) |
 
 ## B. Novas dúvidas
 
@@ -39,7 +39,7 @@ Estados: **respondida** (decisão do usuário registrada), **aberta** (precisa d
 
 ## C. Textos de objetos ainda não aprovados (estado proposto)
 
-Lista completa e curta em `pendentes-aprovacao.md`.
+Lista curta em `pendentes-aprovacao.md`.
 
 | id | PT | ES proposto | Motivo |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Lista completa e curta em `pendentes-aprovacao.md`.
 | 70 | DESC ITEM | DESC ÍTEM |  |
 | 74 | DESC. ITEM | DESC. ÍTEM |  |
 | 79 | DOC. = Documento V.C.U. = Valor Custo Unitário V.C.T. = Valor Custo Total | DOC. = Documento V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total |  |
-| 112 | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario |  |
+| 112 | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario |  |
 | 113 | Lancto. | Asto. |  |
 | 116 | Lcto. | Asto. |  |
 | 141 | OS. = Ordem de Serviço V.C.U. = Valor Custo Unitário V.C.T. = Valor Custo Total | OS. = Orden de Servicio V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total |  |
@@ -61,11 +61,10 @@ Lista completa e curta em `pendentes-aprovacao.md`.
 | 168 | Qtde. | Cant. |  |
 | 173 | Refer.fabricante Refer.fabricante Marca | Ref. fabricante Ref. fabricante Marca | Provavel uma linha de cabecalhos de varias colunas num so objeto; confirmar com dado real. |
 | 185 | RESUMO POR VENDEDOR DA O.S. | RESUMEN POR VENDEDOR DE LA O.S. |  |
-| 212 | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). |
 | 263 | V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo |  |
 | 265 | V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo |  |
-| 267 | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situaçã | V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situac |  |
-| 269 | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situa |  |
+| 267 | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situaçã | V.V.N. = Valor Venta Neto B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situa |  |
+| 269 | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situ |  |
 | 271 | V.V.U. = Valor Venda Unitario | V.V.U. = Valor Venta Unitario |  |
 | 274 | Valor Entrada | Valor de Entrada | Contexto fluxo de caixa assumido (Extrato); confirmar. |
 | 275 | VALOR ENTRADA | VALOR DE ENTRADA | Contexto fluxo de caixa assumido; confirmar. |

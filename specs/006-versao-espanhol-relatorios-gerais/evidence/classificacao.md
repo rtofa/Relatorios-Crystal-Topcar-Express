@@ -17,7 +17,7 @@ Fonte: `evidence/raw/*.json` (principal e subrelatórios) → 330 textos únicos
 
 (Literais de fórmula, parâmetros e gráficos estão nas seções 2 a 4; cada um tem exatamente uma classe.)
 
-Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
+Tradução: sim 224 | não (igual ou manter) 105 | em dúvida 1.
 
 ## 1. Textos de objetos de texto (TextObject)
 
@@ -132,9 +132,9 @@ Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
 | 107 | manter | nao F | manter | INSCRIÇÃO ESTADUAL | (igual) | 3 (principal) | - | D-03: manter sem tradução (rejeitado/manter); reavaliar quando o cliente confirmar como preenche o campo. |
 | 108 | titulo | sim | aprovado | ITENS/SERVIÇOS NÃO APROVADOS | ÍTEMS/SERVICIOS NO APROBADOS | 2 (sub) | provado (principal e subrelatório) |  |
 | 109 | rotulo | nao | igual | KM | (igual) | 4 (sub) | provado (principal e subrelatório) |  |
-| 110 | rotulo | sim | aprovado | L.B. % | G.B. % | 19 (principal,sub) | provado (principal e subrelatório) | Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
-| 111 | rotulo | sim D | aprovado | L.B.$ | G.B.$ | 19 (principal,sub) | provado (principal e subrelatório) | Sigla L.B.$ (Lucro Bruto) proposta como G.B.$ (Ganancia Bruta); L.B.% como G.B.%. Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
-| 112 | legenda | sim | proposto | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario | 19 (principal) | provado (principal e subrelatório) |  |
+| 110 | rotulo | sim | aprovado | L.B. % | B.B. % | 19 (principal,sub) | provado (principal e subrelatório) | Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo). Rodada 3: L.B. -> B.B. (Beneficio Bruto), D-18 revisada. |
+| 111 | rotulo | sim D | aprovado | L.B.$ | B.B.$ | 19 (principal,sub) | provado (principal e subrelatório) | Sigla L.B.$ (Lucro Bruto) (historico: proposta inicial Ganancia; decisao final: Beneficio Bruto, B.B.). Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo). Rodada 3: L.B. -> B.B. (Beneficio |
+| 112 | legenda | sim | proposto | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario | 19 (principal) | provado (principal e subrelatório) |  |
 | 113 | rotulo | sim D | proposto | Lancto. | Asto. | 2 (principal) | provado (principal e subrelatório) |  |
 | 114 | rotulo | sim | aprovado | LAUDO: {documento_manutencao.diagnostico} | DIAGNÓSTICO: {documento_manutencao.diagnostico} | 3 (sub) | provado (principal e subrelatório) | "Laudo": DIAGNÓSTICO proposto; alternativa "Informe técnico". D-15: aprovado. |
 | 115 | rotulo | sim | aprovado | LAUDO: {objeto_manutencao.diagnostico} | DIAGNÓSTICO: {objeto_manutencao.diagnostico} | 1 (sub) | provado (principal e subrelatório) | "Laudo": DIAGNÓSTICO proposto; alternativa "Informe técnico". D-15: aprovado. |
@@ -143,7 +143,7 @@ Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
 | 118 | titulo | sim | aprovado | Lucratividade | Rentabilidad | 18 (principal) | provado (principal e subrelatório) |  |
 | 119 | titulo | sim | aprovado | Lucratividade (veículos) | Rentabilidad (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
 | 120 | rotulo | sim | aprovado | Lucratividade: | Rentabilidad: | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 121 | rotulo | nao | igual | M.P.V | (igual) | 19 (sub) | provado (principal e subrelatório) | Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...). Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
+| 121 | rotulo | nao | igual | M.P.V | (igual) | 19 (sub) | provado (principal e subrelatório) | Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...). Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo). |
 | 122 | rotulo | nao | igual | MARCA | (igual) | 3 (sub) | provado (principal e subrelatório) |  |
 | 123 | rotulo | nao D | igual | Marca Marca | (igual) | 1 (principal) | provado (principal e subrelatório) |  |
 | 124 | rotulo | nao | igual | Modelo: {objeto_manutencao.modelo} | (igual) | 1 (sub) | provado (principal e subrelatório) |  |
@@ -234,11 +234,11 @@ Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
 | 209 | rotulo | sim | aprovado | Telefone: {documento.empresa_celular} | Teléfono: {documento.empresa_celular} | 1 (principal) | provado (principal e subrelatório) |  |
 | 210 | rotulo | sim | aprovado | Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra} | Teléfono: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra} | 3 (principal) | provado (principal e subrelatório) |  |
 | 211 | rotulo | sim | aprovado | Telefone: {documento.pessoa_telefone} - Telefone Celular: {documento.pessoa_celular} | Teléfono: {documento.pessoa_telefone} - Teléfono Celular: {documento.pessoa_celular} | 1 (principal) | provado (principal e subrelatório) |  |
-| 212 | rotulo | duvida D | proposto | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | 19 (sub) | provado (principal e subrelatório) | "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). |
-| 213 | rotulo | sim | aprovado | Ticket Médio S/Lucro: | Ticket Promedio S/Ganancia: | 1 (principal) | provado (principal e subrelatório) |  |
+| 212 | rotulo | sim | aprovado | Ticket Médio P/Lucro: | Ticket Promedio P/Beneficio: | 19 (sub) | provado (principal e subrelatório) | "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado. |
+| 213 | rotulo | sim | aprovado | Ticket Médio S/Lucro: | Ticket Promedio S/Beneficio: | 1 (principal) | provado (principal e subrelatório) | Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado. |
 | 214 | rotulo | sim | aprovado | Ticket Médio S/Venda: | Ticket Promedio S/Venta: | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 215 | rotulo | sim | aprovado | Ticket médio sobre lucro (OS) | Ticket promedio sobre ganancia (OS) | 18 (principal) | provado (principal e subrelatório) |  |
-| 216 | rotulo | sim | aprovado | Ticket médio sobre lucro (veículos) | Ticket promedio sobre ganancia (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
+| 215 | rotulo | sim | aprovado | Ticket médio sobre lucro (OS) | Ticket promedio sobre beneficio (OS) | 18 (principal) | provado (principal e subrelatório) | Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado. |
+| 216 | rotulo | sim | aprovado | Ticket médio sobre lucro (veículos) | Ticket promedio sobre beneficio (vehículos) | 18 (principal) | provado (principal e subrelatório) | Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado. |
 | 217 | rotulo | sim | aprovado | Ticket médio sobre venda (OS) | Ticket promedio sobre venta (OS) | 18 (principal) | provado (principal e subrelatório) |  |
 | 218 | rotulo | sim | aprovado | Ticket médio sobre venda (veículos) | Ticket promedio sobre venta (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
 | 219 | rotulo | nao | igual | Tipo | (igual) | 2 (principal) | provado (principal e subrelatório) |  |
@@ -288,10 +288,10 @@ Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
 | 263 | legenda | sim | proposto | V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo | 1 (principal) | provado (principal e subrelatório) |  |
 | 264 | rotulo | nao | igual | V.V.B. | (igual) | 18 (principal,sub) | provado (principal e subrelatório) |  |
 | 265 | legenda | sim | proposto | V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo | 18 (principal) | provado (principal e subrelatório) |  |
-| 266 | rotulo | sim | aprovado | V.V.L. | V.V.N. | 18 (principal,sub) | provado (principal e subrelatório) | V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto. Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
-| 267 | legenda | sim D | proposto | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 18 (principal) | provado (principal e subrelatório) |  |
+| 266 | rotulo | sim | aprovado | V.V.L. | V.V.N. | 18 (principal,sub) | provado (principal e subrelatório) | V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto. Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo). |
+| 267 | legenda | sim D | proposto | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.N. = Valor Venta Neto B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación | 18 (principal) | provado (principal e subrelatório) |  |
 | 268 | rotulo | nao | igual | V.V.T. | (igual) | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 269 | legenda | sim D | proposto | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 1 (principal) | provado (principal e subrelatório) |  |
+| 269 | legenda | sim D | proposto | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación | 1 (principal) | provado (principal e subrelatório) |  |
 | 270 | rotulo | nao | igual | V.V.U. | (igual) | 20 (principal) | provado (principal e subrelatório) |  |
 | 271 | legenda | sim | proposto | V.V.U. = Valor Venda Unitario | V.V.U. = Valor Venta Unitario | 1 (principal) | provado (principal e subrelatório) |  |
 | 272 | rotulo | nao | igual | VALOR | (igual) | 3 (sub) | provado (principal e subrelatório) |  |

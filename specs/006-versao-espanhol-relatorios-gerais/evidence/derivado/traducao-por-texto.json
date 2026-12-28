@@ -1577,14 +1577,15 @@
   "texto": "L.B. %",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "G.B. %",
+  "es": "B.B. %",
   "tipo": "sigla",
-  "legenda_es": "Ganancia Bruta",
+  "legenda_es": "Beneficio Bruto",
   "fiscal": false,
   "duvida": false,
   "motivo": "L.B. = Lucro Bruto; sigla propuesta G.B.",
   "obs": [
-   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
+   "Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo).",
+   "Rodada 3: L.B. -> B.B. (Beneficio Bruto), D-18 revisada."
   ],
   "estado": "aprovado"
  },
@@ -1593,15 +1594,16 @@
   "texto": "L.B.$",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "G.B.$",
+  "es": "B.B.$",
   "tipo": "sigla",
-  "legenda_es": "Ganancia Bruta Valor",
+  "legenda_es": "Beneficio Bruto Valor",
   "fiscal": false,
   "duvida": true,
   "motivo": "símbolo $ forma parte de la sigla; se mantiene",
   "obs": [
-   "Sigla L.B.$ (Lucro Bruto) proposta como G.B.$ (Ganancia Bruta); L.B.% como G.B.%.",
-   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
+   "Sigla L.B.$ (Lucro Bruto) (historico: proposta inicial Ganancia; decisao final: Beneficio Bruto, B.B.).",
+   "Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo).",
+   "Rodada 3: L.B. -> B.B. (Beneficio Bruto), D-18 revisada."
   ],
   "estado": "aprovado"
  },
@@ -1610,9 +1612,9 @@
   "texto": "L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario",
   "classe": "legenda",
   "traduzir": "sim",
-  "es": "G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario",
+  "es": "B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario",
   "tipo": "sigla",
-  "legenda_es": "G.B.$ = Ganancia Bruta Valor; DESC. = Descuento; V.V.U. = Valor Venta Unitario",
+  "legenda_es": "B.B.$ = Beneficio Bruto Valor; DESC. = Descuento; V.V.U. = Valor Venta Unitario",
   "fiscal": false,
   "duvida": false,
   "motivo": "V.V.U. se mantiene (coincide en español)",
@@ -1750,7 +1752,7 @@
   "motivo": "sigla sin legenda conocida; no se puede traducir con seguridad",
   "obs": [
    "Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...).",
-   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
+   "Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo)."
   ],
   "estado": "igual"
  },
@@ -3045,30 +3047,33 @@
   "id": 212,
   "texto": "Ticket Médio P/Lucro:",
   "classe": "rotulo",
-  "traduzir": "duvida",
-  "es": "Ticket Promedio P/Ganancia:",
+  "traduzir": "sim",
+  "es": "Ticket Promedio P/Beneficio:",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "P/ (provável 'sobre'); mantido P/ e traduzido Lucro por Ganancia; confirmar sigla",
   "obs": [
-   "\"P/\" e \"S/\": proposta manter as abreviaturas P/ e S/ (para/sobre)."
+   "\"P/\" e \"S/\": proposta manter as abreviaturas P/ e S/ (para/sobre).",
+   "Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 213,
   "texto": "Ticket Médio S/Lucro:",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "Ticket Promedio S/Ganancia:",
+  "es": "Ticket Promedio S/Beneficio:",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
   "duvida": false,
   "motivo": "S/ = sobre; Lucro = Ganancia",
-  "obs": [],
+  "obs": [
+   "Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado."
+  ],
   "estado": "aprovado"
  },
  {
@@ -3090,13 +3095,15 @@
   "texto": "Ticket médio sobre lucro (OS)",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "Ticket promedio sobre ganancia (OS)",
+  "es": "Ticket promedio sobre beneficio (OS)",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
   "duvida": false,
   "motivo": "rótulo de resumo/gráfico",
-  "obs": [],
+  "obs": [
+   "Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado."
+  ],
   "estado": "aprovado"
  },
  {
@@ -3104,13 +3111,15 @@
   "texto": "Ticket médio sobre lucro (veículos)",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "Ticket promedio sobre ganancia (vehículos)",
+  "es": "Ticket promedio sobre beneficio (vehículos)",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
   "duvida": false,
   "motivo": "rótulo de resumo/gráfico",
-  "obs": [],
+  "obs": [
+   "Rodada 3: D-18 revisada (Beneficio Bruto / Beneficio), aprovado."
+  ],
   "estado": "aprovado"
  },
  {
@@ -3821,7 +3830,7 @@
   "motivo": "sigla mantida",
   "obs": [
    "V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto.",
-   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
+   "Rodada 2: sigla aprovada (B.B. / V.V.N. / Media Por Vehículo)."
   ],
   "estado": "aprovado"
  },
@@ -3830,7 +3839,7 @@
   "texto": "V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação",
   "classe": "legenda",
   "traduzir": "sim",
-  "es": "V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación",
+  "es": "V.V.N. = Valor Venta Neto B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "tipo": "sigla",
   "legenda_es": "V.V.L. = Valor Venta Líquido L.B.% = Lucro Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "fiscal": false,
@@ -3858,7 +3867,7 @@
   "texto": "V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação",
   "classe": "legenda",
   "traduzir": "sim",
-  "es": "V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación",
+  "es": "V.V.T. = Valor Venta Total B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "tipo": "sigla",
   "legenda_es": "V.V.T. = Valor Venta Total L.B.% = Lucro Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "fiscal": false,
