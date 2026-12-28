@@ -440,5 +440,25 @@
    "es": "Código de Empresa: 1"
   }
  ],
- "literais_pendentes": []
+ "literais_pendentes": [],
+ "ajustes_largura": [
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text3",
+   "esquerda_pt": 45,
+   "largura_pt": 1395,
+   "esquerda": 0,
+   "largura": 1452,
+   "motivo": "D-14: 'Matricula: ABC-1234' (~1440 twips) nao cabe em 1395; alargado so o proprio objeto para a esquerda ate a borda do subrelatorio (Left 45->0), sem vizinho a esquerda; borda direita 1440->1452 (folga 15 ate Text4 em 1455)."
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao2.rpt",
+   "objeto": "Text3",
+   "esquerda_pt": 45,
+   "largura_pt": 1395,
+   "esquerda": 0,
+   "largura": 1452,
+   "motivo": "D-14: 'Matricula: ABC-1234' (~1440 twips) nao cabe em 1395; alargado so o proprio objeto para a esquerda ate a borda do subrelatorio (Left 45->0), sem vizinho a esquerda; borda direita 1440->1452 (folga 15 ate Text4 em 1455)."
+  }
+ ]
 }

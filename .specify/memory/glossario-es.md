@@ -1,4 +1,4 @@
-# Glossário ES (Uruguai) - versão 4 (após a aprovação da rodada 5), atualizado em 2026-12-28
+# Glossário ES (Uruguai) - versão 5 (após as decisões do lote 2), atualizado em 2026-12-28
 
 País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10). Gerado a partir dos textos reais de 34 relatórios GERAIS.
 
@@ -129,7 +129,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 107 | Totais : | Totales : | 1 | 1 |  | aprovado |  |
 | 108 | TOTAL DE VEICULOS | TOTAL DE VEHÍCULOS | 1 | 1 |  | aprovado |  |
 | 109 | Total descontos | Total descuentos | 3 | 20 | Total descontos → Total descuentos; Total Descontos: → Total Descuentos:; TOTAL DESCONTOS: → TOTAL DESCUENTOS: | aprovado |  |
-| 110 | TOTAL DESCONTOS GERAL: | TOTAL GENERAL DE DESCUENTOS: | 1 | 3 |  | aprovado |  |
+| 110 | TOTAL DESCONTOS GERAL: | TOTAL DESC. GENERAL: | 1 | 3 |  | aprovado | v5, lote 2: o termo anterior ("TOTAL GENERAL DE DESCUENTOS:") estourava a largura de OrdemServico.Text48; o usuário aprovou a forma abreviada, sem alargar o objeto. |
 | 111 | TOTAL GERAL | TOTAL GENERAL | 5 | 10 | TOTAL GERAL → TOTAL GENERAL; Total Geral - → Total General -; Total Geral : → Total General :; Total Geral: → Total General: | aprovado |  |
 | 112 | Total Geral Bruto: | Total General Bruto: | 1 | 1 |  | aprovado |  |
 | 113 | Total Geral Liquido: | Total General Neto: | 1 | 1 |  | aprovado |  |
@@ -390,3 +390,10 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | Conversão de valores | NÃO converter; sem taxa de câmbio (D-06) | aprovado |
 | Escopo | só símbolo e formato de moeda dos campos numéricos; fórmulas e campos intocados | aprovado |
 
+## 11. Exceções por objeto (v5, lote 2)
+
+Valem só para o objeto indicado; os demais relatórios seguem a tabela geral.
+
+| Relatório | Objeto | PT | ES (exceção) | ES geral | Estado | Observação |
+|---|---|---|---|---|---|---|
+| OrdemServico | Text7 | CEP: {documento.empresa_endereco_cep} | C.P.: {documento.empresa_endereco_cep} | Cód. Postal: | aprovado | Lote 2: "Cód. Postal:" estourava a largura (1844 twips, fonte 12). Se "C.P.: 12345-678" ainda cortar, usar "CP:" e reportar. Sem alterar a fonte nem alargar. |

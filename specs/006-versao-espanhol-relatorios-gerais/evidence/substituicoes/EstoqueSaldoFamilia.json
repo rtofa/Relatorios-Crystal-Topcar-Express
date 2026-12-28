@@ -57,7 +57,12 @@
    "texto_pt": "Refer.fabricante\nRefer.fabricante\nMarca",
    "es": "Ref. fabricante Ref. fabricante Marca",
    "id": 173,
-   "multilinha": true
+   "multilinha": true,
+   "es_paragrafos": [
+    "Ref. fabricante",
+    "Ref. fabricante",
+    "Marca"
+   ]
   },
   {
    "local": "principal",
@@ -90,5 +95,16 @@
    "es": "Informe de Demostración"
   }
  ],
- "literais_pendentes": []
+ "literais_pendentes": [],
+ "ajustes_largura": [
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "esquerda_pt": 9170,
+   "largura_pt": 930,
+   "esquerda": 9170,
+   "largura": 1200,
+   "motivo": "D-14: 'Precio de Costo' (~1112 twips) nao cabe em 930; o PT ja corta 'Preco de Cus'. Alargado so o proprio objeto para a direita (R 10100->10370), sem vizinho a direita e dentro da margem (11186)."
+  }
+ ]
 }

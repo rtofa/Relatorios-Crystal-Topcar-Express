@@ -108,12 +108,15 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 
 ### Lote 2: Relatórios Padrões (inclui `OrdemServico_ES_PESOS`)
 
-- [ ] T032 [US2] Gate G4 e backup do PT vigente dos 4 arquivos (EstoqueSaldoFamilia, OrdemServico, OrdemServicoModelo2, OrdemServicoOficina; `OrdemServico_Ocean` é de cliente e está FORA, D-04) em `BACKUPS\Relatórios Padrões\`, com as mesmas verificações de T026 (pull `--ff-only`, árvore, rebaseline se o pull trouxer `.rpt`, tamanho e hash idênticos, sem backup não gera).
-- [ ] T033 [US2] Preparar dados fictícios do lote (EstoqueSaldoFamilia e as 3 variantes de OrdemServico (OrdemServico, Modelo2, Oficina); reutilizar `build-os-testdata.py` e criar o que faltar).
-- [ ] T034 [US2] Gerar os `_ES` (parâmetros só se a prova T014 permitir; senão registrar PENDENTE e perguntar; subrelatórios conforme a decisão de `duvidas.md`; sem commit). Gerar também `OrdemServico_ES_PESOS.rpt` do PT vigente (não do `_ES`), com a decisão de moeda do G1, SOMENTE depois de conferir a versão da constituição (v1.7.0 ou posterior); se a prova T014 (e) não passou, PARAR e perguntar. `OrdemServico.rpt` fica em Relatórios Padrões, portanto a PESOS é gerada neste lote e não no de Vendas.
-- [ ] T035 [US2] Validar PT x ES do lote (G5) com dados fictícios, incluindo `OrdemServico_ES_PESOS` (mesmos números, só o símbolo e o formato de moeda mudam), conferir o hash de todos os `.rpt` PT e gravar `evidence/lote-padroes.md`; mesma regra de parada e de PARCIAL de T029.
-- [ ] T036 [US2] Changelog (uma entrada por `_ES`), conformidade, entrega sem envio.
-- [ ] T037 [US2] Commit e push do lote inteiro (somente se T035 aprovado sem pendência): `feat: versão em espanhol dos Relatórios Padrões (feature 006)`.
+> Em 2026-12-28: ferramentas estendidas (multilinha/multi-parágrafo, corridas com vários elementos, `-Moeda Pesos`, harness genérico de dados fictícios por tabela). Rascunho: Estoque, Modelo2 e Oficina APROVADOS; `OrdemServico_ES` Os 2 estouros foram resolvidos por decisão do usuário ("C.P.:" e "TOTAL DESC. GENERAL:", glossário v5); lote aprovado e commitado, ver `evidence/lote-padroes.md`.
+
+
+- [X] T032 [US2] Gate G4 e backup do PT vigente dos 4 arquivos (EstoqueSaldoFamilia, OrdemServico, OrdemServicoModelo2, OrdemServicoOficina; `OrdemServico_Ocean` é de cliente e está FORA, D-04) em `BACKUPS\Relatórios Padrões\`, com as mesmas verificações de T026 (pull `--ff-only`, árvore, rebaseline se o pull trouxer `.rpt`, tamanho e hash idênticos, sem backup não gera).
+- [X] T033 [US2] Preparar dados fictícios do lote (EstoqueSaldoFamilia e as 3 variantes de OrdemServico (OrdemServico, Modelo2, Oficina); reutilizar `build-os-testdata.py` e criar o que faltar).
+- [X] T034 [US2] Gerar os `_ES` (parâmetros só se a prova T014 permitir; senão registrar PENDENTE e perguntar; subrelatórios conforme a decisão de `duvidas.md`; sem commit). Gerar também `OrdemServico_ES_PESOS.rpt` do PT vigente (não do `_ES`), com a decisão de moeda do G1, SOMENTE depois de conferir a versão da constituição (v1.7.0 ou posterior); se a prova T014 (e) não passou, PARAR e perguntar. `OrdemServico.rpt` fica em Relatórios Padrões, portanto a PESOS é gerada neste lote e não no de Vendas.
+- [X] T035 [US2] Validar PT x ES do lote (G5) com dados fictícios, incluindo `OrdemServico_ES_PESOS` (mesmos números, só o símbolo e o formato de moeda mudam), conferir o hash de todos os `.rpt` PT e gravar `evidence/lote-padroes.md`; mesma regra de parada e de PARCIAL de T029.
+- [X] T036 [US2] Changelog (uma entrada por `_ES`), conformidade, entrega sem envio.
+- [X] T037 [US2] Commit e push do lote inteiro (somente se T035 aprovado sem pendência): `feat: versão em espanhol dos Relatórios Padrões (feature 006)`.
 
 ### Lote 3: VENDAS
 
