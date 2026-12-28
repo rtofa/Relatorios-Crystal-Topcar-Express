@@ -113,6 +113,20 @@
   {
    "local": "principal",
    "formula": "{@TipoTitulo}",
+   "literal_pt": "IMP",
+   "es": "IMP"
+  }
+ ],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoTitulo}",
    "literal_pt": "CX",
    "es": "CJ"
   },
@@ -127,20 +141,6 @@
    "formula": "{@TipoTitulo}",
    "literal_pt": "CX",
    "es": "CJ"
-  },
-  {
-   "local": "principal",
-   "formula": "{@TipoTitulo}",
-   "literal_pt": "IMP",
-   "es": "IMP"
-  }
- ],
- "literais_pendentes": [
-  {
-   "local": "principal",
-   "formula": "{@Titulo}",
-   "literal_pt": "Relatório Demonstração",
-   "es": "Informe de Demostración"
   }
  ]
 }

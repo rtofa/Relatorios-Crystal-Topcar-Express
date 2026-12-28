@@ -69,3 +69,8 @@ Lista curta em `pendentes-aprovacao.md`.
 | 274 | Valor Entrada | Valor de Entrada | Contexto fluxo de caixa assumido (Extrato); confirmar. |
 | 275 | VALOR ENTRADA | VALOR DE ENTRADA | Contexto fluxo de caixa assumido; confirmar. |
 | 286 | VENDEDOR DA O.S. | VENDEDOR DE LA O.S. |  |
+
+## E. Rodada 4
+
+- `{@NomeStatus}` "Agrupado/Faturado/NF" → "Agrupado/Facturado/NF" (D-03: NF e NFE sem tradução): respondida, aprovado. `{@TipoTitulo}` mantém "NFE" (conferido; não há "CFE" em nenhuma tabela).
+- `{@TipoTitulo}` "CX" → "CJ" e "CR" → "CC" (siglas trocadas) voltaram para `proposto` (CR pode ser Cuenta Corriente ou Cuentas por Cobrar): aberta.

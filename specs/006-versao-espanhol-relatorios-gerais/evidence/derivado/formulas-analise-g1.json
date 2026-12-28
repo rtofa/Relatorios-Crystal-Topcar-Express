@@ -240,11 +240,11 @@
      "traduzir": true,
      "es": "CJ",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
-     "duvida": false,
-     "motivo": "Sigla; Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
+     "duvida": true,
+     "motivo": "Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
      "fiscal": false,
      "legenda": "Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
-     "estado": "aprovado"
+     "estado": "proposto"
     },
     {
      "literal": "CR",
@@ -252,11 +252,11 @@
      "traduzir": true,
      "es": "CC",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
-     "duvida": false,
-     "motivo": "Sigla; Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
+     "duvida": true,
+     "motivo": "Sigla de tipo de título trocada (CR → CC); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
      "fiscal": false,
      "legenda": "Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
-     "estado": "aprovado"
+     "estado": "proposto"
     },
     {
      "literal": "CX",
@@ -264,11 +264,11 @@
      "traduzir": true,
      "es": "CJ",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
-     "duvida": false,
-     "motivo": "Sigla; Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
+     "duvida": true,
+     "motivo": "Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
      "fiscal": false,
      "legenda": "Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
-     "estado": "aprovado"
+     "estado": "proposto"
     },
     {
      "literal": "IMP",
@@ -1119,12 +1119,12 @@
      "literal": "Agrupado/Faturado/NF",
      "classe": "literal_exibicao",
      "traduzir": true,
-     "es": "Agrupado/Facturado/CFE",
+     "es": "Agrupado/Facturado/NF",
      "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
-     "duvida": true,
-     "motivo": "NF (nota fiscal) é termo fiscal brasileiro; candidato CFE no Uruguai. Decisão do usuário. Contém termo fiscal mantido (D-03) junto com outras palavras: decidir.",
+     "duvida": false,
+     "motivo": "Rodada 4: ditado pelo usuário; NF e NFE ficam sem tradução (D-03), só \"Faturado\" vira \"Facturado\".",
      "fiscal": true,
-     "estado": "proposto"
+     "estado": "aprovado"
     },
     {
      "literal": "Agrupado/Pendente",

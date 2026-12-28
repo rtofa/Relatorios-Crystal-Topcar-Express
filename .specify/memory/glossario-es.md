@@ -344,9 +344,9 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 |---|---|---|---|---|
 | {@Titulo} | Relatório Demonstração | Informe de Demostración | proposto | Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; se for sobrescrito, a tradução no arquivo não surte efeito e o título real vem  |
 | {@TipoTitulo} | CP | CP | aprovado | Sigla; Contas a Pagar -> Cuentas a Pagar (sigla idêntica). |
-| {@TipoTitulo} | CX | CJ | aprovado | Sigla; Caixa -> Caja (saída, case 4). Sigla ES 'CJ'. |
-| {@TipoTitulo} | CR | CC | aprovado | Sigla; Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC'). |
-| {@TipoTitulo} | CX | CJ | aprovado | Sigla; Caixa -> Caja (entrada, case 52; mesmo texto de case 4). |
+| {@TipoTitulo} | CX | CJ | proposto | Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
+| {@TipoTitulo} | CR | CC | proposto | Sigla de tipo de título trocada (CR → CC); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
+| {@TipoTitulo} | CX | CJ | proposto | Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
 | {@TipoTitulo} | IMP | IMP | aprovado | Sigla; Imposto -> Impuesto (sigla idêntica). |
 | {@Filtro} | Código Empresa: 1 | Código de Empresa: 1 | proposto | Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só vale se não for sobrescrito. Decisão do usuário/viabilidade: o aplicativo hospedeir |
 | {@Porduto/Servico} | PRODUTOS | PRODUCTOS | aprovado |  |
@@ -357,7 +357,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | {@NomeStatus} | Aprovado | Aprobado | aprovado |  |
 | {@NomeStatus} | Agrupado | Agrupado | aprovado |  |
 | {@NomeStatus} | Agrupado/Faturado | Agrupado/Facturado | aprovado |  |
-| {@NomeStatus} | Agrupado/Faturado/NF | Agrupado/Facturado/CFE | proposto | NF (nota fiscal) é termo fiscal brasileiro; candidato CFE no Uruguai. Decisão do usuário. Contém termo fiscal mantido (D-03) junto com outras palavras: decidir. |
+| {@NomeStatus} | Agrupado/Faturado/NF | Agrupado/Facturado/NF | aprovado | Rodada 4: ditado pelo usuário; NF e NFE ficam sem tradução (D-03), só "Faturado" vira "Facturado". |
 | {@NomeStatus} | Agrupado/Pendente | Agrupado/Pendiente | aprovado |  |
 | {@NomeStatus} | Agrupado/Fechado | Agrupado/Cerrado | aprovado |  |
 | {@TipoMovimentacao} | Caixa | Caja | aprovado | Sigla/palavra; cabe na coluna. |

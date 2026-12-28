@@ -570,6 +570,12 @@
   {
    "local": "subrelatorio:Resumo por Situação",
    "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado/Faturado/NF",
+   "es": "Agrupado/Facturado/NF"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
    "literal_pt": "Agrupado/Pendente",
    "es": "Agrupado/Pendiente"
   },
@@ -586,12 +592,6 @@
    "formula": "{@Titulo}",
    "literal_pt": "Relatório Demonstração",
    "es": "Informe de Demostración"
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "formula": "{@NomeStatus}",
-   "literal_pt": "Agrupado/Faturado/NF",
-   "es": "Agrupado/Facturado/CFE"
   }
  ]
 }

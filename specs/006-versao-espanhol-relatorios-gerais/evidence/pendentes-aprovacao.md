@@ -32,16 +32,17 @@ Só o que ainda está `proposto`. Aprove com "aprovo tudo" ou indique os itens a
 | 26 | abreviatura | Qtde. | Cant.  (Cantidad) |  |
 | 27 | literal de fórmula ({@Titulo}) | Relatório Demonstração | Informe de Demostración | Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; |
 | 28 | literal de fórmula ({@Filtro}) | Código Empresa: 1 | Código de Empresa: 1 | Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só val |
-| 29 | literal de fórmula ({@NomeStatus}) | Agrupado/Faturado/NF | Agrupado/Facturado/CFE | NF (nota fiscal) é termo fiscal brasileiro; candidato CFE no Uruguai. Decisão do |
-| 30 | literal de fórmula ({@GrupoLancamento}) | 1: Pagamentos | 1: Pagos | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos " |
-| 31 | literal de fórmula ({@GrupoLancamento}) | 2: Adiantamentos | 2: Anticipos | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos " |
-| 32 | parâmetro | Pm-estoque.produto_id | Producto (ID) | nome técnico não muda; cada subrelatório tem o seu |
-| 33 | parâmetro | Pm-documento.id | Documento (ID) | nome técnico não muda; cada subrelatório tem o seu |
-| 34 | gráfico Title | Ranking Por Vendedor Atendente | Ranking por Asesor | Atendente = Asesor (D-07) |
-| 35 | gráfico GroupTitle | Vendedor Atendente | Asesor |  |
-| 36 | gráfico DataTitle | Total de Venda (%) | Total de Venta (%) |  |
-| 37 | gráfico Title | Ranking por Condição de Pagamento | Ranking por Condición de Pago |  |
-| 38 | gráfico GroupTitle | Condição de Pagamento | Condición de Pago |  |
-| 39 | gráfico Title | Ranking Por Situação | Ranking por Situación |  |
-| 40 | gráfico GroupTitle | Situação | Situación |  |
-| 41 | gráfico DataTitle | Total de Venda Orçada % | Total de Venta Presupuestada % | "Orçada" = Presupuestada, coerente com "Total Vendas Orçadas:" |
+| 29 | literal de fórmula ({@GrupoLancamento}) | 1: Pagamentos | 1: Pagos | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos " |
+| 30 | literal de fórmula ({@GrupoLancamento}) | 2: Adiantamentos | 2: Anticipos | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos " |
+| 31 | parâmetro | Pm-estoque.produto_id | Producto (ID) | nome técnico não muda; cada subrelatório tem o seu |
+| 32 | parâmetro | Pm-documento.id | Documento (ID) | nome técnico não muda; cada subrelatório tem o seu |
+| 33 | gráfico Title | Ranking Por Vendedor Atendente | Ranking por Asesor | Atendente = Asesor (D-07) |
+| 34 | gráfico GroupTitle | Vendedor Atendente | Asesor |  |
+| 35 | gráfico DataTitle | Total de Venda (%) | Total de Venta (%) |  |
+| 36 | gráfico Title | Ranking por Condição de Pagamento | Ranking por Condición de Pago |  |
+| 37 | gráfico GroupTitle | Condição de Pagamento | Condición de Pago |  |
+| 38 | gráfico Title | Ranking Por Situação | Ranking por Situación |  |
+| 39 | gráfico GroupTitle | Situação | Situación |  |
+| 40 | gráfico DataTitle | Total de Venda Orçada % | Total de Venta Presupuestada % | "Orçada" = Presupuestada, coerente com "Total Vendas Orçadas:" |
+| 41 | literal de fórmula ({@TipoTitulo}) | CX | CJ | Sigla trocada (caixa → Caja) |
+| 42 | literal de fórmula ({@TipoTitulo}) | CR | CC | Sigla trocada; CC pode ser Cuenta Corriente ou Cuentas por Cobrar |
