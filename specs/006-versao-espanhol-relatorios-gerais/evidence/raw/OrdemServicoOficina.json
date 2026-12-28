@@ -1,0 +1,1229 @@
+{
+    "arquivo":  "C:\\Users\\conta\\MEUS PROJETOS\\Relatórios Crystal\\RELATÓRIOS\\Relatórios Padrões\\OrdemServicoOficina.rpt",
+    "motor":  "13.0.33.4485",
+    "hash_antes":  "30A7849C96892E8A0B42F1F5C2319F2FF44BADED5D82100E353A3AE6C625CE8D",
+    "principal":  {
+                      "local":  "principal",
+                      "textos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text7",
+                                         "texto":  "{documento.empresa_fantasia}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5238,
+                                         "altura":  319,
+                                         "esquerda":  1920,
+                                         "topo":  105,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text9",
+                                         "texto":  "CNPJ: {@MascaraCnpjEmpresa}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5238,
+                                         "altura":  236,
+                                         "esquerda":  1920,
+                                         "topo":  494,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text45",
+                                         "texto":  "Endereço: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_complemento}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  6021,
+                                         "altura":  226,
+                                         "esquerda":  1920,
+                                         "topo":  789,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text47",
+                                         "texto":  "Bairro: {empresa_bairro}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3863,
+                                         "altura":  215,
+                                         "esquerda":  1920,
+                                         "topo":  1112,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text29",
+                                         "texto":  "Cidade: {documento.empresa_municipio} / {documento.empresa_uf}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3874,
+                                         "altura":  226,
+                                         "esquerda":  1920,
+                                         "topo":  1402,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text8",
+                                         "texto":  "{documento.data_emissao}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  990,
+                                         "altura":  226,
+                                         "esquerda":  9765,
+                                         "topo":  1320,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text3",
+                                         "texto":  "Data De Emissão: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1350,
+                                         "altura":  226,
+                                         "esquerda":  8400,
+                                         "topo":  1320,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text4",
+                                         "texto":  "N°{@NumeroDocumento}",
+                                         "fonte":  "Verdana",
+                                         "tamanho":  "8",
+                                         "largura":  2145,
+                                         "altura":  219,
+                                         "esquerda":  8535,
+                                         "topo":  810,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text10",
+                                         "texto":  "ORDEM DE SERVIÇO",
+                                         "fonte":  "Segoe UI Black",
+                                         "tamanho":  "12",
+                                         "largura":  2658,
+                                         "altura":  359,
+                                         "esquerda":  8280,
+                                         "topo":  390,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text49",
+                                         "texto":  "CEP: {@MascaraCepEmpresa}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2106,
+                                         "altura":  226,
+                                         "esquerda":  5803,
+                                         "topo":  1100,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text50",
+                                         "texto":  "Telefone: {documento.empresa_celular}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3699,
+                                         "altura":  226,
+                                         "esquerda":  1920,
+                                         "topo":  1700,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text2",
+                                         "texto":  "Atendente: {documento.atendente_id} - {documento.atendente_razao_social}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  67,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text20",
+                                         "texto":  "Cliente: {documento.pessoa_razao_social}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  75,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text21",
+                                         "texto":  "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  330,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text22",
+                                         "texto":  "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {@MascaraCepPessoa}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  585,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text24",
+                                         "texto":  "Telefone:  {@MascaraTelefonePessoa} Telefone  Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  1095,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text13",
+                                         "texto":  "{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  10905,
+                                         "altura":  247,
+                                         "esquerda":  195,
+                                         "topo":  840,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "DetailSection2",
+                                         "objeto":  "Text17",
+                                         "texto":  "OBSERVAÇÕES",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11025,
+                                         "altura":  240,
+                                         "esquerda":  90,
+                                         "topo":  66,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Text11",
+                                         "texto":  "PrintDate - PrintTime - Undercar Tecnologia",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  4995,
+                                         "altura":  226,
+                                         "esquerda":  165,
+                                         "topo":  210,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     }
+                                 ],
+                      "campos":  [
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Filtro1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Filtro}",
+                                         "tipo":  "StringField",
+                                         "largura":  10890
+                                     },
+                                     {
+                                         "secao":  "DetailSection2",
+                                         "objeto":  "observacao1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{documento.observacao}",
+                                         "tipo":  "StringField",
+                                         "largura":  15883
+                                     }
+                                 ],
+                      "graficos":  [
+
+                                   ],
+                      "outros":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Logotipo3",
+                                         "tipo":  "BlobFieldObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Line1",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Box3",
+                                         "tipo":  "BoxObject"
+                                     },
+                                     {
+                                         "secao":  "DetailSection2",
+                                         "objeto":  "Box1",
+                                         "tipo":  "BoxObject"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Line2",
+                                         "tipo":  "LineObject"
+                                     }
+                                 ],
+                      "subrelatorios_referenciados":  [
+                                                          "ObjetoManutencao",
+                                                          "Itens",
+                                                          "Servicos",
+                                                          "ItensNaoAprovados",
+                                                          "Apontamentos"
+                                                      ],
+                      "formulas":  [
+                                       {
+                                           "nome":  "{@Titulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Relatório Demonstração",
+                                           "texto":  "\"Relatório Demonstração\""
+                                       },
+                                       {
+                                           "nome":  "{@Empresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@DataInicio}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@DataFim}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@Filtro}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Código Empresa: 1",
+                                           "texto":  "\"Código Empresa: 1\""
+                                       },
+                                       {
+                                           "nome":  "{@Simplificado}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0"
+                                       },
+                                       {
+                                           "nome":  "{@ValorProdutos}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar ValorProdutos;"
+                                       },
+                                       {
+                                           "nome":  "{@ValorServicos}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar ValorServicos;"
+                                       },
+                                       {
+                                           "nome":  "{@ValorTotal}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "{@ValorProdutos} + {@ValorServicos}"
+                                       },
+                                       {
+                                           "nome":  "{@NomeAplicativo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "M8 Sistemas",
+                                           "texto":  "\"M8 Sistemas\""
+                                       },
+                                       {
+                                           "nome":  "{@NumeroDocumento}",
+                                           "tipo":  "StringField",
+                                           "literais":  "0",
+                                           "texto":  "totext(tonumber({documento.nr_documento}), \"0\")"
+                                       },
+                                       {
+                                           "nome":  "{@NumeroInscricao}",
+                                           "tipo":  "StringField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "if len({documento.pessoa_cpf_cnpj}) = 11 then {documento.pessoa_rg} else {documento.pessoa_inscricao_estadual}"
+                                       },
+                                       {
+                                           "nome":  "{@DescricaoInscricao}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "RG:",
+                                                            "IE:"
+                                                        ],
+                                           "texto":  "if len({documento.pessoa_cpf_cnpj}) = 11 then \"RG:\" else \"IE:\""
+                                       },
+                                       {
+                                           "nome":  "{@DescricaoTipoPessoa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "CPF :",
+                                                            "CNPJ :"
+                                                        ],
+                                           "texto":  "if len({documento.pessoa_cpf_cnpj}) = 11 then \"CPF :\" else \"CNPJ :\""
+                                       },
+                                       {
+                                           "nome":  "{@NumeroTipoPessoa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            ".",
+                                                            ".",
+                                                            "/",
+                                                            "-",
+                                                            ".",
+                                                            ".",
+                                                            "-"
+                                                        ],
+                                           "texto":  "if len({documento.pessoa_cpf_cnpj}) = 14 then \r\n{documento.pessoa_cpf_cnpj}[1 to 2] + \".\" +\r\n{documento.pessoa_cpf_cnpj}[3 to 5] + \".\" +\r\n{documento.pessoa_cpf_cnpj}[6 to 8] + \"/\" +\r\n{documento.pessoa_cpf_cnpj}[9 to 12] + \"-\" +\r\n{documento.pessoa_cpf_cnpj}[13 to 14] \r\nelse \r\n{documento.pessoa_cpf_cnpj} [1 to 3] + \".\" + \r\n{documento.pessoa_cpf_cnpj} [4 to 6] + \".\" +\r\n{documento.pessoa_cpf_cnpj} [7 to 9] + \"-\" + \r\n{documento.pessoa_cpf_cnpj} [10 to 11]"
+                                       },
+                                       {
+                                           "nome":  "{@MascaraCepEmpresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "-",
+                                           "texto":  "{documento.empresa_cep}[1 to 5] + \"-\" +\r\n{documento.empresa_cep}[6 to 9] "
+                                       },
+                                       {
+                                           "nome":  "{@MascaraCepPessoa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "-",
+                                           "texto":  "{documento.pessoa_cep}[1 to 5] + \"-\" +\r\n{documento.pessoa_cep}[6 to 9] "
+                                       },
+                                       {
+                                           "nome":  "{@MascaraTelefoneEmpresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "(",
+                                                            ")",
+                                                            " ",
+                                                            "-"
+                                                        ],
+                                           "texto":  "\"(\" + {documento.empresa_telefone}[1 to 2] + \")\" + \" \" +\r\n{documento.empresa_telefone}[3 to 6] + \"-\" + \r\n{documento.empresa_telefone}[7 to 10]"
+                                       },
+                                       {
+                                           "nome":  "{@MascaraTelefonePessoa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "(",
+                                                            ")",
+                                                            " ",
+                                                            "-"
+                                                        ],
+                                           "texto":  "\"(\" + {documento.pessoa_telefone}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_telefone}[3 to 6] + \"-\" + \r\n{documento.pessoa_telefone}[7 to 10]"
+                                       },
+                                       {
+                                           "nome":  "{@MascaraCelularPessoa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "(",
+                                                            ")",
+                                                            " ",
+                                                            "-",
+                                                            "(",
+                                                            ")",
+                                                            " ",
+                                                            "-"
+                                                        ],
+                                           "texto":  "if len ({documento.pessoa_celular}) \u003e 10 then\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 7] + \"-\" + \r\n{documento.pessoa_celular}[8 to 11]\r\n\r\nelse\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 6] + \"-\" + \r\n{documento.pessoa_celular}[7 to 10]"
+                                       },
+                                       {
+                                           "nome":  "{@MascaraCnpjEmpresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            ".",
+                                                            ".",
+                                                            "/",
+                                                            "-",
+                                                            ".",
+                                                            ".",
+                                                            "-"
+                                                        ],
+                                           "texto":  "if length ({documento.empresa_cpf_cnpj}) = 14  then\r\n{documento.empresa_cpf_cnpj}[1 to 2] + \".\" +\r\n{documento.empresa_cpf_cnpj}[3 to 5] + \".\" +\r\n{documento.empresa_cpf_cnpj}[6 to 8] + \"/\" +\r\n{documento.empresa_cpf_cnpj}[9 to 12] + \"-\" +\r\n{documento.empresa_cpf_cnpj}[13 to 14] \r\nelse\r\n{documento.empresa_cpf_cnpj} [1 to 3] + \".\" + \r\n{documento.empresa_cpf_cnpj} [4 to 6] + \".\" +\r\n{documento.empresa_cpf_cnpj} [7 to 9] + \"-\" + \r\n{documento.empresa_cpf_cnpj} [10 to 11]"
+                                       }
+                                   ],
+                      "parametros":  [
+                                         {
+                                             "nome":  "Pm-documento.id",
+                                             "prompt":  "Pm-documento.id",
+                                             "tipo":  "NumberParameter"
+                                         },
+                                         {
+                                             "nome":  "Pm-documento.id",
+                                             "prompt":  "Pm-documento.id",
+                                             "tipo":  "NumberParameter"
+                                         },
+                                         {
+                                             "nome":  "Pm-documento.id",
+                                             "prompt":  "Pm-documento.id",
+                                             "tipo":  "NumberParameter"
+                                         },
+                                         {
+                                             "nome":  "Pm-documento.id",
+                                             "prompt":  "Pm-documento.id",
+                                             "tipo":  "NumberParameter"
+                                         },
+                                         {
+                                             "nome":  "Pm-documento.id",
+                                             "prompt":  "Pm-documento.id",
+                                             "tipo":  "NumberParameter"
+                                         }
+                                     ],
+                      "selecao":  {
+                                      "registros":  "",
+                                      "grupos":  ""
+                                  }
+                  },
+    "qtd_subrelatorios":  5,
+    "subrelatorios":  [
+                          {
+                              "local":  "subrelatorio:Apontamentos",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "APONTAMENTOS",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "12",
+                                                 "largura":  10878,
+                                                 "altura":  371,
+                                                 "esquerda":  60,
+                                                 "topo":  0,
+                                                 "alinhamento":  "HorizontalCenterAlign",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "funcionariorazaosocial1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{apontamentos.funcionario_razao_social}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  8524
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "funcionarioid1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{apontamentos.funcionario_id}",
+                                                 "tipo":  "Int32sField",
+                                                 "largura":  1361
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Box7",
+                                                 "tipo":  "BoxObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-documento.id",
+                                                     "prompt":  "Pm-documento.id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  "",
+                                              "grupos":  ""
+                                          }
+                          },
+                          {
+                              "local":  "subrelatorio:Itens",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "PRODUTOS",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "12",
+                                                 "largura":  10415,
+                                                 "altura":  380,
+                                                 "esquerda":  205,
+                                                 "topo":  15,
+                                                 "alinhamento":  "HorizontalCenterAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text2",
+                                                 "texto":  "CÓDIGO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1365,
+                                                 "altura":  217,
+                                                 "esquerda":  75,
+                                                 "topo":  30,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text3",
+                                                 "texto":  "PRODUTO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  5820,
+                                                 "altura":  217,
+                                                 "esquerda":  1440,
+                                                 "topo":  30,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text4",
+                                                 "texto":  "QUANTIDADE",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1326,
+                                                 "altura":  217,
+                                                 "esquerda":  7260,
+                                                 "topo":  30,
+                                                 "alinhamento":  "Justified",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "quantidade1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.quantidade}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1326,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "produtoid1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.produto_id}",
+                                                 "tipo":  "Int32sField",
+                                                 "largura":  1365
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "produtoinformacoes1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.produto_informacoes}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  5800
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Box7",
+                                                 "tipo":  "BoxObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+                                               {
+                                                   "nome":  "{@ValorProdutos}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "WhilePrintingRecords;\r\nShared numberVar ValorProdutos := ValorProdutos + {documento_item.valor_total}; "
+                                               }
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-documento.id",
+                                                     "prompt":  "Pm-documento.id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  " (   (  {documento_item.servico} = 0  AND  {documento_item.documento_fiscal_id} = {?Pm-documento.id}  )   AND  {documento_item.aprovado}  )  ",
+                                              "grupos":  ""
+                                          }
+                          },
+                          {
+                              "local":  "subrelatorio:ItensNaoAprovados",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "ITENS/SERVIÇOS NÃO APROVADOS",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "12",
+                                                 "largura":  10878,
+                                                 "altura":  371,
+                                                 "esquerda":  17,
+                                                 "topo":  35,
+                                                 "alinhamento":  "HorizontalCenterAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text4",
+                                                 "texto":  "QUANTIDADE",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1425,
+                                                 "altura":  217,
+                                                 "esquerda":  7239,
+                                                 "topo":  55,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text3",
+                                                 "texto":  "PRODUTO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  5814,
+                                                 "altura":  217,
+                                                 "esquerda":  1425,
+                                                 "topo":  57,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text2",
+                                                 "texto":  "CÓDIGO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1311,
+                                                 "altura":  217,
+                                                 "esquerda":  114,
+                                                 "topo":  57,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "quantidade1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.quantidade}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1425,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "nomeproduto1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.nome_produto}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  5814
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "produtoid1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.produto_id}",
+                                                 "tipo":  "Int32sField",
+                                                 "largura":  1311
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Box7",
+                                                 "tipo":  "BoxObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+                                               {
+                                                   "nome":  "{@ValorNaoAprovados}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "WhilePrintingRecords;\r\nShared numberVar ValorNaoAprovados := ValorNaoAprovados+{documento_item.valor_total}; "
+                                               }
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-documento.id",
+                                                     "prompt":  "Pm-documento.id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  " (  {documento_item.documento_fiscal_id} = {?Pm-documento.id}  AND  not ({documento_item.aprovado})  )  ",
+                                              "grupos":  ""
+                                          }
+                          },
+                          {
+                              "local":  "subrelatorio:ObjetoManutencao",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text2",
+                                                 "texto":  "DADOS DO VEÍCULO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "12",
+                                                 "largura":  4455,
+                                                 "altura":  357,
+                                                 "esquerda":  3015,
+                                                 "topo":  0,
+                                                 "alinhamento":  "HorizontalCenterAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text4",
+                                                 "texto":  "PLACA",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  1478,
+                                                 "altura":  253,
+                                                 "esquerda":  109,
+                                                 "topo":  54,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text5",
+                                                 "texto":  "VEICULO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  2355,
+                                                 "altura":  257,
+                                                 "esquerda":  1639,
+                                                 "topo":  50,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "COR",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  1333,
+                                                 "altura":  257,
+                                                 "esquerda":  4058,
+                                                 "topo":  39,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text14",
+                                                 "texto":  "ANO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  1379,
+                                                 "altura":  259,
+                                                 "esquerda":  5584,
+                                                 "topo":  48,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text16",
+                                                 "texto":  "CHASSIS",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  1847,
+                                                 "altura":  259,
+                                                 "esquerda":  7069,
+                                                 "topo":  48,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text18",
+                                                 "texto":  "KM",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  1847,
+                                                 "altura":  267,
+                                                 "esquerda":  9054,
+                                                 "topo":  40,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Text8",
+                                                 "texto":  "{objeto_manutencao.marca_nome}{objeto_manutencao.modelo}",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  2390,
+                                                 "altura":  263,
+                                                 "esquerda":  1598,
+                                                 "topo":  284,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection3",
+                                                 "objeto":  "Text19",
+                                                 "texto":  "OBSERVAÇÕES: {objeto_manutencao.observacoes}",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  10932,
+                                                 "altura":  253,
+                                                 "esquerda":  140,
+                                                 "topo":  75,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection2",
+                                                 "objeto":  "Text15",
+                                                 "texto":  "DEFEITOS: {objeto_manutencao.defeitos_apontados}",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  10932,
+                                                 "altura":  253,
+                                                 "esquerda":  140,
+                                                 "topo":  60,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection4",
+                                                 "objeto":  "Text20",
+                                                 "texto":  "LAUDO: {objeto_manutencao.diagnostico}",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  10932,
+                                                 "altura":  253,
+                                                 "esquerda":  140,
+                                                 "topo":  70,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection5",
+                                                 "objeto":  "Text21",
+                                                 "texto":  "AVARIAS: {objeto_manutencao.avarias}",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "10",
+                                                 "largura":  10932,
+                                                 "altura":  253,
+                                                 "esquerda":  140,
+                                                 "topo":  55,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "placa1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{objeto_manutencao.placa}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  1455
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "cor1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{objeto_manutencao.cor}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  1395
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "anomodelo1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{objeto_manutencao.ano_modelo}",
+                                                 "tipo":  "Int32sField",
+                                                 "largura":  1355
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "chassi1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{objeto_manutencao.chassi}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  1869
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "quilometragematual1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{objeto_manutencao.quilometragem_atual}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  855,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "0",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToUnit"
+                                                                      }
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Box7",
+                                                 "tipo":  "BoxObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Box5",
+                                                 "tipo":  "BoxObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Line11",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Line1",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Line2",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Line3",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "Line4",
+                                                 "tipo":  "LineObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-documento.id",
+                                                     "prompt":  "Pm-documento.id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  "",
+                                              "grupos":  ""
+                                          }
+                          },
+                          {
+                              "local":  "subrelatorio:Servicos",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "SERVIÇOS",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "12",
+                                                 "largura":  10646,
+                                                 "altura":  371,
+                                                 "esquerda":  75,
+                                                 "topo":  39,
+                                                 "alinhamento":  "HorizontalCenterAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text8",
+                                                 "texto":  "CÓDIGO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1350,
+                                                 "altura":  217,
+                                                 "esquerda":  75,
+                                                 "topo":  30,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text9",
+                                                 "texto":  "SERVIÇO",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  5814,
+                                                 "altura":  217,
+                                                 "esquerda":  1425,
+                                                 "topo":  30,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text10",
+                                                 "texto":  "QUANTIDADE",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1416,
+                                                 "altura":  217,
+                                                 "esquerda":  7239,
+                                                 "topo":  30,
+                                                 "alinhamento":  "Justified",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "quantidade1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.quantidade}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1416,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "produtoid1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.produto_id}",
+                                                 "tipo":  "Int32sField",
+                                                 "largura":  1350
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "produtoinformacoes1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{documento_item.produto_informacoes}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  5814
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection1",
+                                                 "objeto":  "Box7",
+                                                 "tipo":  "BoxObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+                                               {
+                                                   "nome":  "{@ValorServicos}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "WhilePrintingRecords;\r\nShared numberVar ValorServicos := ValorServicos+{documento_item.valor_total}; "
+                                               }
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-documento.id",
+                                                     "prompt":  "Pm-documento.id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  " (   (  {documento_item.servico} = 1  AND  {documento_item.documento_fiscal_id} = {?Pm-documento.id}  )   AND  {documento_item.aprovado}  )  ",
+                                              "grupos":  ""
+                                          }
+                          }
+                      ],
+    "hash_depois":  "30A7849C96892E8A0B42F1F5C2319F2FF44BADED5D82100E353A3AE6C625CE8D",
+    "hash_inalterado":  true
+}

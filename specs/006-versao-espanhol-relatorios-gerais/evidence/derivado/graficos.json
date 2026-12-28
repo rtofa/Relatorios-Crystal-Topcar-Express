@@ -1,0 +1,515 @@
+[
+ {
+  "arquivo": "OrdemServicoCliente",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoCliente",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoCliente",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Cliente",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Cliente",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Cliente",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_DataEmissao",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_DataEmissao",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_DataEmissao",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Empresa",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Empresa",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Empresa",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Familia",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Familia",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Familia",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Fornecedor",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Fornecedor",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Fornecedor",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Marca",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Marca",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Marca",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Municipio",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Municipio",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Municipio",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Produto",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Produto",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Produto",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Regiao",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Regiao",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Regiao",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Revisao",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Revisao",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Revisao",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Status",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Status",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Status",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoProduto",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoProduto",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_TipoProduto",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_UF",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_UF",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_UF",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Vendedor",
+  "local": "subrelatorio:Resumo Atendente",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12840,
+  "altura": 5040
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Vendedor",
+  "local": "subrelatorio:Resumo Condição de Pagamento",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5160
+ },
+ {
+  "arquivo": "OrdemServicoDocumento_Vendedor",
+  "local": "subrelatorio:Resumo por Situação",
+  "secao": "ReportFooterSection2",
+  "objeto": "Ranking_Atendentes",
+  "tipo": "ChartObject",
+  "largura": 12720,
+  "altura": 5040
+ }
+]

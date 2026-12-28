@@ -48,6 +48,7 @@ Pesquisa somente leitura de 2026-12-28 (34 `.rpt` abertos em x86 por cópia temp
 | Risco | Mitigação |
 |---|---|
 | Espanhol é mais longo que português (estouro) | Medir antes; reportar; ajuste só com aprovação |
+| Texto de classe `manter` (ex.: CPF, CNPJ, ICMS, NFE, nome da empresa) traduzido por engano | Classe `manter` (8ª) com `traduzir = não`; estado `rejeitado/manter` no glossário; teste PT x ES detecta |
 | Literal de lógica traduzido por engano | Classificar toda fórmula com literal; dúvida → PARAR e perguntar; teste PT x ES detecta mudança de números |
 | Subrelatórios e gráficos sem caminho de edição | PENDENTE por arquivo; nunca importar subrelatório; decisão do usuário |
 | Termos fiscais sem equivalente | Vão ao glossário como proposta e a `duvidas.md` |

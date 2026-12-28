@@ -1,0 +1,20 @@
+[
+ {
+  "nome": "Pm-estoque.produto_id",
+  "prompt": "Pm-estoque.produto_id",
+  "arquivos": [
+   "EstoqueSaldoFamilia"
+  ]
+ },
+ {
+  "nome": "Pm-documento.id",
+  "prompt": "Pm-documento.id",
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "OrdemServico_Ocean"
+  ]
+ }
+]

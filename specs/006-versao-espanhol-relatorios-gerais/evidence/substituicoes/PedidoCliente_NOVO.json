@@ -1,0 +1,115 @@
+{
+ "arquivo": "PedidoCliente_NOVO",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "Data Final: ",
+   "es": "Fecha Final:",
+   "id": 62
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data Inicial: ",
+   "es": "Fecha Inicial:",
+   "id": 64
+  },
+  {
+   "local": "principal",
+   "objeto": "TituloPedido1",
+   "texto_pt": "Relatório de Pedido Agrupado por Cliente",
+   "es": "Informe de Pedido Agrupado por Cliente",
+   "id": 177
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Cod.  -  Produto",
+   "es": "Cód. - Producto",
+   "id": 37
+  },
+  {
+   "local": "principal",
+   "objeto": "TituloDetalhado1",
+   "texto_pt": "Relatório Completo/Detalhado",
+   "es": "Informe Completo/Detallado",
+   "id": 174
+  },
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "texto_pt": "Cod.  -  Cliente",
+   "es": "Cód. - Cliente",
+   "id": 36
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
+  },
+  {
+   "local": "principal",
+   "objeto": "TotQtdRotS2",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
+  }
+ ],
+ "pendentes": [
+  {
+   "local": "principal",
+   "objeto": "LegendaVVU1",
+   "texto_pt": "V.V.U.  =  Valor Venda Unitario",
+   "es": "V.V.U. = Valor Venta Unitario",
+   "id": 271
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "QtdSimpl1",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "TotQtdRot1",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "TotQtdRotS1",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  }
+ ],
+ "literais_formula": [],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  }
+ ]
+}

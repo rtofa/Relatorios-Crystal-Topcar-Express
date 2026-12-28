@@ -1,0 +1,442 @@
+{
+ "arquivo": "OrdemServicoModelo2",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data De Emissão: ",
+   "es": "Fecha de Emisión:",
+   "id": 60
+  },
+  {
+   "local": "principal",
+   "objeto": "Text1",
+   "texto_pt": "ORDEM DE SERVIÇO: {@NumeroDocumento}",
+   "es": "ORDEN DE SERVICIO: {@NumeroDocumento}",
+   "id": 137
+  },
+  {
+   "local": "principal",
+   "objeto": "Text27",
+   "texto_pt": "Endereço: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento}  - Bairro: {documento.empresa_bairro}",
+   "es": "Dirección: {documento.empresa_logradouro}, {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento} - Barrio: {documento.empresa_bairro}",
+   "id": 93
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "Cidade: {documento.empresa_municipio} - Estado: {documento.empresa_uf} - CEP: {@MascaraCepEmpresa}",
+   "es": "Ciudad: {documento.empresa_municipio} - Departamento: {documento.empresa_uf} - Cód. Postal: {@MascaraCepEmpresa}",
+   "id": 24
+  },
+  {
+   "local": "principal",
+   "objeto": "Text30",
+   "texto_pt": "Telefone: {@MascaraTelefoneEmpresa}",
+   "es": "Teléfono: {@MascaraTelefoneEmpresa}",
+   "id": 206
+  },
+  {
+   "local": "principal",
+   "objeto": "Text31",
+   "texto_pt": "Site: {documento.empresa_site}",
+   "es": "Sitio web: {documento.empresa_site}",
+   "id": 199
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Barrio: {documento.pessoa_bairro}",
+   "id": 94
+  },
+  {
+   "local": "principal",
+   "objeto": "Text22",
+   "texto_pt": "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {@MascaraCepPessoa}",
+   "es": "Ciudad/Dpto.: {documento.pessoa_municipio} / {documento.pessoa_uf} - Cód. Postal: {@MascaraCepPessoa}",
+   "id": 22
+  },
+  {
+   "local": "principal",
+   "objeto": "Text24",
+   "texto_pt": "Telefone: {@MascaraTelefonePessoa}  Telefone  Celular: {@MascaraCelularPessoa}",
+   "es": "Teléfono: {@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa}",
+   "id": 207
+  },
+  {
+   "local": "principal",
+   "objeto": "Text37",
+   "texto_pt": "TOTAL PRODUTOS: {documento.valor_total_geral_produtos}",
+   "es": "TOTAL PRODUCTOS: {documento.valor_total_geral_produtos}",
+   "id": 242
+  },
+  {
+   "local": "principal",
+   "objeto": "Text38",
+   "texto_pt": "TOTAL SERVIÇOS: {documento.valor_total_geral_servicos}",
+   "es": "TOTAL SERVICIOS: {documento.valor_total_geral_servicos}",
+   "id": 245
+  },
+  {
+   "local": "principal",
+   "objeto": "Text39",
+   "texto_pt": "TOTAL DESCONTOS: {documento.valor_total_geral_desconto}",
+   "es": "TOTAL DESCUENTOS: {documento.valor_total_geral_desconto}",
+   "id": 227
+  },
+  {
+   "local": "principal",
+   "objeto": "Text40",
+   "texto_pt": "TOTAL GERAL: {documento.valor_total_geral}",
+   "es": "TOTAL GENERAL: {documento.valor_total_geral}",
+   "id": 234
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "Observações:",
+   "es": "Observaciones:",
+   "id": 132
+  },
+  {
+   "local": "principal",
+   "objeto": "Text6",
+   "texto_pt": "Assinatura do cliente",
+   "es": "Firma del cliente",
+   "id": 7
+  },
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Barrio: {documento.pessoa_bairro}",
+   "id": 94
+  },
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "texto_pt": "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {documento.pessoa_cep}",
+   "es": "Ciudad/Dpto.: {documento.pessoa_municipio} / {documento.pessoa_uf} - Cód. Postal: {documento.pessoa_cep}",
+   "id": 23
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "Telefone: {documento.pessoa_telefone} - Telefone  Celular: {documento.pessoa_celular}",
+   "es": "Teléfono: {documento.pessoa_telefone} - Teléfono Celular: {documento.pessoa_celular}",
+   "id": 211
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "TOTAL SERVIÇOS: {documento.valor_total_geral_servicos}",
+   "es": "TOTAL SERVICIOS: {documento.valor_total_geral_servicos}",
+   "id": 245
+  },
+  {
+   "local": "principal",
+   "objeto": "Text32",
+   "texto_pt": "TOTAL GERAL: {documento.valor_total_geral}",
+   "es": "TOTAL GENERAL: {documento.valor_total_geral}",
+   "id": 234
+  },
+  {
+   "local": "principal",
+   "objeto": "Text35",
+   "texto_pt": "TOTAL PRODUTOS: {documento.valor_total_geral_produtos}",
+   "es": "TOTAL PRODUCTOS: {documento.valor_total_geral_produtos}",
+   "id": 242
+  },
+  {
+   "local": "principal",
+   "objeto": "Text36",
+   "texto_pt": "TOTAL DESCONTOS: {documento.valor_total_geral_desconto}",
+   "es": "TOTAL DESCUENTOS: {documento.valor_total_geral_desconto}",
+   "id": 227
+  },
+  {
+   "local": "principal",
+   "objeto": "Text43",
+   "texto_pt": "Observações:",
+   "es": "Observaciones:",
+   "id": 132
+  },
+  {
+   "local": "principal",
+   "objeto": "Text44",
+   "texto_pt": "Assinatura do cliente",
+   "es": "Firma del cliente",
+   "id": 7
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text13",
+   "texto_pt": "PRODUTOS",
+   "es": "PRODUCTOS",
+   "id": 160
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text3",
+   "texto_pt": "Produto",
+   "es": "Producto",
+   "id": 158
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text1",
+   "texto_pt": "Vl. Desconto",
+   "es": "Vl. Descuento",
+   "id": 296
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:Itens2.rpt",
+   "objeto": "Text13",
+   "texto_pt": "PRODUTOS",
+   "es": "PRODUCTOS",
+   "id": 160
+  },
+  {
+   "local": "subrelatorio:Itens2.rpt",
+   "objeto": "Text3",
+   "texto_pt": "Produto",
+   "es": "Producto",
+   "id": 158
+  },
+  {
+   "local": "subrelatorio:Itens2.rpt",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:Itens2.rpt",
+   "objeto": "Text1",
+   "texto_pt": "Vl. Desconto",
+   "es": "Vl. Descuento",
+   "id": 296
+  },
+  {
+   "local": "subrelatorio:Itens2.rpt",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text13",
+   "texto_pt": ": : : : : : : : : : ITENS/SERVIÇOS NÃO APROVADOS : : : : : : : : : :",
+   "es": ": : : : : : : : : : ÍTEMS/SERVICIOS NO APROBADOS : : : : : : : : : :",
+   "id": 3
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text1",
+   "texto_pt": "Vl. Desconto",
+   "es": "Vl. Descuento",
+   "id": 296
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text3",
+   "texto_pt": "Produto",
+   "es": "Producto",
+   "id": 158
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados2",
+   "objeto": "Text13",
+   "texto_pt": ": : : : : : : : : : ITENS/SERVIÇOS NÃO APROVADOS : : : : : : : : : :",
+   "es": ": : : : : : : : : : ÍTEMS/SERVICIOS NO APROBADOS : : : : : : : : : :",
+   "id": 3
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados2",
+   "objeto": "Text1",
+   "texto_pt": "Vl. Desconto",
+   "es": "Vl. Descuento",
+   "id": 296
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados2",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados2",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados2",
+   "objeto": "Text3",
+   "texto_pt": "Produto",
+   "es": "Producto",
+   "id": 158
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text2",
+   "texto_pt": "Objeto de Manutenção:",
+   "es": "Objeto de Mantenimiento:",
+   "id": 130
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text3",
+   "texto_pt": "Placa: {objeto_manutencao.placa}    ",
+   "es": "Matrícula: {objeto_manutencao.placa}",
+   "id": 150
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text9",
+   "texto_pt": "Observações: {objeto_manutencao.observacoes}",
+   "es": "Observaciones: {objeto_manutencao.observacoes}",
+   "id": 134
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao2.rpt",
+   "objeto": "Text2",
+   "texto_pt": "Objeto de Manutenção:",
+   "es": "Objeto de Mantenimiento:",
+   "id": 130
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao2.rpt",
+   "objeto": "Text3",
+   "texto_pt": "Placa: {objeto_manutencao.placa}    ",
+   "es": "Matrícula: {objeto_manutencao.placa}",
+   "id": 150
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao2.rpt",
+   "objeto": "Text9",
+   "texto_pt": "Observações: {objeto_manutencao.observacoes}",
+   "es": "Observaciones: {objeto_manutencao.observacoes}",
+   "id": 134
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text13",
+   "texto_pt": "SERVIÇOS",
+   "es": "SERVICIOS",
+   "id": 198
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text9",
+   "texto_pt": "Serviço",
+   "es": "Servicio",
+   "id": 197
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text11",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:Servicos2.rpt",
+   "objeto": "Text13",
+   "texto_pt": "SERVIÇOS",
+   "es": "SERVICIOS",
+   "id": 198
+  },
+  {
+   "local": "subrelatorio:Servicos2.rpt",
+   "objeto": "Text9",
+   "texto_pt": "Serviço",
+   "es": "Servicio",
+   "id": 197
+  },
+  {
+   "local": "subrelatorio:Servicos2.rpt",
+   "objeto": "Text11",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:Servicos2.rpt",
+   "objeto": "Text4",
+   "texto_pt": "Quantidade",
+   "es": "Cantidad",
+   "id": 170
+  },
+  {
+   "local": "subrelatorio:Servicos2.rpt",
+   "objeto": "Text5",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  }
+ ],
+ "pendentes": [],
+ "literais_formula": [],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@Filtro}",
+   "literal_pt": "Código Empresa: 1",
+   "es": "Código de Empresa: 1"
+  }
+ ]
+}

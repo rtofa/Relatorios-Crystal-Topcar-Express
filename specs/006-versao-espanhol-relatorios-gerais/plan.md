@@ -60,11 +60,11 @@ Total 34, 0 gráficos no relatório principal (os gráficos conhecidos vivem em 
 | X. Ferramentas fora | PASS | Scripts novos em `..\tools\`. |
 | XI. Parar e perguntar | **GATE G3** | Parar em: literal de exibição x lógica duvidoso, texto que estoura, subrelatório sem caminho de edição provado, termo fora do glossário, par original/`_NOVO` sem vigente definido. |
 | XII. Entrega sem envio | PASS | Nada enviado a clientes. |
-| XIII. Controle de versão | **GATE G4** | `git pull --ff-only` com árvore sem alteração além de `specs/006-...` e do glossário `.specify/memory/glossario-es.md` (exceção da v1.6.1; a emenda precisa estar gravada antes do T022). Pull que traga `.rpt`: reportar e refazer a linha de base. Hash de todos os `.rpt` PT conferido antes de cada commit. Commit por caminho, por lote inteiro, só com validação aprovada, sem commit parcial. Commit de documentos (glossário e entrega 1) depois do G1 e antes do primeiro lote. |
-| XIV. Versão em espanhol (variante PESOS) | **GATE de emenda** | O nome `_ES_PESOS` não segue o XIV(d), e a troca de formato de moeda foge do XIV(b) e do XIV(f). Exige emenda da constituição (proposta MINOR, v1.7.0 sobre a v1.6.1) ANTES de gerar qualquer `_ES_PESOS`. Sem a emenda, só o `_ES` em real. |
+| XIII. Controle de versão | **GATE G4** | `git pull --ff-only` com árvore sem alteração além de `specs/006-...` e do glossário `.specify/memory/glossario-es.md` (exceção do XIII(a), v1.7.0, já gravada). Pull que traga `.rpt`: reportar e refazer a linha de base. Hash de todos os `.rpt` PT conferido antes de cada commit. Commit por caminho, por lote inteiro, só com validação aprovada, sem commit parcial. Commit de documentos (glossário e entrega 1) depois do G1 e antes do primeiro lote. |
+| XIV. Versão em espanhol (variante de moeda) | **CONFERÊNCIA de versão** | A v1.7.0 (já gravada) autoriza `<Nome>_ES_<MOEDA>.rpt` só para relatórios designados na spec (XIV d) e a exceção de símbolo e formato de moeda, sem conversão (XIV b e f). Designação desta feature: `OrdemServico` e `Orcamento` (FR-020). Antes de gerar qualquer `_ES_PESOS`, conferir que `constitution.md` está na v1.7.0 ou posterior. |
 | XIV. Versão em espanhol | **GATE G5** | `_ES` só da versão em português vigente, final e validada na feature que a entregou (interpretação do XIV d para relatórios existentes, confirmada pelo usuário); glossário aprovado antes de usar; validação PT x ES em cada lote; largura só com aprovação; `_ES` PARCIAL (subrelatório ou gráfico em português) não conta como validado sem aprovação escrita. |
 
-Pós-design: sem violações, desde que a emenda v1.6.1 (glossário no controle de versão) seja gravada antes do T022; sem ela o pull de cada lote falharia na pré-condição do XIII(a). Gates abertos: G1 (glossário e lotes), G2 (x86, T004 e antes de abrir qualquer `.rpt`), G3 (decisões, incluindo o gate de viabilidade T018), G4 (árvore e pull), G5 (XIV, cada lote).
+Pós-design: sem violações, com a v1.7.0 já gravada (glossário no controle de versão e variante de moeda); T022 e a geração das PESOS só conferem a versão da constituição. Gates abertos: G1 (glossário e lotes), G2 (x86, T004 e antes de abrir qualquer `.rpt`), G3 (decisões, incluindo o gate de viabilidade T018), G4 (árvore e pull), G5 (XIV, cada lote).
 
 ## Abordagem técnica (resumo; detalhes em research.md)
 
@@ -112,6 +112,6 @@ Sem violações a justificar.
 - Tratamento dos subrelatórios (maioria dos arquivos de Vendas e Relatórios Padrões): se a edição via motor não for provada, o `_ES` fica sem traduzir os textos dos subrelatórios ou exige trabalho no designer.
 - Ordem dos lotes por módulo (proposta no levantamento).
 - `OrdemServico_Ocean`: "Ocean" é nome de cliente? (Princípio XIV a; não decidir sozinho.)
-- Versão em pesos de `OrdemServico` e `Orcamento`: símbolo exato e formato de moeda do Uruguai a propor; conversão de valores só se o usuário pedir no G1 (padrão: não converter); emenda do XIV para o nome `_ES_PESOS` e para a exceção de formato (a decisão da emenda é do usuário).
+- Versão em pesos de `OrdemServico` e `Orcamento`: símbolo exato e formato de moeda do Uruguai a propor; conversão de valores só se o usuário pedir no G1 (padrão: não converter); emenda do XIV para o nome `_ES_PESOS` e a exceção de formato já estão autorizados pelo XIV (v1.7.0); a designação de `OrdemServico` e `Orcamento` está em FR-020.
 - Todo resultado "não provado" das provas de viabilidade e toda contagem de subrelatório divergente (gate T018).
 - Termos fiscais brasileiros sem equivalente uruguaio (a propor no glossário).

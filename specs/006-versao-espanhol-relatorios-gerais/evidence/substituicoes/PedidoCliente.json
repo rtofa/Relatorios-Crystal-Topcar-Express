@@ -1,0 +1,73 @@
+{
+ "arquivo": "PedidoCliente",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "Data Final: ",
+   "es": "Fecha Final:",
+   "id": 62
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data Inicial: ",
+   "es": "Fecha Inicial:",
+   "id": 64
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Produto/Serviço",
+   "es": "Producto/Servicio",
+   "id": 159
+  },
+  {
+   "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "Pessoa",
+   "es": "Persona",
+   "id": 147
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Total Geral: ",
+   "es": "Total General:",
+   "id": 233
+  }
+ ],
+ "pendentes": [
+  {
+   "local": "principal",
+   "objeto": "Text20",
+   "texto_pt": "Lcto.",
+   "es": "Asto.",
+   "id": 116
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "Qtde.",
+   "es": "Cant.",
+   "id": 168
+  }
+ ],
+ "literais_formula": [],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  }
+ ]
+}

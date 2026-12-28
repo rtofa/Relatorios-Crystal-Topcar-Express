@@ -1,0 +1,762 @@
+{
+    "arquivo":  "C:\\Users\\conta\\MEUS PROJETOS\\Relatórios Crystal\\RELATÓRIOS\\FINANCEIRO\\Pagamentos\\PagamentosContaContabil.rpt",
+    "motor":  "13.0.33.4485",
+    "hash_antes":  "0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC",
+    "principal":  {
+                      "local":  "principal",
+                      "textos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text9",
+                                         "texto":  "{@DataFim}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1308,
+                                         "altura":  226,
+                                         "esquerda":  9792,
+                                         "topo":  1044,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text4",
+                                         "texto":  "Data Final: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2505,
+                                         "altura":  226,
+                                         "esquerda":  7185,
+                                         "topo":  1044,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text8",
+                                         "texto":  "{@DataInicio}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1308,
+                                         "altura":  226,
+                                         "esquerda":  9792,
+                                         "topo":  705,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text3",
+                                         "texto":  "Data Inicial: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2505,
+                                         "altura":  226,
+                                         "esquerda":  7185,
+                                         "topo":  705,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text7",
+                                         "texto":  "PageNumber de TotalPageCount",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1308,
+                                         "altura":  226,
+                                         "esquerda":  9792,
+                                         "topo":  366,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text5",
+                                         "texto":  "Página: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2505,
+                                         "altura":  226,
+                                         "esquerda":  7185,
+                                         "topo":  366,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Text6",
+                                         "texto":  "Filtros Utilizados",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5433,
+                                         "altura":  226,
+                                         "esquerda":  75,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text20",
+                                         "texto":  "Emp.",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  384,
+                                         "altura":  226,
+                                         "esquerda":  75,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text21",
+                                         "texto":  "Lancto.",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  561,
+                                         "altura":  226,
+                                         "esquerda":  459,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text22",
+                                         "texto":  "Documento",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  969,
+                                         "altura":  226,
+                                         "esquerda":  1020,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text24",
+                                         "texto":  "Emissão",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  816,
+                                         "altura":  226,
+                                         "esquerda":  4692,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text25",
+                                         "texto":  "Vl. Título",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  867,
+                                         "altura":  226,
+                                         "esquerda":  6936,
+                                         "topo":  0,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text27",
+                                         "texto":  "Vl. Líquido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  951,
+                                         "altura":  226,
+                                         "esquerda":  10149,
+                                         "topo":  0,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text17",
+                                         "texto":  "Pagamento",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  867,
+                                         "altura":  226,
+                                         "esquerda":  5508,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text28",
+                                         "texto":  "Tipo",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  561,
+                                         "altura":  226,
+                                         "esquerda":  6375,
+                                         "topo":  0,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text14",
+                                         "texto":  "Vl. Juros",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  714,
+                                         "altura":  226,
+                                         "esquerda":  7803,
+                                         "topo":  0,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text26",
+                                         "texto":  "Vl. Multas",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  824,
+                                         "altura":  226,
+                                         "esquerda":  8509,
+                                         "topo":  0,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text29",
+                                         "texto":  "Vl. Desc.",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  765,
+                                         "altura":  226,
+                                         "esquerda":  9333,
+                                         "topo":  0,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text12",
+                                         "texto":  "Pessoa",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2601,
+                                         "altura":  226,
+                                         "esquerda":  2040,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text2",
+                                         "texto":  "Valor Líquido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  951,
+                                         "altura":  226,
+                                         "esquerda":  10149,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text15",
+                                         "texto":  "Relatório Simplificado/Resumido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5433,
+                                         "altura":  226,
+                                         "esquerda":  75,
+                                         "topo":  171,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text10",
+                                         "texto":  "Conta Contábil",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  4182,
+                                         "altura":  226,
+                                         "esquerda":  459,
+                                         "topo":  682,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Text1",
+                                         "texto":  "Conta Contábil : {lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11025,
+                                         "altura":  226,
+                                         "esquerda":  75,
+                                         "topo":  31,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "Text13",
+                                         "texto":  "{lancamentos.pessoa_id} - {lancamentos.pessoa_fantasia}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2601,
+                                         "altura":  225,
+                                         "esquerda":  2040,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "Text16",
+                                         "texto":  "Total Por Conta Contábil [ {lancamentos.conta_contabil_nome} ] : ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5457,
+                                         "altura":  226,
+                                         "esquerda":  4641,
+                                         "topo":  155,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "Text30",
+                                         "texto":  " {lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5916,
+                                         "altura":  244,
+                                         "esquerda":  459,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "ReportFooterSection1",
+                                         "objeto":  "Text18",
+                                         "texto":  "Total Geral :",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5457,
+                                         "altura":  226,
+                                         "esquerda":  4641,
+                                         "topo":  157,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "Text19",
+                                         "texto":  "Total Geral :    ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5457,
+                                         "altura":  226,
+                                         "esquerda":  4641,
+                                         "topo":  112,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Text11",
+                                         "texto":  "PrintDate - PrintTime",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  2775,
+                                         "altura":  226,
+                                         "esquerda":  78,
+                                         "topo":  210,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     }
+                                 ],
+                      "campos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  9615
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  5082
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  9615
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  5082
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Filtro1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Filtro}",
+                                         "tipo":  "StringField",
+                                         "largura":  11025
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "TipoMovimentacao1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@TipoMovimentacao}",
+                                         "tipo":  "StringField",
+                                         "largura":  561
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "datamovimentacao1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.data_movimentacao}",
+                                         "tipo":  "DateTimeField",
+                                         "largura":  867
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosdocumento1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_documento}",
+                                         "tipo":  "StringField",
+                                         "largura":  969
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosid1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_id}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  561
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "empresaid1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.empresa_id}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  384
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosvalor1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_valor}",
+                                         "tipo":  "NumberField",
+                                         "largura":  867,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosjuros1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_juros}",
+                                         "tipo":  "NumberField",
+                                         "largura":  714,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosmulta1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_multa}",
+                                         "tipo":  "NumberField",
+                                         "largura":  816,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "titulosdesconto1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.titulos_desconto}",
+                                         "tipo":  "NumberField",
+                                         "largura":  765,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "VlLiquido1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@VlLiquido}",
+                                         "tipo":  "NumberField",
+                                         "largura":  951,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "dataemissao2",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{lancamentos.data_emissao}",
+                                         "tipo":  "DateTimeField",
+                                         "largura":  816
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "SomadeVlLiquido1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@VlLiquido}, {lancamentos.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  951,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "SomadeVlLiquido2",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@VlLiquido}, {lancamentos.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  951,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "ReportFooterSection1",
+                                         "objeto":  "SomadeVlLiquido4",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@VlLiquido})",
+                                         "tipo":  "NumberField",
+                                         "largura":  951,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "SomadeVlLiquido5",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@VlLiquido})",
+                                         "tipo":  "NumberField",
+                                         "largura":  951,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     }
+                                 ],
+                      "graficos":  [
+
+                                   ],
+                      "outros":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Line1",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Logotipo1",
+                                         "tipo":  "BlobFieldObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line3",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line4",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "Line8",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "ReportFooterSection1",
+                                         "objeto":  "Line6",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "Line5",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Line2",
+                                         "tipo":  "LineObject"
+                                     }
+                                 ],
+                      "subrelatorios_referenciados":  [
+
+                                                      ],
+                      "formulas":  [
+                                       {
+                                           "nome":  "{@Titulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Relatório Demonstração",
+                                           "texto":  "\"Relatório Demonstração\""
+                                       },
+                                       {
+                                           "nome":  "{@Empresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@DataInicio}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@DataFim}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@Filtro}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@ValorRecebido}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0//{Titulos.valor} - {Titulos.saldo}"
+                                       },
+                                       {
+                                           "nome":  "{@Simplificado}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0"
+                                       },
+                                       {
+                                           "nome":  "{@TipoMovimentacao}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "Caixa",
+                                                            "CP",
+                                                            "AN"
+                                                        ],
+                                           "texto":  "select {lancamentos.tipo_movimentacao}\r\ncase 0: \"Caixa\"\r\ncase 1: \"CP\"\r\ncase 2: \"AN\""
+                                       },
+                                       {
+                                           "nome":  "{@NomeAplicativo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "M8 Sistemas",
+                                           "texto":  "\"M8 Sistemas\""
+                                       },
+                                       {
+                                           "nome":  "{@Valor}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "if {lancamentos.tipo_movimentacao} = 5 then {lancamentos.valor} * -1 else {lancamentos.valor}"
+                                       },
+                                       {
+                                           "nome":  "{@GrupoLancamento}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "1: Pagamentos",
+                                                            "2: Adiantamentos"
+                                                        ],
+                                           "texto":  "if {lancamentos.tipo_titulo} \u003c\u003e 99 then \"1: Pagamentos\" ELSE \"2: Adiantamentos\""
+                                       },
+                                       {
+                                           "nome":  "{@VlLiquido}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "if {lancamentos.tipo_movimentacao} = 5 then {lancamentos.valor_liquido}  * -1 else {lancamentos.valor_liquido}"
+                                       }
+                                   ],
+                      "parametros":  [
+
+                                     ],
+                      "selecao":  {
+                                      "registros":  "",
+                                      "grupos":  ""
+                                  }
+                  },
+    "qtd_subrelatorios":  0,
+    "subrelatorios":  [
+
+                      ],
+    "hash_depois":  "0D237C942534166D20037C8B0C1144CC1BE1E7A5AE71B1055B8D2ADF437DDBFC",
+    "hash_inalterado":  true
+}

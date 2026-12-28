@@ -6,7 +6,7 @@ Pasta: `specs/006-versao-espanhol-relatorios-gerais/evidence/` (exceto glossári
 Tabela: `Módulo | Pasta | Arquivo | Vigente | TextObject | Fórmulas com literal | Parâmetros | Subrelatórios | Gráficos | Textos em subrelatórios | Hash`. Linha de total por módulo e geral. Grupo `OrdemServicoDocumento*` com nota de modelo único.
 
 ## classificacao.md
-Por arquivo (ou por modelo): linhas `Local | Objeto | Texto PT | Classe | Traduzir? | Editável? | Observação`. Classes: rótulo, título, legenda, parâmetro, literal de exibição, literal de lógica, gráfico. Seção final "Em dúvida".
+Por arquivo (ou por modelo): linhas `Local | Objeto | Texto PT | Classe | Traduzir? | Editável? | Observação`. Classes: rótulo, título, legenda, parâmetro, literal de exibição, literal de lógica, gráfico, **manter** (oitava classe: nome da empresa, valores do banco, moeda/formatos e termos mantidos por decisão do usuário; nunca traduzida, listada para conferência). Seção final "Em dúvida".
 
 ## glossario-es.md (em `.specify/memory/`, estado PROPOSTO)
 Cabeçalho: país (Uruguai), estado geral (proposto / aprovado em AAAA-MM-DD). Tabela `PT | ES | Tipo | Legenda (siglas) | Ocorrências | Arquivos | Estado`. Nada é usado antes de "aprovado".

@@ -1,0 +1,71 @@
+{
+ "gerado_em": "2026-12-28",
+ "ambiente": "powershell x86; motor CrystalDecisions.CrystalReports.Engine 13.0.4000.0; todas as edicoes em copias em tools/rascunho-es (fora de RELATORIOS)",
+ "pasta_rascunho": "C:/Users/conta/MEUS PROJETOS/Relatórios Crystal/tools/rascunho-es",
+ "achados_transversais": [
+  "SaveAs do rcd principal persiste edicoes feitas nos subrelatorios (textos, formulas, parametros, graficos).",
+  "GetSubreport devolve COM cru; precisa do helper de tipagem (Get-Typed) em probe-es-lib.ps1.",
+  "Parametros e a formula NomeStatus vivem nos subrelatorios, nao no principal, em Orcamento/OrdemServicoDocumento.",
+  "Prompt de parametro = propriedade Description do ISCRParameterField (nao HeadingText).",
+  "Nenhum TextObject ou formula contem 'R$' literal nos 34 relatorios levantados."
+ ],
+ "hashes_originais_inalterados": true,
+ "provas": [
+  {
+   "id": "P1",
+   "descricao": "Gravar n com til, ponto de interrogacao e exclamacao invertidos em TextObject (VENDAS/Comissao OS/ComissoesLiquido.rpt, copia de rascunho, Text4 'Data Final: ').",
+   "resultado": "provado",
+   "evidencia": "Texto gravado 'A\\u00F1o \\u00BFFecha? \\u00A1Listo! Pi\\u00F1ata'; arquivo salvo por SaveAs em temp + Move-Item, reaberto por Open-ReportReadOnly e relido pelo motor (ReportDefinition.ReportObjects) e pelo RAS: codepoints 00F1, 00BF, 00A1 presentes; igual ao gravado (motor=True, RAS=True). Extra: em OrdemServicoDocumento Text9 ('Data final: {@DataFim}') trocado so o texto fixo para 'Fecha final: ' mantendo o elemento de campo; releitura 'Fecha final: {@DataFim}' (marcador preservado).",
+   "metodo_api": "ReportClientDocument.ReportDefController.ReportObjectController.Modify(old, Clone(true)) com ParagraphElements[0].Text; rcd.SaveAs(arquivo, pasta, 0)",
+   "limites": "O console mostra mojibake so na exibicao; a prova usa codepoints. Nao testou renderizacao/exportacao (sem acesso a dados). Objeto com mais de um elemento de texto exige editar cada elemento de texto separadamente (Set-Elements). Saidas: tools/rascunho-es/p1_ComissoesLiquido_ES.rpt e p1b_OrdemServicoDocumento_camposembutidos_ES.rpt. Script: tools/diagnostico/probe-es-p1.ps1"
+  },
+  {
+   "id": "P2",
+   "descricao": "Alterar so literais de exibicao de formula {@NomeStatus} mantendo Syntax. {@NomeStatus} existe apenas no subrelatorio 'Resumo por Situacao' de OrdemServicoDocumento (nao no principal).",
+   "resultado": "provado",
+   "evidencia": "Via SubreportController.GetSubreport + DataDefController do sub + FormulaFieldController.Modify: 'Pendente'->'Pendiente', 'Faturado'->'Facturado', 'Aprovado'->'Aprobado', 'Agrupado/Faturado'->'Agrupado/Facturado'. Reaberto e relido (RAS do sub e motor doc.Subreports): texto relido igual ao gravado; Syntax=1 antes e depois; os 'case N:' e 'select {documento.status}' intactos; desfazendo as 4 trocas no texto lido o resultado e identico ao original (RESTANTE_IDENTICO=True). Extra no principal: {@Titulo} \"Relatorio Demonstracao\" -> \"Informe de Demostracion\" (com acentos via codepoint) provado igual, Syntax preservada.",
+   "metodo_api": "rcd.DataDefController.FormulaFieldController.Modify(ff, ff.Clone(true) com .Text novo) no principal; no sub: Get-SubRas -> Ddc.FormulaFieldController.Modify",
+   "limites": "Troca por literal inteiro entre aspas (contagem de ocorrencias verificada); literais de logica (case 1:, comparacoes) nao tocados. A formula usa Syntax=1 (valor lido), preservada. Literais repetidos em varias formulas/arquivos (o texto 'Agrupado/Faturado/NF' etc.) exigem tratamento por formula. Saidas: p2_OrdemServicoDocumento_ES.rpt, p2b_OrdemServicoDocumento_Titulo_ES.rpt. Script: tools/diagnostico/probe-es-p2.ps1"
+  },
+  {
+   "id": "P3",
+   "descricao": "Alterar o prompt de parametro (Pm-documento.id) em Orcamento.rpt.",
+   "resultado": "provado",
+   "evidencia": "O prompt que o motor chama PromptText corresponde a propriedade Description do ISCRParameterField no RAS (HeadingText nao e o prompt; atribuir HeadingText nao persistiu/nao alterou o PromptText). Orcamento.rpt NAO tem parametros no principal (DataDefinition.ParameterFields.Count=0); os 4 parametros 'Pm-documento.id' vivem nos subrelatorios Itens, ItensNaoAprovados, ObjetoManutencao e Servicos. Alterado o do sub 'Itens': Description 'Pm-documento.id' -> 'N\\u00FAmero del documento'; reaberto: RAS Description e motor PromptText do sub Itens = novo valor; os 3 outros subs mantiveram o valor original; Name do parametro inalterado.",
+   "metodo_api": "Get-SubRas (SubreportController.GetSubreport + tipagem COM) -> Ddc.ParameterFieldController.Modify(pfAntigo, pf.Clone(true) com .Description novo)",
+   "limites": "Cada subrelatorio tem seu proprio parametro; e preciso editar cada um (Orcamento tem 4 subrelatorios com o parametro; ver raw/*.json para os demais relatorios). No principal nao ha prompt proprio, logo o texto so aparece se o parametro do sub for solicitado ao usuario. Nao alterar o Name (usado em logica/vinculo). Nao testado prompt interativo. Saida: p3_Orcamento_ES.rpt. Script: tools/diagnostico/probe-es-p3.ps1"
+  },
+  {
+   "id": "P4",
+   "descricao": "Editar um TextObject DENTRO do subrelatorio 'ResumoGeral' de ComissoesLiquido.rpt via RAS.",
+   "resultado": "provado",
+   "evidencia": "Caminho: rcd.SubreportController.GetSubreport('ResumoGeral') devolve um System.__ComObject (SubreportClientDocument) cru que o PowerShell nao adapta e nao aceita cast direto. Contorno provado: ler ReportDefController/DataDefController por InvokeMember na interface ISCRSubreportClientDocument e tipar o resultado com Marshal.GetTypedObjectForIUnknown(ptr, ReportDefController2 / DataDefController). Com isso ReportDefinition.Areas/Sections/ReportObjects e ReportObjectController.Modify funcionam no sub. Text1 'RESUMO GERAL' -> 'RESUMEN GENERAL'; SaveAs do documento PRINCIPAL persistiu a mudanca do sub; reaberto: motor doc.Subreports['ResumoGeral'] mostra Text1='RESUMEN GENERAL' (os outros 6 textos intactos) e o RAS do sub relido tambem. Nao usou ImportSubreport.",
+   "metodo_api": "rcd.SubreportController.GetSubreport(nome) + InvokeMember(ISCRSubreportClientDocument,'ReportDefController') + Marshal.GetTypedObjectForIUnknown(..., ReportDefController2) -> ReportObjectController.Modify(old, clone)",
+   "limites": "GetSubreport retorna COM cru: sem o helper de tipagem (probe-es-lib.ps1: Get-Typed/Get-ComProp/Get-SubRas) as propriedades nao aparecem. O mesmo caminho serviu para formulas (P2), parametros (P3) e grafico (P6) do sub. Testado em 1 sub de 7 textos. Tentativa A (motor: doc.Subreports[x].ReportClientDocument) retorna nulo e nao serve para edicao. Saida: p4_ComissoesLiquido_ES.rpt. Scripts: tools/diagnostico/probe-es-p4.ps1, probe-es-lib.ps1, probe-es-p4-motor.ps1, probe-es-sub-membros.ps1, probe-es-cast.ps1"
+  },
+  {
+   "id": "P5",
+   "descricao": "Alterar so simbolo e formato de moeda de um FieldObject numerico (OrdemServico.rpt, campo ValorTotalProdSemDesconto2) e verificar TextObject com 'R$'.",
+   "resultado": "provado",
+   "evidencia": "FieldObject.FieldFormat.NumericFormat: graveis e relidos apos SaveAs/reabertura (RAS): CurrencySymbol ('R$ ' -> '$U ' e 'U$S '), CurrencySymbolFormat (2 Floating -> 1 Fixed), CurrencyPosition (0 -> 1), DecimalSymbol e ThousandSymbol (',' e '.' trocados para '.' e ',' na segunda prova, para distinguir do valor original). Motor reabre sem erro e informa CurrencySymbolFormat=FixedSymbol; as demais propriedades (NDecimalPlaces, NegativeFormat, RoundingFormat, EnableUseLeadZero) permaneceram iguais. Busca nos 34 JSON raw/derivado: nenhum TextObject nem formula contem o texto 'R$' (so existe como CurrencySymbol de campos), portanto nao ha TextObject 'R$' a testar.",
+   "metodo_api": "ReportObjectController.Modify(old, Clone(true)) com FieldFormat.NumericFormat.CurrencySymbol/CurrencySymbolFormat/CurrencyPosition/DecimalSymbol/ThousandSymbol",
+   "limites": "A API do motor (NumericFormat do ReportDocument) NAO expoe CurrencySymbol/DecimalSymbol/ThousandSymbol (so CurrencySymbolFormat, DecimalPlaces etc.); a releitura desses campos foi pelo RAS (ReportClientDocument do arquivo reaberto). Nao testado renderizacao/exportacao. Campo 'NoSymbol' nao tem simbolo a trocar. Saidas: p5_OrdemServico_ES.rpt, p5b_OrdemServico_ES_sepinvertido.rpt. Scripts: tools/diagnostico/probe-es-p5.ps1, probe-es-p5-descobre.ps1"
+  },
+  {
+   "id": "P6",
+   "descricao": "Editar titulos do ChartObject 'Ranking_Atendentes' no sub 'Resumo Atendente' de OrdemServicoDocumento.rpt.",
+   "resultado": "provado",
+   "evidencia": "RAS: ReportDefController.QueryChartObjects() do sub devolve o ChartObject (Kind=7) com ChartStyle.TextOptions (Title, Subtitle, Footnote, DataTitle, GroupTitle, SeriesTitle; fontes). Valores originais: Title='Ranking Por Vendedor Atendente', DataTitle='Total de Venda (%)', GroupTitle='Vendedor Atendente'. Alterados Title, DataTitle e GroupTitle por ReportDefController.ModifyChartObject(old, clone); apos SaveAs e reabertura o RAS le os tres novos valores (igual=True); ChartType=1, ConditionFields=1, DataFields=1 e tamanho 12840x5040 inalterados antes/depois.",
+   "metodo_api": "Get-SubRas -> Rdc.QueryChartObjects().Item(0); clone.ChartStyle.TextOptions.Title/DataTitle/GroupTitle; Rdc.ModifyChartObject(old,new)",
+   "limites": "A API do motor (CrystalDecisions.CrystalReports.Engine.ChartObject) so expoe Border, Height, Kind, Left, Name, ObjectFormat, Top, Width: nao le/edita titulos; a releitura foi pelo RAS do arquivo reaberto. Rotulos de categorias/legenda vem dos dados (nao editaveis). Subtitle/Footnote/SeriesTitle estao vazios nestes graficos. Nao renderizado (sem dados). Textos de teste usados no rascunho nao sao traducao final. Saida: p6_OrdemServicoDocumento_ES.rpt. Scripts: tools/diagnostico/probe-es-p6.ps1, probe-es-p6-descobre.ps1"
+  },
+  {
+   "id": "P7",
+   "descricao": "Informativo: leitura de Width, fonte, CanGrow e quebra de linha de TextObjects (OrdemServico.rpt).",
+   "resultado": "provado",
+   "evidencia": "50 TextObjects no principal de OrdemServico.rpt: nenhum com Format.EnableCanGrow=True e nenhum com MaxNumberOfLines<>0 (motor confirma CanGrow=False em Text1/Text15/Text16). Logo o objeto NAO cresce: o texto quebra dentro da largura fixa e e cortado na altura do objeto. Exemplos (largura em twips): Text5 'ORDEM DE SERVICO' Segoe UI Black 12pt largura=2658, texto medido 2518 -> 'ORDEN DE SERVICIO' 2561 (cabe, folga ~96); 'Telefone:'->'Teléfono:' 1226->1244; 'EMISSAO'->'EMISION' 1204->1164. Textos com campos embutidos tem largura variavel e dependem do dado.",
+   "metodo_api": "RAS TextObject.Width/Height/Format.EnableCanGrow/MaxNumberOfLines + fonte por reflexao; medicao aproximada com System.Drawing.Graphics.MeasureString",
+   "limites": "Somente leitura; medicao aproximada (GDI, sem renderizacao Crystal); largura de campos embutidos nao estimada. Texto mais longo em ES pode cortar/quebrar: conferir rotulos justos por objeto. Script: tools/diagnostico/probe-es-p7.ps1"
+  }
+ ]
+}

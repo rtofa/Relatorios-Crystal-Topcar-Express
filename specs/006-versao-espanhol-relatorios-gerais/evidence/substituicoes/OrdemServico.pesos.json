@@ -1,0 +1,13 @@
+{
+ "modelo": "OrdemServico",
+ "variante": "OrdemServico_ES_PESOS",
+ "simbolo": "$U",
+ "posicao": "antes do numero",
+ "milhar": ".",
+ "decimal": ",",
+ "converter_valores": false,
+ "taxa_de_cambio": null,
+ "escopo": "somente FieldObject numerico com CurrencySymbolFormat diferente de NoSymbol: CurrencySymbol, CurrencySymbolFormat, CurrencyPosition, DecimalSymbol, ThousandSymbol (prova P5)",
+ "campos": "enumerar na geracao (lote) lendo o formato atual de cada campo pelo RAS; nao alterar formulas, campos nem ligacoes",
+ "decisao": "D-05/D-06 (G1)"
+}

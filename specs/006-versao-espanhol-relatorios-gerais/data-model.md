@@ -7,11 +7,11 @@ Sem banco de dados; entidades são documentos e registros em Markdown.
 Regra: só pastas GERAIS; `_ES` já existente nunca entra como fonte.
 
 ## TextoFixo
-`relatorio`, `local` (principal / subrelatório X), `objeto` (nome), `tipo_origem` (TextObject, fórmula, parâmetro, gráfico), `classe` (rótulo, título, legenda, parâmetro, literal de exibição, literal de lógica, gráfico), `texto_pt`, `largura_twips`, `fonte`, `editavel` (provado / não provado / impossível), `traduzir` (sim/não/dúvida).
-Regra: `literal de lógica` ⇒ `traduzir = não`. `dúvida` ⇒ `duvidas.md`.
+`relatorio`, `local` (principal / subrelatório X), `objeto` (nome), `tipo_origem` (TextObject, fórmula, parâmetro, gráfico), `classe` (rótulo, título, legenda, parâmetro, literal de exibição, literal de lógica, gráfico, **manter**), `texto_pt`, `largura_twips`, `fonte`, `editavel` (provado / não provado / impossível), `traduzir` (sim/não/dúvida).
+Regra: `literal de lógica` e `manter` ⇒ `traduzir = não`. Classe `manter` = nome da empresa, valores vindos do banco, moeda e formatos de campo, e os termos que o usuário mandou manter (D-03: ICMS, PIS, COFINS, NFE, NF, CPF, CNPJ, RG, IE, INSCRIÇÃO ESTADUAL), estado `rejeitado/manter` no glossário. `dúvida` ⇒ `duvidas.md`.
 
 ## TermoGlossario
-`id`, `termo_pt`, `termo_es`, `tipo` (termo, sigla), `legenda_es` (para sigla), `observacao_uruguai`, `ocorrencias` (contagem e lista de relatórios), `estado` (proposto / aprovado / rejeitado).
+`id`, `termo_pt`, `termo_es`, `tipo` (termo, sigla), `legenda_es` (para sigla), `observacao_uruguai`, `ocorrencias` (contagem e lista de relatórios), `estado` (proposto / aprovado / rejeitado; no glossário v2 também `manter` = rejeitado/manter e `igual` = idêntico em espanhol).
 Regra: único por termo normalizado; só `aprovado` é usado na geração.
 
 ## Duvida

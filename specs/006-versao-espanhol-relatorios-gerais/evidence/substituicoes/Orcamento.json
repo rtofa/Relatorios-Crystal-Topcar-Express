@@ -1,0 +1,463 @@
+{
+ "arquivo": "Orcamento",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text5",
+   "texto_pt": "ORÇAMENTO",
+   "es": "PRESUPUESTO",
+   "id": 139
+  },
+  {
+   "local": "principal",
+   "objeto": "Text27",
+   "texto_pt": "Endereço: {documento.empresa_endereco_logradouro},  {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
+   "es": "Dirección: {documento.empresa_endereco_logradouro}, {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
+   "id": 91
+  },
+  {
+   "local": "principal",
+   "objeto": "Text47",
+   "texto_pt": "Bairro: {documento.empresa_bairro_nome}",
+   "es": "Barrio: {documento.empresa_bairro_nome}",
+   "id": 14
+  },
+  {
+   "local": "principal",
+   "objeto": "Text7",
+   "texto_pt": "CEP: {documento.empresa_endereco_cep}",
+   "es": "Cód. Postal: {documento.empresa_endereco_cep}",
+   "id": 19
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "Cidade: {documento.empresa_municipio}/{documento.empresa_estado_uf}",
+   "es": "Ciudad: {documento.empresa_municipio}/{documento.empresa_estado_uf}",
+   "id": 26
+  },
+  {
+   "local": "principal",
+   "objeto": "Text30",
+   "texto_pt": "Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
+   "es": "Teléfono: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
+   "id": 210
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "EMISSÃO",
+   "es": "EMISIÓN",
+   "id": 85
+  },
+  {
+   "local": "principal",
+   "objeto": "Text67",
+   "texto_pt": "DATA APROVAÇÃO",
+   "es": "FECHA DE APROBACIÓN",
+   "id": 59
+  },
+  {
+   "local": "principal",
+   "objeto": "Text34",
+   "texto_pt": "DADOS DO CLIENTE",
+   "es": "DATOS DEL CLIENTE",
+   "id": 55
+  },
+  {
+   "local": "principal",
+   "objeto": "Text33",
+   "texto_pt": "Atendente: {documento.vendedor_id} - {documento.vendedor_razao_social}",
+   "es": "Asesor: {documento.vendedor_id} - {documento.vendedor_razao_social}",
+   "id": 10
+  },
+  {
+   "local": "principal",
+   "objeto": "Text32",
+   "texto_pt": "NOME / RAZÃO SOCIAL",
+   "es": "NOMBRE / RAZÓN SOCIAL",
+   "id": 126
+  },
+  {
+   "local": "principal",
+   "objeto": "Text38",
+   "texto_pt": "ENDEREÇO",
+   "es": "DIRECCIÓN",
+   "id": 89
+  },
+  {
+   "local": "principal",
+   "objeto": "Text39",
+   "texto_pt": "BAIRRO",
+   "es": "BARRIO",
+   "id": 13
+  },
+  {
+   "local": "principal",
+   "objeto": "Text40",
+   "texto_pt": "CEP",
+   "es": "CÓD. POSTAL",
+   "id": 17
+  },
+  {
+   "local": "principal",
+   "objeto": "Text42",
+   "texto_pt": "MUNICIPIO",
+   "es": "CIUDAD",
+   "id": 125
+  },
+  {
+   "local": "principal",
+   "objeto": "Text43",
+   "texto_pt": "UF",
+   "es": "Dpto.",
+   "id": 253
+  },
+  {
+   "local": "principal",
+   "objeto": "Text44",
+   "texto_pt": "TELEFONE",
+   "es": "TELÉFONO",
+   "id": 204
+  },
+  {
+   "local": "principal",
+   "objeto": "Text50",
+   "texto_pt": "DADOS DO CLIENTE",
+   "es": "DATOS DEL CLIENTE",
+   "id": 55
+  },
+  {
+   "local": "principal",
+   "objeto": "Text51",
+   "texto_pt": "Atendente: {documento.vendedor_id} - {documento.vendedor_razao_social}",
+   "es": "Asesor: {documento.vendedor_id} - {documento.vendedor_razao_social}",
+   "id": 10
+  },
+  {
+   "local": "principal",
+   "objeto": "Text53",
+   "texto_pt": "NOME / RAZÃO SOCIAL",
+   "es": "NOMBRE / RAZÓN SOCIAL",
+   "id": 126
+  },
+  {
+   "local": "principal",
+   "objeto": "Text58",
+   "texto_pt": "ENDEREÇO",
+   "es": "DIRECCIÓN",
+   "id": 89
+  },
+  {
+   "local": "principal",
+   "objeto": "Text59",
+   "texto_pt": "BAIRRO",
+   "es": "BARRIO",
+   "id": 13
+  },
+  {
+   "local": "principal",
+   "objeto": "Text60",
+   "texto_pt": "CEP",
+   "es": "CÓD. POSTAL",
+   "id": 17
+  },
+  {
+   "local": "principal",
+   "objeto": "Text62",
+   "texto_pt": "MUNICIPIO",
+   "es": "CIUDAD",
+   "id": 125
+  },
+  {
+   "local": "principal",
+   "objeto": "Text63",
+   "texto_pt": "UF",
+   "es": "Dpto.",
+   "id": 253
+  },
+  {
+   "local": "principal",
+   "objeto": "Text64",
+   "texto_pt": "TELEFONE",
+   "es": "TELÉFONO",
+   "id": 204
+  },
+  {
+   "local": "principal",
+   "objeto": "Text10",
+   "texto_pt": "RESUMO",
+   "es": "RESUMEN",
+   "id": 179
+  },
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "TOTAL PRODUTOS",
+   "es": "TOTAL PRODUCTOS",
+   "id": 240
+  },
+  {
+   "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "TOTAL SERVIÇOS",
+   "es": "TOTAL SERVICIOS",
+   "id": 243
+  },
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "texto_pt": "TOTAL DESCONTOS GERAL:",
+   "es": "TOTAL GENERAL DE DESCUENTOS:",
+   "id": 225
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "TOTAL GERAL",
+   "es": "TOTAL GENERAL",
+   "id": 228
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "OBSERVAÇÕES",
+   "es": "OBSERVACIONES",
+   "id": 131
+  },
+  {
+   "local": "principal",
+   "objeto": "Text54",
+   "texto_pt": "Assinatura do cliente",
+   "es": "Firma del cliente",
+   "id": 7
+  },
+  {
+   "local": "subrelatorio:CondicoesPagamento",
+   "objeto": "Text18",
+   "texto_pt": "Condições de Pagamento: {documento_parcela.condicao_pagamento_nome}",
+   "es": "Condiciones de Pago: {documento_parcela.condicao_pagamento_nome}",
+   "id": 41
+  },
+  {
+   "local": "subrelatorio:CondicoesPagamento",
+   "objeto": "Text4",
+   "texto_pt": "PARCELAS FINANCEIRAS",
+   "es": "CUOTAS FINANCIERAS",
+   "id": 145
+  },
+  {
+   "local": "subrelatorio:CondicoesPagamento",
+   "objeto": "Text3",
+   "texto_pt": "VENCIMENTO",
+   "es": "VENCIMIENTO",
+   "id": 284
+  },
+  {
+   "local": "subrelatorio:CondicoesPagamento",
+   "objeto": "Text2",
+   "texto_pt": "PARCELA",
+   "es": "CUOTA",
+   "id": 144
+  },
+  {
+   "local": "subrelatorio:CondicoesPagamento",
+   "objeto": "Text5",
+   "texto_pt": "CONDIÇÃO PAGAMENTO",
+   "es": "CONDICIÓN DE PAGO",
+   "id": 40
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text13",
+   "texto_pt": "PRODUTOS",
+   "es": "PRODUCTOS",
+   "id": 160
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text2",
+   "texto_pt": "CODIGO",
+   "es": "CÓDIGO",
+   "id": 38
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text3",
+   "texto_pt": "PRODUTO",
+   "es": "PRODUCTO",
+   "id": 157
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text13",
+   "texto_pt": "ITENS/SERVIÇOS NÃO APROVADOS",
+   "es": "ÍTEMS/SERVICIOS NO APROBADOS",
+   "id": 108
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text10",
+   "texto_pt": "Vl. Desconto",
+   "es": "Vl. Descuento",
+   "id": 296
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text11",
+   "texto_pt": "Vl. Unitário",
+   "es": "Vl. Unitario",
+   "id": 305
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text12",
+   "texto_pt": "QUANTIDADE",
+   "es": "CANTIDAD",
+   "id": 169
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text2",
+   "texto_pt": "DADOS DO VEÍCULO",
+   "es": "DATOS DEL VEHÍCULO",
+   "id": 56
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text1",
+   "texto_pt": "PLACA",
+   "es": "MATRÍCULA",
+   "id": 149
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text5",
+   "texto_pt": "VEICULO",
+   "es": "VEHÍCULO",
+   "id": 283
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text13",
+   "texto_pt": "COR",
+   "es": "COLOR",
+   "id": 48
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text14",
+   "texto_pt": "ANO",
+   "es": "AÑO",
+   "id": 4
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text16",
+   "texto_pt": "CHASSIS",
+   "es": "CHASIS",
+   "id": 20
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text7",
+   "texto_pt": "DEFEITOS: {documento_manutencao.defeitos_apontados}",
+   "es": "DEFECTOS: {documento_manutencao.defeitos_apontados}",
+   "id": 66
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text9",
+   "texto_pt": "OBSERVAÇÕES: {documento_manutencao.observacoes}",
+   "es": "OBSERVACIONES: {documento_manutencao.observacoes}",
+   "id": 133
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text10",
+   "texto_pt": "LAUDO: {documento_manutencao.diagnostico}",
+   "es": "DIAGNÓSTICO: {documento_manutencao.diagnostico}",
+   "id": 114
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text11",
+   "texto_pt": "AVARIAS: {documento_manutencao.avarias}",
+   "es": "DAÑOS: {documento_manutencao.avarias}",
+   "id": 11
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text13",
+   "texto_pt": "SERVIÇOS",
+   "es": "SERVICIOS",
+   "id": 198
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text9",
+   "texto_pt": "SERVIÇO",
+   "es": "SERVICIO",
+   "id": 196
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text10",
+   "texto_pt": "QUANTIDADE",
+   "es": "CANTIDAD",
+   "id": 169
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text3",
+   "texto_pt": "VL. DESCONTO",
+   "es": "VL. DESCUENTO",
+   "id": 297
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text2",
+   "texto_pt": "VL. UNITÁRIO",
+   "es": "VL. UNITARIO",
+   "id": 306
+  }
+ ],
+ "pendentes": [
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text4",
+   "texto_pt": "QTD",
+   "es": "CANT",
+   "id": 166
+  }
+ ],
+ "literais_formula": [
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "formula": "{@Porduto/Servico}",
+   "literal_pt": "PRODUTOS",
+   "es": "PRODUCTOS"
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "formula": "{@Porduto/Servico}",
+   "literal_pt": "SERVIÇOS",
+   "es": "SERVICIOS"
+  }
+ ],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@Filtro}",
+   "literal_pt": "Código Empresa: 1",
+   "es": "Código de Empresa: 1"
+  }
+ ]
+}

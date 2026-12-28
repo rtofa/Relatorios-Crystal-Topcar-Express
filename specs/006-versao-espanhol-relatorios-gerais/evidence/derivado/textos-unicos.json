@@ -1,0 +1,7156 @@
+[
+ {
+  "texto": "% Comissão",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 885,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "-",
+  "arquivos": {
+   "OrdemServicoCliente": 8,
+   "OrdemServicoDocumento": 6,
+   "OrdemServicoDocumento_Cliente": 6,
+   "OrdemServicoDocumento_CondicaoPagamentos": 6,
+   "OrdemServicoDocumento_DataEmissao": 6,
+   "OrdemServicoDocumento_EmissaoCliente": 6,
+   "OrdemServicoDocumento_Empresa": 6,
+   "OrdemServicoDocumento_Familia": 6,
+   "OrdemServicoDocumento_Fornecedor": 6,
+   "OrdemServicoDocumento_Marca": 6,
+   "OrdemServicoDocumento_Municipio": 6,
+   "OrdemServicoDocumento_Produto": 6,
+   "OrdemServicoDocumento_Regiao": 6,
+   "OrdemServicoDocumento_Revisao": 6,
+   "OrdemServicoDocumento_Status": 6,
+   "OrdemServicoDocumento_TipoAtendimento": 6,
+   "OrdemServicoDocumento_TipoProduto": 6,
+   "OrdemServicoDocumento_UF": 6,
+   "OrdemServicoDocumento_Vendedor": 6,
+   "PedidoCliente_NOVO": 2
+  },
+  "largura_min": 240,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection4"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": ": : : : : : : : : : ITENS/SERVIÇOS NÃO APROVADOS : : : : : : : : : :",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 2,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10878,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "ANO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1379,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Apontamentos",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1704,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "APONTAMENTOS",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10878,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Assinatura do cliente",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 2,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2250,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection2",
+   "DetailSection7",
+   "DetailSection9",
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ATENDENTE",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 4605,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Atendente: {documento.atendente_id} - {documento.atendente_razao_social}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10905,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Atendente: {documento.vendedor_id} - {documento.vendedor_razao_social}",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 2,
+   "OrdemServico_Ocean": 2
+  },
+  "largura_min": 3600,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "AVARIAS: {documento_manutencao.avarias}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 14626,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection2",
+   "DetailSection5"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "AVARIAS: {objeto_manutencao.avarias}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10932,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection5"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "BAIRRO",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1707,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Bairro: {documento.empresa_bairro_nome}",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 3385,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Bairro: {empresa_bairro}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 3863,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CELULAR",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1908,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CEP",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1315,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CEP: {@MascaraCepEmpresa}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 2106,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CEP: {documento.empresa_endereco_cep}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1800,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CHASSIS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1847,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Cidade/UF:",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 945,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {@MascaraCepPessoa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {documento.pessoa_cep}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection5"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cidade: {documento.empresa_municipio} - Estado: {documento.empresa_uf} - CEP: {@MascaraCepEmpresa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 8925,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cidade: {documento.empresa_municipio} / {documento.empresa_uf}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 3874,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cidade: {documento.empresa_municipio}/{documento.empresa_estado_uf}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5238,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CLIENTE",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7440,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cliente : {documento.cliente_id} - {documento.cliente_razao_social}",
+  "arquivos": {
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 16200,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cliente : {documento.pessoa_id} - {documento.cliente_razao_social}",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 16200,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cliente:",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 945,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cliente: {documento.cliente_id} - {documento.cliente_razao_social}",
+  "arquivos": {
+   "PedidoCliente": 1
+  },
+  "largura_min": 7749,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cliente: {documento.pessoa_razao_social}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection5",
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CNPJ: {@MascaraCnpjEmpresa}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5238,
+  "fontes": [
+   "Segoe UI 12",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cnpj: {@MascaraCnpjEmpresa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 2985,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "COD",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 600,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cod. - Cliente",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 8040,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Cod. - Produto",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 4680,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CODIGO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 2,
+   "OrdemServico_Ocean": 2
+  },
+  "largura_min": 600,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "COND. DE PAGAMENTO",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 5910,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection3"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "CONDIÇÃO PAGAMENTO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2520,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Condições de Pagamento: {documento_parcela.condicao_pagamento_nome}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10785,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Conta",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 6180,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Conta Contábil",
+  "arquivos": {
+   "PagamentosContaContabil": 1
+  },
+  "largura_min": 4182,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Conta Contábil : {lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 11025,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Conta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 7179,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Conta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome} [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 7179,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Contas: {lancamentos.conta_contabil_classificacao} - {lancamentos.conta_contabil_nome}",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 4950,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "COR",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1333,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "CPF/CNPJ",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2280,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Custo",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 3,
+   "ComissoesLiquido": 3
+  },
+  "largura_min": 750,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Cód.",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 6,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Código",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 855,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "CÓDIGO",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServicoOficina": 3
+  },
+  "largura_min": 1065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Código - Grupo Conta Contabil",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 4600,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DADOS DO CLIENTE",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10755,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DADOS DO VEÍCULO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4455,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Data",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 855,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DATA",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 855,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DATA APROVAÇÃO",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data De Emissão:",
+  "arquivos": {
+   "OrdemServicoModelo2": 1,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 1350,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data e hora da impressão: PrintDate - PrintTime - Undercar Tecnologia",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 16200,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data Final:",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 870,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data final: {@DataFim}",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1920,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data Inicial:",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 870,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Data inicial: {@DataInicio}",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1920,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DEFEITOS: {documento_manutencao.defeitos_apontados}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 14654,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection2",
+   "DetailSection5"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "DEFEITOS: {objeto_manutencao.defeitos_apontados}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10932,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "DESC DOC",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 750,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DESC GERAL",
+  "arquivos": {
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 752,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportHeaderSection3"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "DESC ITEM",
+  "arquivos": {
+   "OrdemServicoDocumento": 4,
+   "OrdemServicoDocumento_Cliente": 4,
+   "OrdemServicoDocumento_CondicaoPagamentos": 4,
+   "OrdemServicoDocumento_DataEmissao": 4,
+   "OrdemServicoDocumento_EmissaoCliente": 4,
+   "OrdemServicoDocumento_Empresa": 4,
+   "OrdemServicoDocumento_Familia": 4,
+   "OrdemServicoDocumento_Fornecedor": 4,
+   "OrdemServicoDocumento_Marca": 4,
+   "OrdemServicoDocumento_Municipio": 4,
+   "OrdemServicoDocumento_Produto": 4,
+   "OrdemServicoDocumento_Regiao": 4,
+   "OrdemServicoDocumento_Revisao": 4,
+   "OrdemServicoDocumento_Status": 4,
+   "OrdemServicoDocumento_TipoAtendimento": 4,
+   "OrdemServicoDocumento_TipoProduto": 4,
+   "OrdemServicoDocumento_UF": 4,
+   "OrdemServicoDocumento_Vendedor": 4
+  },
+  "largura_min": 716,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportHeaderSection3"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "DESC.",
+  "arquivos": {
+   "OrdemServicoCliente": 10,
+   "OrdemServicoDocumento": 3,
+   "OrdemServicoDocumento_Cliente": 3,
+   "OrdemServicoDocumento_CondicaoPagamentos": 3,
+   "OrdemServicoDocumento_DataEmissao": 3,
+   "OrdemServicoDocumento_EmissaoCliente": 3,
+   "OrdemServicoDocumento_Empresa": 3,
+   "OrdemServicoDocumento_Familia": 3,
+   "OrdemServicoDocumento_Fornecedor": 3,
+   "OrdemServicoDocumento_Marca": 3,
+   "OrdemServicoDocumento_Municipio": 3,
+   "OrdemServicoDocumento_Produto": 3,
+   "OrdemServicoDocumento_Regiao": 3,
+   "OrdemServicoDocumento_Revisao": 3,
+   "OrdemServicoDocumento_Status": 3,
+   "OrdemServicoDocumento_TipoAtendimento": 3,
+   "OrdemServicoDocumento_TipoProduto": 3,
+   "OrdemServicoDocumento_UF": 3,
+   "OrdemServicoDocumento_Vendedor": 3
+  },
+  "largura_min": 915,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "DESC. DOC",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 791,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DESC. DOC.",
+  "arquivos": {
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 750,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection6",
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DESC. ITEM",
+  "arquivos": {
+   "OrdemServicoDocumento": 3,
+   "OrdemServicoDocumento_Cliente": 3,
+   "OrdemServicoDocumento_CondicaoPagamentos": 3,
+   "OrdemServicoDocumento_DataEmissao": 3,
+   "OrdemServicoDocumento_EmissaoCliente": 3,
+   "OrdemServicoDocumento_Empresa": 3,
+   "OrdemServicoDocumento_Familia": 3,
+   "OrdemServicoDocumento_Fornecedor": 3,
+   "OrdemServicoDocumento_Marca": 3,
+   "OrdemServicoDocumento_Municipio": 3,
+   "OrdemServicoDocumento_Produto": 3,
+   "OrdemServicoDocumento_Regiao": 3,
+   "OrdemServicoDocumento_Revisao": 3,
+   "OrdemServicoDocumento_Status": 3,
+   "OrdemServicoDocumento_TipoAtendimento": 3,
+   "OrdemServicoDocumento_TipoProduto": 3,
+   "OrdemServicoDocumento_UF": 3,
+   "OrdemServicoDocumento_Vendedor": 3
+  },
+  "largura_min": 739,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection6",
+   "ReportHeaderSection2",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Desconto",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 3,
+   "ComissoesLiquido": 3
+  },
+  "largura_min": 915,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Descrição",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 3041,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DOC.",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 960,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DOC. = Documento",
+  "arquivos": {
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 4000,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DOC. = Documento V.C.U. = Valor Custo Unitário V.C.T. = Valor Custo Total",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2280,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Documento",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "ExtratoCaixaBanco": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 957,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "DOCUMENTO",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1054,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "E-mail: {documento.empresa_email}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2985,
+  "fontes": [
+   "Segoe UI 12",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "EMAIL",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 3420,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Emissão",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 816,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "EMISSÃO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Emp",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 388,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "EMP",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 388,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Emp.",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 384,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ENDEREÇO",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Endereço:",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 945,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Endereço: {documento.empresa_endereco_logradouro}, {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5238,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Endereço: {documento.empresa_logradouro}, {documento.empresa_numero}, {documento.empresa_complemento}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 6021,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Endereço: {documento.empresa_logradouro}, {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento} - Bairro: {documento.empresa_bairro}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 8925,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Bairro: {documento.pessoa_bairro}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection5",
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Estoque Atual",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 950,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Família: {estoque.familia_id} - {estoque.familia_nome}",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 11040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Faturamento de Produtos",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Faturamento de Serviços",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Faturamento Geral Líquido",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Faturamento Total Bruto",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Faturamento Total Bruto (veículos)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "FECHAMENTO",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Filtros Utilizados",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 3201,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "GARANTIA",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 11025,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Histórico",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 3789,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ID",
+  "arquivos": {
+   "OrdemServicoCliente": 3,
+   "OrdemServicoDocumento": 3,
+   "OrdemServicoDocumento_Cliente": 3,
+   "OrdemServicoDocumento_CondicaoPagamentos": 3,
+   "OrdemServicoDocumento_DataEmissao": 3,
+   "OrdemServicoDocumento_EmissaoCliente": 3,
+   "OrdemServicoDocumento_Empresa": 3,
+   "OrdemServicoDocumento_Familia": 3,
+   "OrdemServicoDocumento_Fornecedor": 3,
+   "OrdemServicoDocumento_Marca": 3,
+   "OrdemServicoDocumento_Municipio": 3,
+   "OrdemServicoDocumento_Produto": 3,
+   "OrdemServicoDocumento_Regiao": 3,
+   "OrdemServicoDocumento_Revisao": 3,
+   "OrdemServicoDocumento_Status": 3,
+   "OrdemServicoDocumento_TipoAtendimento": 3,
+   "OrdemServicoDocumento_TipoProduto": 3,
+   "OrdemServicoDocumento_UF": 3,
+   "OrdemServicoDocumento_Vendedor": 3
+  },
+  "largura_min": 480,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "INSCRIÇÃO ESTADUAL",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2100,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ITENS/SERVIÇOS NÃO APROVADOS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10878,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "KM",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1847,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "L.B. %",
+  "arquivos": {
+   "OrdemServicoCliente": 12,
+   "OrdemServicoDocumento": 12,
+   "OrdemServicoDocumento_Cliente": 12,
+   "OrdemServicoDocumento_CondicaoPagamentos": 12,
+   "OrdemServicoDocumento_DataEmissao": 12,
+   "OrdemServicoDocumento_EmissaoCliente": 12,
+   "OrdemServicoDocumento_Empresa": 12,
+   "OrdemServicoDocumento_Familia": 12,
+   "OrdemServicoDocumento_Fornecedor": 12,
+   "OrdemServicoDocumento_Marca": 12,
+   "OrdemServicoDocumento_Municipio": 12,
+   "OrdemServicoDocumento_Produto": 12,
+   "OrdemServicoDocumento_Regiao": 12,
+   "OrdemServicoDocumento_Revisao": 12,
+   "OrdemServicoDocumento_Status": 12,
+   "OrdemServicoDocumento_TipoAtendimento": 12,
+   "OrdemServicoDocumento_TipoProduto": 12,
+   "OrdemServicoDocumento_UF": 12,
+   "OrdemServicoDocumento_Vendedor": 12
+  },
+  "largura_min": 840,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "L.B.$",
+  "arquivos": {
+   "OrdemServicoCliente": 12,
+   "OrdemServicoDocumento": 12,
+   "OrdemServicoDocumento_Cliente": 12,
+   "OrdemServicoDocumento_CondicaoPagamentos": 12,
+   "OrdemServicoDocumento_DataEmissao": 12,
+   "OrdemServicoDocumento_EmissaoCliente": 12,
+   "OrdemServicoDocumento_Empresa": 12,
+   "OrdemServicoDocumento_Familia": 12,
+   "OrdemServicoDocumento_Fornecedor": 12,
+   "OrdemServicoDocumento_Marca": 12,
+   "OrdemServicoDocumento_Municipio": 12,
+   "OrdemServicoDocumento_Produto": 12,
+   "OrdemServicoDocumento_Regiao": 12,
+   "OrdemServicoDocumento_Revisao": 12,
+   "OrdemServicoDocumento_Status": 12,
+   "OrdemServicoDocumento_TipoAtendimento": 12,
+   "OrdemServicoDocumento_TipoProduto": 12,
+   "OrdemServicoDocumento_UF": 12,
+   "OrdemServicoDocumento_Vendedor": 12
+  },
+  "largura_min": 883,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2289,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Lancto.",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 561,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "LAUDO: {documento_manutencao.diagnostico}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 14654,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "LAUDO: {objeto_manutencao.diagnostico}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10932,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Lcto.",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 855,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Liquido",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 3,
+   "ComissoesLiquido": 3
+  },
+  "largura_min": 1020,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Lucratividade",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Lucratividade (veículos)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Lucratividade:",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2",
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "M.P.V",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1140,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "MARCA",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1440,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Marca Marca",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 1065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Modelo: {objeto_manutencao.modelo}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2295,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "MUNICIPIO",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2325,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "NOME / RAZÃO SOCIAL",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "N°{@NumeroDocumento}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 2145,
+  "fontes": [
+   "Segoe UI Semibold 14",
+   "Verdana 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Nº {@NumeroDocumento}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1950,
+  "fontes": [
+   "Segoe UI Semibold 14"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Número(s) de Série:",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 3329,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Objeto de Manutenção:",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2100,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "OBSERVAÇÕES",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 11025,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Observações:",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2640,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection2",
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "OBSERVAÇÕES: {documento_manutencao.observacoes}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 14654,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Observações: {objeto_manutencao.observacoes}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 3705,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "OBSERVAÇÕES: {objeto_manutencao.observacoes}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10932,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection3"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "ORDEM DE SERVIÇO",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI Black 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ORDEM DE SERVIÇO: {@NumeroDocumento}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 5445,
+  "fontes": [
+   "Verdana 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ordem de Serviço: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Telefone: {@Telefones} Placa: {documento.veiculo_placa} Marca/Modelo: {documento.veiculo_nome} Ano: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 22398,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "ORÇAMENTO",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 2658,
+  "fontes": [
+   "Segoe UI Black 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "OS",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 600,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "OS. = Ordem de Serviço V.C.U. = Valor Custo Unitário V.C.T. = Valor Custo Total",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2235,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Pagamento",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 867,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PageNumber de TotalPageCount",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 705,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PARCELA",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 904,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "PARCELAS FINANCEIRAS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 6505,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "PESSOA",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 3789,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Pessoa",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 2601,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Pessoa: {documento.pessoa_id} - {documento.pessoa_fantasia}",
+  "arquivos": {
+   "OrcamentoCliente": 1
+  },
+  "largura_min": 11040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PLACA",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 932,
+  "fontes": [
+   "MS PGothic 10",
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Placa: {objeto_manutencao.placa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 1395,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Plano de Contas: {lancamentos.operacao_financeira_classificacao} - {lancamentos.operacao_financeira_nome}",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 4600,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Prezado cliente, informamos que as peças aplicadas em seu veículo quando fornecidas pela nossa empresa serão dadas as garantias de fábrica. Peças adquiridas em concessionárias tem garantia de 3 meses (vide manual de garantia). Não será dado garantia nos serviços executados quando as peças aplicadas forem fornecidas pelo cliente. A garantia se estende somente para as peças trocadas nesta ordem de serviço, ficando as demais em observação. Entende-se por garantia de fábrica o prazo de validade da peça aplicada que se inicia a partir da data de sua aplicação, ou a quilometragem máxima garantida pelo fabricante ou a que ocorrer primeiro.",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 15885,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Preço de Custo",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 930,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Preço de Venda",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 930,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PrintDate - PrintTime",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "OrdemServicoModelo2": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 2775,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PrintDate - PrintTime - Undercar Tecnologia",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1,
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4995,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PRODUTO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1,
+   "OrdemServicoOficina": 2,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4080,
+  "fontes": [
+   "MS PGothic 10",
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Produto",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 4,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4470,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Produto/Serviço",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 3075,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "PRODUTOS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 2,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10415,
+  "fontes": [
+   "Segoe UI 12",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Página:",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 870,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Página:PageNumber de TotalPageCount",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1440,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Q.D.S",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 1155,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Q.V.A",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 855,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Q.V.A. = Qtde Venda Por Atendente",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "QTD",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 2,
+   "OrdemServico_Ocean": 2
+  },
+  "largura_min": 750,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "QTD.",
+  "arquivos": {
+   "OrdemServicoCliente": 4,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2,
+   "PedidoCliente_NOVO": 4
+  },
+  "largura_min": 759,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection6",
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Qtde.",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 1137,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "QUANTIDADE",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServicoOficina": 3
+  },
+  "largura_min": 1230,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Quantidade",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 6,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1140,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Quantidade de atendimentos",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Quantidade de veículos atendidos",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Refer.fabricante Refer.fabricante Marca",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 1065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Relatório Completo/Detalhado",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 14880,
+  "fontes": [
+   "MS PGothic 10",
+   "MS PGothic 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Relatório de Ordem de Serviço Agrupado por Cliente",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 10320,
+  "fontes": [
+   "Segoe UI 8.5"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Relatório de Ordem de Serviço Agrupado por Documento",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 9870,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Relatório de Pedido Agrupado por Cliente",
+  "arquivos": {
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 10320,
+  "fontes": [
+   "Segoe UI 8.5"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Relatório Simplificado/Resumido",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 5010,
+  "fontes": [
+   "MS PGothic 10",
+   "MS PGothic 8",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "RESUMO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10980,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "RESUMO CONDIÇÃO DE PAGAMENTO",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 15840,
+  "fontes": [
+   "Segoe UI 12",
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "RESUMO GERAL",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1916,
+  "fontes": [
+   "Segoe UI 8",
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "RESUMO POR ATENDENTES",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 15840,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "RESUMO POR OS COM VEICULO",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 16632,
+  "fontes": [
+   "Segoe UI 20"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "RESUMO POR SITUAÇÃO",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 15840,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "RESUMO POR VENDEDOR DA O.S.",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 15840,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "RESUMO TOTAL POR DOCUMENTOS (OS)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 16632,
+  "fontes": [
+   "Segoe UI 20"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Rodapé do Veiculo manutenção",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 4260,
+  "fontes": [
+   "MS PGothic 11"
+  ],
+  "secoes": [
+   "ReportFooterSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Saldo",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1011,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Saldo Acumulado",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 1011,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "SALDO ACUMULADO",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1636,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Saldo Anterior",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1146,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Saldo Anterior :",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 1512,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "SALDO FINAL :",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1296,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "SALDO INICIAL :",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1512,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "SERVICO",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 6720,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "SERVIÇO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 4800,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Serviço",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 4695,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "SERVIÇOS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 2,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 10646,
+  "fontes": [
+   "Segoe UI 12",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Site: {documento.empresa_site}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 2430,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "SITUAÇÃO",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7950,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Subtotal [{extrato_caixa.data_movimentacao}]:",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1950,
+  "fontes": [
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "GroupFooterSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Subtotal Ordem de Serviço: {documento.id}",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 5371,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Subtotal {documento.cliente_razao_social}:",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 5640,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TELEFONE",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1372,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone:",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 945,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {@MascaraTelefoneEmpresa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 2430,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {@MascaraTelefonePessoa} Telefone Celular: {@MascaraCelularPessoa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {@MascaraTelefonePessoa} Telefone Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 10905,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {documento.empresa_celular}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 3699,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5238,
+  "fontes": [
+   "Segoe UI 12"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Telefone: {documento.pessoa_telefone} - Telefone Celular: {documento.pessoa_celular}",
+  "arquivos": {
+   "OrdemServicoModelo2": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection5"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ticket Médio P/Lucro:",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Ticket Médio S/Lucro:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ticket Médio S/Venda:",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2",
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Ticket médio sobre lucro (OS)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ticket médio sobre lucro (veículos)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ticket médio sobre venda (OS)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Ticket médio sobre venda (veículos)",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Tipo",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 561,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Tipo atendimento: {documento.tipo_atendimento_descricao}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4212,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Totais :",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1
+  },
+  "largura_min": 1296,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total de Pedidos:",
+  "arquivos": {
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL DE VEICULOS",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 4080,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total descontos",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 7920,
+  "fontes": [
+   "Segoe UI 15"
+  ],
+  "secoes": [
+   "ReportFooterSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL DESCONTOS GERAL:",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2409,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Descontos:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL DESCONTOS: {documento.valor_total_geral_desconto}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2717,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL GERAL",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2438,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Geral -",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 5457,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Geral :",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "PagamentosContaContabil": 2,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 1296,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Geral Bruto:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Geral Liquido:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Geral:",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 2508,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection7"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL GERAL: {documento.valor_total_geral}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2717,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL ORÇADO",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 4080,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Por Cliente [ {documento.cliente_razao_social} ] :",
+  "arquivos": {
+   "PedidoCliente": 1
+  },
+  "largura_min": 6780,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Por Conta Contábil [ {lancamentos.conta_contabil_nome} ] :",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 5457,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Por Família [ {estoque.familia_nome} ] :",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 6909,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Por Pessoa [ {documento.pessoa_fantasia} ] :",
+  "arquivos": {
+   "OrcamentoCliente": 1
+  },
+  "largura_min": 6780,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL PRODUTOS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2416,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Produtos:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL PRODUTOS: {documento.valor_total_geral_produtos}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2717,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL SERVIÇOS",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2428,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Serviços:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2040,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTAL SERVIÇOS: {documento.valor_total_geral_servicos}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2
+  },
+  "largura_min": 2717,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection3",
+   "DetailSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Vendas Orçadas:",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Vendas:",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Total Vendedor [ {comissoes.funcionario_razao_social} ]:",
+  "arquivos": {
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 5010,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Total Veículos:",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2160,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Total: {comissoes.funcionario_id} - {comissoes.funcionario_razao_social}",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1
+  },
+  "largura_min": 4053,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "TOTALIZADORES",
+  "arquivos": {
+   "OrdemServicoDocumento": 4,
+   "OrdemServicoDocumento_Cliente": 4,
+   "OrdemServicoDocumento_CondicaoPagamentos": 4,
+   "OrdemServicoDocumento_DataEmissao": 4,
+   "OrdemServicoDocumento_EmissaoCliente": 4,
+   "OrdemServicoDocumento_Empresa": 4,
+   "OrdemServicoDocumento_Familia": 4,
+   "OrdemServicoDocumento_Fornecedor": 4,
+   "OrdemServicoDocumento_Marca": 4,
+   "OrdemServicoDocumento_Municipio": 4,
+   "OrdemServicoDocumento_Produto": 4,
+   "OrdemServicoDocumento_Regiao": 4,
+   "OrdemServicoDocumento_Revisao": 4,
+   "OrdemServicoDocumento_Status": 4,
+   "OrdemServicoDocumento_TipoAtendimento": 4,
+   "OrdemServicoDocumento_TipoProduto": 4,
+   "OrdemServicoDocumento_UF": 4,
+   "OrdemServicoDocumento_Vendedor": 4
+  },
+  "largura_min": 1680,
+  "fontes": [
+   "MS PGothic 10",
+   "MS PGothic 11"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Totalizadores:",
+  "arquivos": {
+   "OrdemServicoCliente": 6,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2,
+   "PedidoCliente_NOVO": 2
+  },
+  "largura_min": 1440,
+  "fontes": [
+   "MS PGothic 11"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "UF",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 665,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Undercar Tecnologia",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 1800,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Unidade",
+  "arquivos": {
+   "EstoqueSaldoFamilia": 1
+  },
+  "largura_min": 533,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V. Cofins",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 1197,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V. Icms",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 969,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V. Pis",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 969,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.C.T.",
+  "arquivos": {
+   "OrdemServicoCliente": 12,
+   "OrdemServicoDocumento": 12,
+   "OrdemServicoDocumento_Cliente": 12,
+   "OrdemServicoDocumento_CondicaoPagamentos": 12,
+   "OrdemServicoDocumento_DataEmissao": 12,
+   "OrdemServicoDocumento_EmissaoCliente": 12,
+   "OrdemServicoDocumento_Empresa": 12,
+   "OrdemServicoDocumento_Familia": 12,
+   "OrdemServicoDocumento_Fornecedor": 12,
+   "OrdemServicoDocumento_Marca": 12,
+   "OrdemServicoDocumento_Municipio": 12,
+   "OrdemServicoDocumento_Produto": 12,
+   "OrdemServicoDocumento_Regiao": 12,
+   "OrdemServicoDocumento_Revisao": 12,
+   "OrdemServicoDocumento_Status": 12,
+   "OrdemServicoDocumento_TipoAtendimento": 12,
+   "OrdemServicoDocumento_TipoProduto": 12,
+   "OrdemServicoDocumento_UF": 12,
+   "OrdemServicoDocumento_Vendedor": 12
+  },
+  "largura_min": 1080,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.C.U.",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1320,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.P.A",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 1005,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.P.V",
+  "arquivos": {
+   "OrdemServicoCliente": 2,
+   "OrdemServicoDocumento": 2,
+   "OrdemServicoDocumento_Cliente": 2,
+   "OrdemServicoDocumento_CondicaoPagamentos": 2,
+   "OrdemServicoDocumento_DataEmissao": 2,
+   "OrdemServicoDocumento_EmissaoCliente": 2,
+   "OrdemServicoDocumento_Empresa": 2,
+   "OrdemServicoDocumento_Familia": 2,
+   "OrdemServicoDocumento_Fornecedor": 2,
+   "OrdemServicoDocumento_Marca": 2,
+   "OrdemServicoDocumento_Municipio": 2,
+   "OrdemServicoDocumento_Produto": 2,
+   "OrdemServicoDocumento_Regiao": 2,
+   "OrdemServicoDocumento_Revisao": 2,
+   "OrdemServicoDocumento_Status": 2,
+   "OrdemServicoDocumento_TipoAtendimento": 2,
+   "OrdemServicoDocumento_TipoProduto": 2,
+   "OrdemServicoDocumento_UF": 2,
+   "OrdemServicoDocumento_Vendedor": 2
+  },
+  "largura_min": 1140,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportFooterSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2400,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.V.B.",
+  "arquivos": {
+   "OrdemServicoDocumento": 5,
+   "OrdemServicoDocumento_Cliente": 5,
+   "OrdemServicoDocumento_CondicaoPagamentos": 5,
+   "OrdemServicoDocumento_DataEmissao": 5,
+   "OrdemServicoDocumento_EmissaoCliente": 5,
+   "OrdemServicoDocumento_Empresa": 5,
+   "OrdemServicoDocumento_Familia": 5,
+   "OrdemServicoDocumento_Fornecedor": 5,
+   "OrdemServicoDocumento_Marca": 5,
+   "OrdemServicoDocumento_Municipio": 5,
+   "OrdemServicoDocumento_Produto": 5,
+   "OrdemServicoDocumento_Regiao": 5,
+   "OrdemServicoDocumento_Revisao": 5,
+   "OrdemServicoDocumento_Status": 5,
+   "OrdemServicoDocumento_TipoAtendimento": 5,
+   "OrdemServicoDocumento_TipoProduto": 5,
+   "OrdemServicoDocumento_UF": 5,
+   "OrdemServicoDocumento_Vendedor": 5
+  },
+  "largura_min": 996,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "ReportFooterSection1",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2460,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.V.L.",
+  "arquivos": {
+   "OrdemServicoDocumento": 6,
+   "OrdemServicoDocumento_Cliente": 6,
+   "OrdemServicoDocumento_CondicaoPagamentos": 6,
+   "OrdemServicoDocumento_DataEmissao": 6,
+   "OrdemServicoDocumento_EmissaoCliente": 6,
+   "OrdemServicoDocumento_Empresa": 6,
+   "OrdemServicoDocumento_Familia": 6,
+   "OrdemServicoDocumento_Fornecedor": 6,
+   "OrdemServicoDocumento_Marca": 6,
+   "OrdemServicoDocumento_Municipio": 6,
+   "OrdemServicoDocumento_Produto": 6,
+   "OrdemServicoDocumento_Regiao": 6,
+   "OrdemServicoDocumento_Revisao": 6,
+   "OrdemServicoDocumento_Status": 6,
+   "OrdemServicoDocumento_TipoAtendimento": 6,
+   "OrdemServicoDocumento_TipoProduto": 6,
+   "OrdemServicoDocumento_UF": 6,
+   "OrdemServicoDocumento_Vendedor": 6
+  },
+  "largura_min": 1200,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection6",
+   "ReportHeaderSection2",
+   "ReportHeaderSection3",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 2505,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.V.T.",
+  "arquivos": {
+   "OrdemServicoCliente": 12,
+   "OrdemServicoDocumento": 6,
+   "OrdemServicoDocumento_Cliente": 6,
+   "OrdemServicoDocumento_CondicaoPagamentos": 6,
+   "OrdemServicoDocumento_DataEmissao": 6,
+   "OrdemServicoDocumento_EmissaoCliente": 6,
+   "OrdemServicoDocumento_Empresa": 6,
+   "OrdemServicoDocumento_Familia": 6,
+   "OrdemServicoDocumento_Fornecedor": 6,
+   "OrdemServicoDocumento_Marca": 6,
+   "OrdemServicoDocumento_Municipio": 6,
+   "OrdemServicoDocumento_Produto": 6,
+   "OrdemServicoDocumento_Regiao": 6,
+   "OrdemServicoDocumento_Revisao": 6,
+   "OrdemServicoDocumento_Status": 6,
+   "OrdemServicoDocumento_TipoAtendimento": 6,
+   "OrdemServicoDocumento_TipoProduto": 6,
+   "OrdemServicoDocumento_UF": 6,
+   "OrdemServicoDocumento_Vendedor": 6
+  },
+  "largura_min": 1200,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportFooterSection1",
+   "ReportFooterSection6",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 2520,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.V.U.",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 1095,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "V.V.U. = Valor Venda Unitario",
+  "arquivos": {
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 4000,
+  "fontes": [
+   "Arial 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VALOR",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1586,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Valor Comissão",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 2,
+   "ComissoesLiquido": 2
+  },
+  "largura_min": 1275,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "Valor Entrada",
+  "arquivos": {
+   "ExtratoCaixaBanco": 2,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1260,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VALOR ENTRADA",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1425,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VALOR GERAL",
+  "arquivos": {
+   "OrdemServicoCliente": 1
+  },
+  "largura_min": 3960,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Valor Líquido",
+  "arquivos": {
+   "PagamentosContaContabil": 1
+  },
+  "largura_min": 951,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Valor Pago",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 951,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Valor Saída",
+  "arquivos": {
+   "ExtratoCaixaBanco": 2,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1260,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VALOR SAÍDA",
+  "arquivos": {
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 1368,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VALOR TOTAL:",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 2010,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportFooterSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Valor Venda",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 3,
+   "ComissoesLiquido": 3
+  },
+  "largura_min": 1125,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "VEICULO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2355,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VENCIMENTO",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1396,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Vendedor",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 4053,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VENDEDOR DA O.S.",
+  "arquivos": {
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 3645,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Vendedor: {comissoes.funcionario_id} - {comissoes.funcionario_razao_social}",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 6885,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "VEÍCULO - PLACA",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 11040,
+  "fontes": [
+   "MS PGothic 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL DESC",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 797,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL DESC.",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 797,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL TOTAL",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 2,
+   "OrdemServico_Ocean": 2
+  },
+  "largura_min": 1101,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL UNIT",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1
+  },
+  "largura_min": 877,
+  "fontes": [
+   "Segoe UI 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL UNIT.",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 877,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Vl. Comissão",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1
+  },
+  "largura_min": 945,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Desc.",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 765,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Desconto",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 4,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1140,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL. DESCONTO",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 1245,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Vl. Juros",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 714,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Líquido",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 951,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Multas",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 824,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Total",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrcamentoCliente": 2,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 6,
+   "OrdemServico_Ocean": 1,
+   "PedidoCliente": 2,
+   "PedidoCliente_NOVO": 3
+  },
+  "largura_min": 1020,
+  "fontes": [
+   "MS PGothic 10",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1",
+   "PageHeaderSection1",
+   "PageHeaderSection3",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2",
+   "TSection7"
+  ],
+  "locais": [
+   "principal",
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL. TOTAL",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 1245,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "Vl. Título",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 867,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Unit.",
+  "arquivos": {
+   "OrcamentoCliente": 1,
+   "PedidoCliente": 1
+  },
+  "largura_min": 1368,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "Vl. Unitário",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 8,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1245,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1",
+   "ReportHeaderSection1",
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "VL. UNITÁRIO",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 1245,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "ReportHeaderSection2"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{@DataFim}",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 705,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{@DataInicio}",
+  "arquivos": {
+   "ComissaoOrdemServicoDocumentoLiquido": 1,
+   "ComissoesLiquido": 1,
+   "EstoqueSaldoFamilia": 1,
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1,
+   "OrcamentoCliente": 1,
+   "OrdemServicoCliente": 1,
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1,
+   "PedidoCliente": 1,
+   "PedidoCliente_NOVO": 1
+  },
+  "largura_min": 705,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}",
+  "arquivos": {
+   "OrdemServicoModelo2": 2,
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 7065,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection5",
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{@MascaraTelefonePessoa} Telefone Celular: {@MascaraCelularPessoa} E-mail: {documento.cliente_email}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 9960,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 9960,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{@Porduto/Servico}",
+  "arquivos": {
+   "Orcamento": 1
+  },
+  "largura_min": 4959,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{@RT_GeralVeiculoAtendente}",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 1005,
+  "fontes": [
+   "Segoe UI 8",
+   "Segoe UI 9"
+  ],
+  "secoes": [
+   "ReportFooterSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{@RT_VeiculoAtendente}",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 885,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{documento.cliente_endereco_logradouro}, {documento.cliente_endereco_numero}",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5684,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.cliente_endereco_logradouro}, {documento.cliente_endereco_numero}, {documento.cliente_endereco_letra}, {documento.cliente_endereco_complemento} - Bairro: {documento.cliente_bairro_nome}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 9960,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.cliente_municipio_nome} / {documento.cliente_estado_uf} - CEP: {@MascaraCepPessoa}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 9960,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "PageHeaderSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.cliente_razao_social}",
+  "arquivos": {
+   "Orcamento": 2,
+   "OrdemServico": 2,
+   "OrdemServico_Ocean": 2
+  },
+  "largura_min": 6013,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection8",
+   "PageHeaderSection1",
+   "PageHeaderSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.data_emissao}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 960,
+  "fontes": [
+   "Segoe UI 14",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.data_faturamento}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2460,
+  "fontes": [
+   "Segoe UI 14"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.empresa_fantasia}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoOficina": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 5238,
+  "fontes": [
+   "Segoe UI 14",
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.empresa_razao_social}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServicoModelo2": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 4232,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection7",
+   "DetailSection9",
+   "PageHeaderSection2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{documento.veiculo_modelo} - {documento.veiculo_placa}",
+  "arquivos": {
+   "OrdemServicoCliente": 1,
+   "OrdemServicoDocumento": 1,
+   "OrdemServicoDocumento_Cliente": 1,
+   "OrdemServicoDocumento_CondicaoPagamentos": 1,
+   "OrdemServicoDocumento_DataEmissao": 1,
+   "OrdemServicoDocumento_EmissaoCliente": 1,
+   "OrdemServicoDocumento_Empresa": 1,
+   "OrdemServicoDocumento_Familia": 1,
+   "OrdemServicoDocumento_Fornecedor": 1,
+   "OrdemServicoDocumento_Marca": 1,
+   "OrdemServicoDocumento_Municipio": 1,
+   "OrdemServicoDocumento_Produto": 1,
+   "OrdemServicoDocumento_Regiao": 1,
+   "OrdemServicoDocumento_Revisao": 1,
+   "OrdemServicoDocumento_Status": 1,
+   "OrdemServicoDocumento_TipoAtendimento": 1,
+   "OrdemServicoDocumento_TipoProduto": 1,
+   "OrdemServicoDocumento_UF": 1,
+   "OrdemServicoDocumento_Vendedor": 1
+  },
+  "largura_min": 4755,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "DetailSection1",
+   "GroupHeaderSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{documento_manutencao.ano_fabricacao}/{documento_manutencao.ano_modelo}",
+  "arquivos": {
+   "Orcamento": 1,
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 1320,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{documento_manutencao.marca_modelo} {documento_manutencao.modelo}",
+  "arquivos": {
+   "OrdemServico": 1,
+   "OrdemServico_Ocean": 1
+  },
+  "largura_min": 2359,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome} [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
+  "arquivos": {
+   "ExtratoCaixaBanco": 1,
+   "ExtratoCaixaBanco_NOVO": 1
+  },
+  "largura_min": 6180,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection3"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+  "arquivos": {
+   "PagamentosContaContabil": 1
+  },
+  "largura_min": 5916,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{lancamentos.pessoa_id} - {lancamentos.pessoa_fantasia}",
+  "arquivos": {
+   "PagamentosContaContabil": 1,
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 2601,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "TSection4"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "texto": "{objeto_manutencao.marca_nome}{objeto_manutencao.modelo}",
+  "arquivos": {
+   "OrdemServicoOficina": 1
+  },
+  "largura_min": 2390,
+  "fontes": [
+   "Segoe UI 10"
+  ],
+  "secoes": [
+   "DetailSection1"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "texto": "—",
+  "arquivos": {
+   "PagamentosContaContabil_NOVO": 1
+  },
+  "largura_min": 400,
+  "fontes": [
+   "Segoe UI 8"
+  ],
+  "secoes": [
+   "GroupFooterSection1"
+  ],
+  "locais": [
+   "principal"
+  ]
+ }
+]

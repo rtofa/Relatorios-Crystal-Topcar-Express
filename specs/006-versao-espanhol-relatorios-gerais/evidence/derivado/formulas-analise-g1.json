@@ -1,0 +1,2685 @@
+{
+ "formulas": [
+  {
+   "nome": "{@Titulo}",
+   "tipo": "StringField",
+   "arquivos": [
+    "ComissaoOrdemServicoDocumentoLiquido",
+    "ComissoesLiquido",
+    "EstoqueSaldoFamilia",
+    "ExtratoCaixaBanco",
+    "ExtratoCaixaBanco_NOVO",
+    "Orcamento",
+    "OrcamentoCliente",
+    "OrdemServico",
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "OrdemServico_Ocean",
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO",
+    "PedidoCliente",
+    "PedidoCliente_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "Relatório Demonstração",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Informe de Demostración",
+     "uso": "Exibida no cabeçalho de página (PageHeaderSection2, objetos Titulo1/Titulo2) em 17 relatórios; nenhuma fórmula ou seleção compara o resultado. O literal é só valor padrão de teste ('Relatório Demonstração'): o aplicativo hospedeiro pode sobrescrever a fórmula em tempo de execução.",
+     "duvida": true,
+     "motivo": "Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; se for sobrescrito, a tradução no arquivo não surte efeito e o título real vem do aplicativo (fora do escopo do .rpt). Decisão do usuário: traduzir o padrão ou manter.",
+     "estado": "proposto"
+    }
+   ]
+  },
+  {
+   "nome": "{@DataInicio}",
+   "tipo": "StringField",
+   "arquivos": [
+    "ComissaoOrdemServicoDocumentoLiquido",
+    "ComissoesLiquido",
+    "EstoqueSaldoFamilia",
+    "ExtratoCaixaBanco",
+    "ExtratoCaixaBanco_NOVO",
+    "Orcamento",
+    "OrcamentoCliente",
+    "OrdemServico",
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "OrdemServico_Ocean",
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO",
+    "PedidoCliente",
+    "PedidoCliente_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "01/01/2015",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Valor padrão de teste (data); exibida ao lado dos rótulos 'Data inicial:'/'Data final:' (textos com marcador {@DataInicio}/{@DataFim}); nenhuma fórmula a compara. Pode ser sobrescrita pelo aplicativo.",
+     "duvida": true,
+     "motivo": "Data de teste, não é texto. Dúvida registrada: pode ser sobrescrita em tempo de execução; o formato dd/mm/aaaa é o mesmo no Uruguai.",
+     "estado": "proposto"
+    }
+   ]
+  },
+  {
+   "nome": "{@DataFim}",
+   "tipo": "StringField",
+   "arquivos": [
+    "ComissaoOrdemServicoDocumentoLiquido",
+    "ComissoesLiquido",
+    "EstoqueSaldoFamilia",
+    "ExtratoCaixaBanco",
+    "ExtratoCaixaBanco_NOVO",
+    "Orcamento",
+    "OrcamentoCliente",
+    "OrdemServico",
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "OrdemServico_Ocean",
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO",
+    "PedidoCliente",
+    "PedidoCliente_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "01/01/2015",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Valor padrão de teste (data); exibida ao lado dos rótulos 'Data inicial:'/'Data final:' (textos com marcador {@DataInicio}/{@DataFim}); nenhuma fórmula a compara. Pode ser sobrescrita pelo aplicativo.",
+     "duvida": true,
+     "motivo": "Data de teste, não é texto. Dúvida registrada: pode ser sobrescrita em tempo de execução; o formato dd/mm/aaaa é o mesmo no Uruguai.",
+     "estado": "proposto"
+    }
+   ]
+  },
+  {
+   "nome": "{@NomeAplicativo}",
+   "tipo": "StringField",
+   "arquivos": [
+    "ComissaoOrdemServicoDocumentoLiquido",
+    "ComissoesLiquido",
+    "EstoqueSaldoFamilia",
+    "ExtratoCaixaBanco",
+    "ExtratoCaixaBanco_NOVO",
+    "OrcamentoCliente",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO",
+    "PedidoCliente",
+    "PedidoCliente_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "M8 Sistemas",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
+     "duvida": true,
+     "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
+     "estado": "proposto"
+    }
+   ],
+   "variante": "M8 Sistemas"
+  },
+  {
+   "nome": "{@TipoTitulo}",
+   "tipo": "StringField",
+   "arquivos": [
+    "ExtratoCaixaBanco",
+    "ExtratoCaixaBanco_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "NFE",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "NFE",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Nota Fiscal Eletrônica; no Uruguai o equivalente é o CFE (comprobante fiscal electrónico / e-Factura). Termo fiscal: decisão do usuário.",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "legenda": "Nota Fiscal Eletrônica; no Uruguai o equivalente é o CFE (comprobante fiscal electrónico / e-Factura). Termo fiscal: decisão do usuário.",
+     "estado": "manter"
+    },
+    {
+     "literal": "CP",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "CP",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Contas a Pagar -> Cuentas a Pagar (sigla idêntica).",
+     "duvida": false,
+     "motivo": "Sigla; Contas a Pagar -> Cuentas a Pagar (sigla idêntica).",
+     "fiscal": false,
+     "legenda": "Contas a Pagar -> Cuentas a Pagar (sigla idêntica).",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "CX",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "CJ",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
+     "duvida": false,
+     "motivo": "Sigla; Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
+     "fiscal": false,
+     "legenda": "Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "CR",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "CC",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
+     "duvida": false,
+     "motivo": "Sigla; Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
+     "fiscal": false,
+     "legenda": "Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "CX",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "CJ",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
+     "duvida": false,
+     "motivo": "Sigla; Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
+     "fiscal": false,
+     "legenda": "Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "IMP",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "IMP",
+     "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Imposto -> Impuesto (sigla idêntica).",
+     "duvida": false,
+     "motivo": "Sigla; Imposto -> Impuesto (sigla idêntica).",
+     "fiscal": false,
+     "legenda": "Imposto -> Impuesto (sigla idêntica).",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "// saida / // entrada (comentários)",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comentários de código dentro da fórmula; não exibidos.",
+     "duvida": false,
+     "motivo": "Comentário, não é literal de saída.",
+     "estado": "aprovado"
+    }
+   ],
+   "nota": "Chaves 'case 1/2/4/51/52/99' são códigos do banco (lógica). Largura da coluna 403 twips: siglas ES têm no máximo 3 caracteres, cabem como as originais."
+  },
+  {
+   "nome": "{@Filtro}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "Código Empresa: 1",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Código de Empresa: 1",
+     "uso": "Exibida em TSection1 (Filtro1) sob o título 'Filtros Utilizados' em 15 relatórios; nenhuma fórmula a compara. Valor padrão de teste que o aplicativo hospedeiro pode sobrescrever com o texto real dos filtros.",
+     "duvida": true,
+     "motivo": "Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só vale se não for sobrescrito. Decisão do usuário/viabilidade: o aplicativo hospedeiro gera o texto em português?",
+     "estado": "proposto"
+    }
+   ]
+  },
+  {
+   "nome": "{@NomeAplicativo}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "Topcar",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
+     "duvida": true,
+     "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
+     "estado": "proposto"
+    }
+   ],
+   "variante": "Topcar"
+  },
+  {
+   "nome": "{@NumeroDocumento}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"0\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de formato numérico de totext(); usado em texto com marcador (número do documento).",
+     "duvida": false,
+     "motivo": "Argumento de função (máscara '0'): lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@DescricaoInscricao}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "RG:",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "RG:",
+     "uso": "Prefixo do documento de identidade da pessoa; entra em texto com marcadores ('{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}' em OrdemServicoModelo2/Oficina; objeto DescricaoInscricao1 em PageHeaderSection1 de OrdemServico/_Ocean; Orcamento). Resultado não é comparado em outra fórmula. Length(c)=11 / len(...)=11 (tamanho do CPF) escolhe o ramo: lógica, não alterar. RG (Registro Geral) -> C.I. (Cédula de Identidad) no Uruguai.",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "IE:",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "IE:",
+     "uso": "Prefixo do documento de identidade da pessoa; entra em texto com marcadores ('{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}' em OrdemServicoModelo2/Oficina; objeto DescricaoInscricao1 em PageHeaderSection1 de OrdemServico/_Ocean; Orcamento). Resultado não é comparado em outra fórmula. Length(c)=11 / len(...)=11 (tamanho do CPF) escolhe o ramo: lógica, não alterar. IE (Inscrição Estadual) sem equivalente direto no Uruguai (a identificação tributária é o RUT; BPS/DGI).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores usados só para limpar a string (Replace): lógica.",
+     "duvida": false,
+     "motivo": "Argumentos de Replace para normalizar o CPF/CNPJ antes de medir o tamanho: lógica.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "cliente_cpf_cnpj (com Replace)",
+   "nota": "Atenção: a decisão RG/IE depende do tamanho 11 do CPF brasileiro (lógica, não mudar). Em dados uruguaios (C.I. 8 dígitos, RUT 12) o ramo não corresponderia; registrar como dúvida de fiscal/dados."
+  },
+  {
+   "nome": "{@NumeroInscricao}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"\" (vazio)",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Valor vazio devolvido quando não há dado; o resultado é o número do RG/IE vindo do banco (texto com marcador).",
+     "duvida": false,
+     "motivo": "Literal vazio e ramo por tamanho 11: lógica.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores para Replace: lógica.",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "cliente_inscricao_estadual"
+  },
+  {
+   "nome": "{@DescricaoTipoPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "CPF :",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "CPF :",
+     "uso": "Rótulo do documento fiscal em texto com marcadores ('...{@DescricaoTipoPessoa} {@NumeroTipoPessoa}') em OrdemServico/_Ocean/Modelo2/Oficina/Orcamento; resultado não é comparado em outra fórmula. Escolha do ramo por tamanho 11 (lógica). CPF -> C.I. (Cédula de Identidad).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "CNPJ :",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "CNPJ :",
+     "uso": "Rótulo do documento fiscal em texto com marcadores ('...{@DescricaoTipoPessoa} {@NumeroTipoPessoa}') em OrdemServico/_Ocean/Modelo2/Oficina/Orcamento; resultado não é comparado em outra fórmula. Escolha do ramo por tamanho 11 (lógica). CNPJ -> RUT (Registro Único Tributario).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores para Replace: lógica.",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "cliente_cpf_cnpj (com Replace)",
+   "nota": "A escolha CPF/CNPJ usa Length=11 (lógica brasileira)."
+  },
+  {
+   "nome": "{@NumeroTipoPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
+     "duvida": true,
+     "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
+     "fiscal": true,
+     "estado": "proposto"
+    }
+   ],
+   "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
+  },
+  {
+   "nome": "{@MascaraCnpjEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
+     "duvida": true,
+     "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
+     "fiscal": true,
+     "estado": "proposto"
+    }
+   ],
+   "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
+  },
+  {
+   "nome": "{@MascaraTelefoneEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCepEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCepPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraTelefonePessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCelularPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@Porduto/Servico}",
+   "tipo": "StringField",
+   "arquivos": [
+    "Orcamento"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "PRODUTOS",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "PRODUCTOS",
+     "uso": "Exibida no cabeçalho de grupo (GroupHeaderSection1, objeto Text14, texto '{@Porduto/Servico}') de Orcamento; escolhida por {documento.servico}=0/1 (código do banco, lógica). O resultado não é comparado em outra fórmula nos JSON. O nome da fórmula (com a grafia 'Porduto') não se altera.",
+     "duvida": false,
+     "motivo": "",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "SERVIÇOS",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "SERVICIOS",
+     "uso": "Exibida no cabeçalho de grupo (GroupHeaderSection1, objeto Text14, texto '{@Porduto/Servico}') de Orcamento; escolhida por {documento.servico}=0/1 (código do banco, lógica). O resultado não é comparado em outra fórmula nos JSON. O nome da fórmula (com a grafia 'Porduto') não se altera.",
+     "duvida": false,
+     "motivo": "",
+     "estado": "aprovado"
+    }
+   ],
+   "nota": "O JSON não traz a definição dos grupos; se o grupo for definido por esta fórmula, a tradução altera apenas a ordenação alfabética dos grupos (PRODUCTOS < SERVICIOS, mesma ordem de PRODUTOS < SERVIÇOS)."
+  },
+  {
+   "nome": "{@NumeroInscricao}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"\" (vazio)",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Valor vazio devolvido quando não há dado; o resultado é o número do RG/IE vindo do banco (texto com marcador).",
+     "duvida": false,
+     "motivo": "Literal vazio e ramo por tamanho 11: lógica.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores para Replace: lógica.",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "cliente_rg / inscricao_estadual"
+  },
+  {
+   "nome": "{@CodigoProdutoOuServico}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServico",
+    "OrdemServico_Ocean"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "\"0\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de TOTEXT; campo exibido na coluna de código (CodigoProdServ1 em TSection4 em 19 relatórios; CodigoProdutoOuServico1 em DetailSection1 do subrelatório ItensNaoAprovados).",
+     "duvida": false,
+     "motivo": "Argumento de função.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@NomeAplicativo}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "TopCar",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
+     "duvida": true,
+     "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
+     "estado": "proposto"
+    }
+   ],
+   "variante": "TopCar"
+  },
+  {
+   "nome": "{@CodigoProdServ}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"0\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de TOTEXT; campo exibido na coluna de código (CodigoProdServ1 em TSection4 em 19 relatórios; CodigoProdutoOuServico1 em DetailSection1 do subrelatório ItensNaoAprovados).",
+     "duvida": false,
+     "motivo": "Argumento de função.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "'' (vazio)",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comparação {@FaltaM8_codigo_importacao} <> '' decide o ramo.",
+     "duvida": false,
+     "motivo": "Comparação: lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@RTF_VeiculoAtendente}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "' ' e ''",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comparação com {documento.veiculo_placa}; usada como base em campos de total acumulado {@RT_...} (RunningTotal) em 19 relatórios. Não exibida.",
+     "duvida": false,
+     "motivo": "Comparação de lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@RTF_ValorVendaPorVeiculo}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "' ' e ''",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comparação com {documento.veiculo_placa}; usada como base em campos de total acumulado {@RT_...} (RunningTotal) em 19 relatórios. Não exibida.",
+     "duvida": false,
+     "motivo": "Comparação de lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@RTF_GeralValorVendaPorVeiculo}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "' ' e ''",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comparação com {documento.veiculo_placa}; usada como base em campos de total acumulado {@RT_...} (RunningTotal) em 19 relatórios. Não exibida.",
+     "duvida": false,
+     "motivo": "Comparação de lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@RTF_GeralVeiculoAtendente}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "' ' e ''",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Comparação com {documento.veiculo_placa}; usada como base em campos de total acumulado {@RT_...} (RunningTotal) em 19 relatórios. Não exibida.",
+     "duvida": false,
+     "motivo": "Comparação de lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@NomeStatus}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoCliente",
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "sub"
+   ],
+   "literais": [
+    {
+     "literal": "Pendente",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Pendiente",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Faturado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Facturado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Cancelado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Cancelado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Aprovado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Aprobado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Agrupado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Agrupado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Agrupado/Faturado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Agrupado/Facturado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Agrupado/Faturado/NF",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Agrupado/Facturado/CFE",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": true,
+     "motivo": "NF (nota fiscal) é termo fiscal brasileiro; candidato CFE no Uruguai. Decisão do usuário. Contém termo fiscal mantido (D-03) junto com outras palavras: decidir.",
+     "fiscal": true,
+     "estado": "proposto"
+    },
+    {
+     "literal": "Agrupado/Pendente",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Agrupado/Pendiente",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    },
+    {
+     "literal": "Agrupado/Fechado",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Agrupado/Cerrado",
+     "uso": "Exibida em GroupFooterSection1 (objeto NomeStatus1) do subrelatório 'Resumo por Situação' em 19 relatórios. As chaves do 'select' são os códigos de {documento.status} (1,2,3,4,6,7,8,9,10: lógica, não traduzir). Nenhuma fórmula ou seleção compara o texto do status. O código 5 não tem rótulo (sem literal).",
+     "duvida": false,
+     "motivo": "",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "nota": "Subrelatório: só traduzível se a prova de viabilidade de edição em subrelatórios for positiva. A definição de grupos não consta dos JSON; se o grupo for por {@NomeStatus}, a tradução só muda a ordem alfabética."
+  },
+  {
+   "nome": "{@Telefones}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoDocumento",
+    "OrdemServicoDocumento_Cliente",
+    "OrdemServicoDocumento_CondicaoPagamentos",
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente",
+    "OrdemServicoDocumento_Empresa",
+    "OrdemServicoDocumento_Familia",
+    "OrdemServicoDocumento_Fornecedor",
+    "OrdemServicoDocumento_Marca",
+    "OrdemServicoDocumento_Municipio",
+    "OrdemServicoDocumento_Produto",
+    "OrdemServicoDocumento_Regiao",
+    "OrdemServicoDocumento_Revisao",
+    "OrdemServicoDocumento_Status",
+    "OrdemServicoDocumento_TipoAtendimento",
+    "OrdemServicoDocumento_TipoProduto",
+    "OrdemServicoDocumento_UF",
+    "OrdemServicoDocumento_Vendedor"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\" / \"",
+     "classe": "manter",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separador entre telefones (Join); resultado exibido no texto 'Ordem de Serviço: ... Telefone: {@Telefones} Placa: ...' (18 relatórios).",
+     "duvida": false,
+     "motivo": "Separador técnico; manter.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "(DDD) 99999-9999 e demais máscaras",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscaras de telefone brasileiro; tamanho dos dígitos (8/9/10/11) escolhe o ramo.",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "estado": "aprovado"
+    }
+   ],
+   "nota": "Comentários '//' em português dentro da fórmula não são exibidos; não traduzir."
+  },
+  {
+   "nome": "{@TotalMargemPercentual}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"daily\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Argumento de período da função Sum(..., {documento.data_emissao}, \"daily\"); campos exibidos em GroupFooterSection/ReportFooter.",
+     "duvida": false,
+     "motivo": "Palavra-chave da função Crystal; não traduzir.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@TotalMargemPorcentagemGeral}",
+   "tipo": "NumberField",
+   "arquivos": [
+    "OrdemServicoDocumento_DataEmissao",
+    "OrdemServicoDocumento_EmissaoCliente"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"daily\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Argumento de período da função Sum(..., {documento.data_emissao}, \"daily\"); campos exibidos em GroupFooterSection/ReportFooter.",
+     "duvida": false,
+     "motivo": "Palavra-chave da função Crystal; não traduzir.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@NumeroDocumento}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"0\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de formato numérico de totext(); usado em texto com marcador (número do documento).",
+     "duvida": false,
+     "motivo": "Argumento de função (máscara '0'): lógica.",
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@DescricaoInscricao}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "RG:",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "RG:",
+     "uso": "Prefixo do documento de identidade da pessoa; entra em texto com marcadores ('{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}' em OrdemServicoModelo2/Oficina; objeto DescricaoInscricao1 em PageHeaderSection1 de OrdemServico/_Ocean; Orcamento). Resultado não é comparado em outra fórmula. Length(c)=11 / len(...)=11 (tamanho do CPF) escolhe o ramo: lógica, não alterar. RG (Registro Geral) -> C.I. (Cédula de Identidad) no Uruguai.",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "IE:",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "IE:",
+     "uso": "Prefixo do documento de identidade da pessoa; entra em texto com marcadores ('{@DescricaoInscricao} {@NumeroInscricao} - {@DescricaoTipoPessoa} {@NumeroTipoPessoa}' em OrdemServicoModelo2/Oficina; objeto DescricaoInscricao1 em PageHeaderSection1 de OrdemServico/_Ocean; Orcamento). Resultado não é comparado em outra fórmula. Length(c)=11 / len(...)=11 (tamanho do CPF) escolhe o ramo: lógica, não alterar. IE (Inscrição Estadual) sem equivalente direto no Uruguai (a identificação tributária é o RUT; BPS/DGI).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores usados só para limpar a string (Replace): lógica.",
+     "duvida": false,
+     "motivo": "Argumentos de Replace para normalizar o CPF/CNPJ antes de medir o tamanho: lógica.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "pessoa_cpf_cnpj (len)",
+   "nota": "Atenção: a decisão RG/IE depende do tamanho 11 do CPF brasileiro (lógica, não mudar). Em dados uruguaios (C.I. 8 dígitos, RUT 12) o ramo não corresponderia; registrar como dúvida de fiscal/dados."
+  },
+  {
+   "nome": "{@DescricaoTipoPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "CPF :",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "CPF :",
+     "uso": "Rótulo do documento fiscal em texto com marcadores ('...{@DescricaoTipoPessoa} {@NumeroTipoPessoa}') em OrdemServico/_Ocean/Modelo2/Oficina/Orcamento; resultado não é comparado em outra fórmula. Escolha do ramo por tamanho 11 (lógica). CPF -> C.I. (Cédula de Identidad).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "CNPJ :",
+     "classe": "literal_exibicao",
+     "traduzir": false,
+     "es": "CNPJ :",
+     "uso": "Rótulo do documento fiscal em texto com marcadores ('...{@DescricaoTipoPessoa} {@NumeroTipoPessoa}') em OrdemServico/_Ocean/Modelo2/Oficina/Orcamento; resultado não é comparado em outra fórmula. Escolha do ramo por tamanho 11 (lógica). CNPJ -> RUT (Registro Único Tributario).",
+     "duvida": false,
+     "motivo": "D-03: manter sem tradução (rejeitado/manter).",
+     "fiscal": true,
+     "estado": "manter"
+    },
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Separadores para Replace: lógica.",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ],
+   "variante": "pessoa_cpf_cnpj (len)",
+   "nota": "A escolha CPF/CNPJ usa Length=11 (lógica brasileira)."
+  },
+  {
+   "nome": "{@NumeroTipoPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
+     "duvida": true,
+     "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
+     "fiscal": true,
+     "estado": "proposto"
+    }
+   ],
+   "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
+  },
+  {
+   "nome": "{@MascaraCepEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraTelefoneEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCnpjEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
+     "duvida": true,
+     "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
+     "fiscal": true,
+     "estado": "proposto"
+    }
+   ],
+   "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
+  },
+  {
+   "nome": "{@MascaraCepPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraTelefonePessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCelularPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoModelo2"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCepEmpresa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCepPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@MascaraCelularPessoa}",
+   "tipo": "StringField",
+   "arquivos": [
+    "OrdemServicoOficina"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Máscara de CEP/telefone/celular brasileiro aplicada a dado do banco; exibida em texto com marcador ou campo de cabeçalho/detalhe (ex.: MascaraTelefonePessoa1 em PageHeaderSection1/3, MascaraCelularPessoa2 em DetailSection8). Tamanhos 8/10/11 escolhem o ramo (lógica).",
+     "duvida": false,
+     "motivo": "Máscara/separador de formatação de dado do banco (formato brasileiro); não é texto traduzível. Qualquer adaptação ao formato uruguaio seria mudança de lógica/formato, fora do escopo de tradução.",
+     "fiscal": false,
+     "estado": "aprovado"
+    }
+   ]
+  },
+  {
+   "nome": "{@TipoMovimentacao}",
+   "tipo": "StringField",
+   "arquivos": [
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "Caixa",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "Caja",
+     "uso": "Exibida em TSection4 (objeto TipoMovimentacao1, largura 561 twips), coluna com cabeçalho 'Tipo' (Text28), em PagamentosContaContabil e _NOVO. As chaves do 'select' são os códigos de {lancamentos.tipo_movimentacao} (0,1,2: lógica). Nenhuma fórmula compara o texto. Legenda: Caja.",
+     "duvida": false,
+     "motivo": "Sigla/palavra; cabe na coluna.",
+     "legenda": "Caja",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "CP",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "CP",
+     "uso": "Exibida em TSection4 (objeto TipoMovimentacao1, largura 561 twips), coluna com cabeçalho 'Tipo' (Text28), em PagamentosContaContabil e _NOVO. As chaves do 'select' são os códigos de {lancamentos.tipo_movimentacao} (0,1,2: lógica). Nenhuma fórmula compara o texto. Legenda: Cuentas a Pagar.",
+     "duvida": false,
+     "motivo": "Sigla idêntica em ES.",
+     "legenda": "CP = Cuentas a Pagar",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "AN",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "AN",
+     "uso": "Exibida em TSection4 (objeto TipoMovimentacao1, largura 561 twips), coluna com cabeçalho 'Tipo' (Text28), em PagamentosContaContabil e _NOVO. As chaves do 'select' são os códigos de {lancamentos.tipo_movimentacao} (0,1,2: lógica). Nenhuma fórmula compara o texto. Legenda: Anticipo.",
+     "duvida": false,
+     "motivo": "Sigla idêntica em ES (AN = Anticipo; Adiantamento).",
+     "legenda": "AN = Anticipo",
+     "estado": "aprovado"
+    }
+   ],
+   "nota": "Não há legenda 'X = Y' no relatório para estas siglas."
+  },
+  {
+   "nome": "{@GrupoLancamento}",
+   "tipo": "StringField",
+   "arquivos": [
+    "PagamentosContaContabil",
+    "PagamentosContaContabil_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "1: Pagamentos",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "1: Pagos",
+     "uso": "Fórmula usada como chave de grupo/ordenação (prefixos '1:' e '2:' garantem a ordem); não aparece em nenhum campo ou texto do JSON e nenhuma outra fórmula a referencia. A seleção de grupos dos JSON está vazia (a definição de grupos não é capturada).",
+     "duvida": false,
+     "motivo": "D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos \"1:\" e \"2:\"; a validação deve provar mesma ordem e mesmos grupos.",
+     "estado": "proposto"
+    },
+    {
+     "literal": "2: Adiantamentos",
+     "classe": "literal_exibicao",
+     "traduzir": true,
+     "es": "2: Anticipos",
+     "uso": "Idem; ramo else de {lancamentos.tipo_titulo} <> 99.",
+     "duvida": false,
+     "motivo": "D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos \"1:\" e \"2:\"; a validação deve provar mesma ordem e mesmos grupos.",
+     "estado": "proposto"
+    }
+   ],
+   "nota": "Sugestão: marcar como dúvida e não alterar até verificar se o nome do grupo é impresso."
+  },
+  {
+   "nome": "{@GrupoConta}",
+   "tipo": "StringField",
+   "arquivos": [
+    "PagamentosContaContabil_NOVO"
+   ],
+   "locais": [
+    "principal"
+   ],
+   "literais": [
+    {
+     "literal": "\"0000000000\"",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Preenchimento com zeros (Right(...,10)) para chave de grupo; usada em Sum({@VlLiquido}, {@GrupoConta}) nos rodapés de grupo de PagamentosContaContabil_NOVO.",
+     "duvida": false,
+     "motivo": "Chave/ordenação: lógica.",
+     "estado": "aprovado"
+    },
+    {
+     "literal": "\"\" ",
+     "classe": "literal_logica",
+     "traduzir": false,
+     "es": null,
+     "uso": "Argumento de ToText.",
+     "duvida": false,
+     "motivo": "Argumento de função.",
+     "estado": "aprovado"
+    }
+   ]
+  }
+ ],
+ "parametros": [
+  {
+   "nome": "Pm-estoque.produto_id",
+   "prompt": "Pm-estoque.produto_id",
+   "arquivos": [
+    "EstoqueSaldoFamilia"
+   ],
+   "classe": "parametro",
+   "traduzir": true,
+   "es": "Producto (ID)",
+   "duvida": true,
+   "motivo": "O texto do prompt é idêntico ao nome técnico do parâmetro (tabela.campo). Traduzir só o prompt visível; o NOME do parâmetro não muda. Se o prompt técnico for o desejado, manter. Decisão do usuário.",
+   "uso": "Prompt exibido ao pedir o parâmetro de produto no relatório de estoque; só relevante se o relatório for aberto com solicitação de parâmetro (o aplicativo hospedeiro pode fornecer o valor sem prompt).",
+   "estado": "proposto"
+  },
+  {
+   "nome": "Pm-documento.id",
+   "prompt": "Pm-documento.id",
+   "arquivos": [
+    "Orcamento",
+    "OrdemServico",
+    "OrdemServicoModelo2",
+    "OrdemServicoOficina",
+    "OrdemServico_Ocean"
+   ],
+   "classe": "parametro",
+   "traduzir": true,
+   "es": "Documento (ID)",
+   "duvida": true,
+   "motivo": "Prompt idêntico ao nome técnico do parâmetro. Candidato: 'Documento (ID)' em Orcamento ('Presupuesto (ID)') e Orden de Servicio nos demais. Decisão do usuário.",
+   "uso": "Prompt do parâmetro de documento; valor normalmente passado pelo aplicativo hospedeiro.",
+   "es_por_relatorio": {
+    "Orcamento": "Presupuesto (ID)",
+    "OrdemServico": "Orden de Servicio (ID)",
+    "OrdemServicoModelo2": "Orden de Servicio (ID)",
+    "OrdemServicoOficina": "Orden de Servicio (ID)",
+    "OrdemServico_Ocean": "Orden de Servicio (ID)"
+   },
+   "estado": "proposto"
+  }
+ ],
+ "graficos": [
+  {
+   "arquivo": "OrdemServicoCliente",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoCliente",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoCliente",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Cliente",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Cliente",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Cliente",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_CondicaoPagamentos",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_DataEmissao",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_DataEmissao",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_DataEmissao",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_EmissaoCliente",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Empresa",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Empresa",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Empresa",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Familia",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Familia",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Familia",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Fornecedor",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Fornecedor",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Fornecedor",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Marca",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Marca",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Marca",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Municipio",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Municipio",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Municipio",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Produto",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Produto",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Produto",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Regiao",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Regiao",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Regiao",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Revisao",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Revisao",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Revisao",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Status",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Status",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Status",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoAtendimento",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoProduto",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoProduto",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_TipoProduto",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_UF",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_UF",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_UF",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Vendedor",
+   "local": "subrelatorio:Resumo Atendente",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12840,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Vendedor",
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5160,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  },
+  {
+   "arquivo": "OrdemServicoDocumento_Vendedor",
+   "local": "subrelatorio:Resumo por Situação",
+   "secao": "ReportFooterSection2",
+   "objeto": "Ranking_Atendentes",
+   "tipo": "ChartObject",
+   "largura": 12720,
+   "altura": 5040,
+   "texto_titulo": "DESCONHECIDO",
+   "editavel": "NAO_PROVADO",
+   "classe": "grafico",
+   "traduzir": false,
+   "es": null,
+   "duvida": true,
+   "motivo": "A API só expõe posição/tamanho do ChartObject (somente leitura): títulos, rótulos de eixos e legendas internas do gráfico são desconhecidos e não editáveis até a prova de viabilidade (viabilidade.md). Gráfico em subrelatório: sem caminho de edição provado, o _ES fica PARCIAL e vira item obrigatório em duvidas.md."
+  }
+ ],
+ "resumo_graficos": {
+  "total": 57,
+  "relatorios": 19,
+  "objeto": "Ranking_Atendentes",
+  "subrelatorios": [
+   "subrelatorio:Resumo Atendente",
+   "subrelatorio:Resumo Condição de Pagamento",
+   "subrelatorio:Resumo por Situação"
+  ],
+  "conclusao": "Texto do gráfico DESCONHECIDO e não editável até a prova de viabilidade; classe grafico, traduzir=false, duvida=true."
+ }
+}

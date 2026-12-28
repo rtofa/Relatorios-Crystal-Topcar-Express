@@ -1,0 +1,737 @@
+{
+ "arquivo": "OrdemServicoDocumento_Vendedor",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text9",
+   "texto_pt": "Data final: {@DataFim}",
+   "es": "Fecha final: {@DataFim}",
+   "id": 63
+  },
+  {
+   "local": "principal",
+   "objeto": "Text8",
+   "texto_pt": "Data inicial: {@DataInicio}",
+   "es": "Fecha inicial: {@DataInicio}",
+   "id": 65
+  },
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "texto_pt": "Relatório de Ordem de Serviço Agrupado por Documento",
+   "es": "Informe de Orden de Servicio Agrupado por Documento",
+   "id": 176
+  },
+  {
+   "local": "principal",
+   "objeto": "Text24",
+   "texto_pt": "Relatório Completo/Detalhado",
+   "es": "Informe Completo/Detallado",
+   "id": 174
+  },
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "PRODUTO",
+   "es": "PRODUCTO",
+   "id": 157
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "PLACA",
+   "es": "MATRÍCULA",
+   "id": 149
+  },
+  {
+   "local": "principal",
+   "objeto": "Text1",
+   "texto_pt": "Ordem de Serviço: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Telefone: {@Telefones} Placa: {documento.veiculo_placa}  Marca/Modelo: {documento.veiculo_nome} Ano: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
+   "es": "Orden de Servicio: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Teléfono: {@Telefones} Matrícula: {documento.veiculo_placa} Marca/Modelo: {documento.veiculo_nome} Año: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
+   "id": 138
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "Subtotal Ordem de Serviço: {documento.id}",
+   "es": "Subtotal Orden de Servicio: {documento.id}",
+   "id": 202
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "TOTALIZADORES",
+   "es": "TOTALES",
+   "id": 251
+  },
+  {
+   "local": "principal",
+   "objeto": "Text48",
+   "texto_pt": "TOTALIZADORES",
+   "es": "TOTALES",
+   "id": 251
+  },
+  {
+   "local": "principal",
+   "objeto": "Text22",
+   "texto_pt": "RESUMO TOTAL POR DOCUMENTOS (OS)",
+   "es": "RESUMEN TOTAL POR DOCUMENTOS (OS)",
+   "id": 186
+  },
+  {
+   "local": "principal",
+   "objeto": "Text47",
+   "texto_pt": "RESUMO POR OS COM VEICULO",
+   "es": "RESUMEN POR OS CON VEHÍCULO",
+   "id": 183
+  },
+  {
+   "local": "principal",
+   "objeto": "Text49",
+   "texto_pt": "Faturamento de Produtos",
+   "es": "Facturación de Productos",
+   "id": 97
+  },
+  {
+   "local": "principal",
+   "objeto": "Text63",
+   "texto_pt": "Quantidade de atendimentos",
+   "es": "Cantidad de atenciones",
+   "id": 171
+  },
+  {
+   "local": "principal",
+   "objeto": "Text64",
+   "texto_pt": "Faturamento de Serviços",
+   "es": "Facturación de Servicios",
+   "id": 98
+  },
+  {
+   "local": "principal",
+   "objeto": "Text65",
+   "texto_pt": "Faturamento Total Bruto",
+   "es": "Facturación Total Bruta",
+   "id": 100
+  },
+  {
+   "local": "principal",
+   "objeto": "Text66",
+   "texto_pt": "Total descontos",
+   "es": "Total descuentos",
+   "id": 224
+  },
+  {
+   "local": "principal",
+   "objeto": "Text67",
+   "texto_pt": "Faturamento Geral Líquido",
+   "es": "Facturación General Neta",
+   "id": 99
+  },
+  {
+   "local": "principal",
+   "objeto": "Text68",
+   "texto_pt": "Lucratividade",
+   "es": "Rentabilidad",
+   "id": 118
+  },
+  {
+   "local": "principal",
+   "objeto": "Text69",
+   "texto_pt": "Ticket médio sobre venda (OS)",
+   "es": "Ticket promedio sobre venta (OS)",
+   "id": 217
+  },
+  {
+   "local": "principal",
+   "objeto": "Text71",
+   "texto_pt": "Quantidade de veículos atendidos",
+   "es": "Cantidad de vehículos atendidos",
+   "id": 172
+  },
+  {
+   "local": "principal",
+   "objeto": "Text72",
+   "texto_pt": "Faturamento Total Bruto (veículos)",
+   "es": "Facturación Total Bruta (vehículos)",
+   "id": 101
+  },
+  {
+   "local": "principal",
+   "objeto": "Text73",
+   "texto_pt": "Lucratividade (veículos)",
+   "es": "Rentabilidad (vehículos)",
+   "id": 119
+  },
+  {
+   "local": "principal",
+   "objeto": "Text74",
+   "texto_pt": "Ticket médio sobre venda (veículos)\n",
+   "es": "Ticket promedio sobre venta (vehículos)",
+   "id": 218
+  },
+  {
+   "local": "principal",
+   "objeto": "Text11",
+   "texto_pt": "Data e hora da impressão: PrintDate - PrintTime - Undercar Tecnologia",
+   "es": "Fecha y hora de impresión: PrintDate - PrintTime - Undercar Tecnologia",
+   "id": 61
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text19",
+   "texto_pt": "TOTALIZADORES",
+   "es": "TOTALES",
+   "id": 251
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text1",
+   "texto_pt": "RESUMO CONDIÇÃO DE PAGAMENTO",
+   "es": "RESUMEN CONDICIÓN DE PAGO",
+   "id": 180
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text19",
+   "texto_pt": "TOTALIZADORES",
+   "es": "TOTALES",
+   "id": 251
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text4",
+   "texto_pt": "VEÍCULO - PLACA",
+   "es": "VEHÍCULO - MATRÍCULA",
+   "id": 288
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text2",
+   "texto_pt": "RESUMO GERAL",
+   "es": "RESUMEN GENERAL",
+   "id": 181
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text13",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text5",
+   "texto_pt": "Ticket Médio S/Venda:",
+   "es": "Ticket Promedio S/Venta:",
+   "id": 214
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text6",
+   "texto_pt": "Lucratividade:",
+   "es": "Rentabilidad:",
+   "id": 120
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text7",
+   "texto_pt": "Total Vendas:",
+   "es": "Total Ventas:",
+   "id": 247
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text8",
+   "texto_pt": "Total Veículos:",
+   "es": "Total Vehículos:",
+   "id": 249
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text1",
+   "texto_pt": "RESUMO POR SITUAÇÃO",
+   "es": "RESUMEN POR SITUACIÓN",
+   "id": 184
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text2",
+   "texto_pt": "SITUAÇÃO",
+   "es": "SITUACIÓN",
+   "id": 200
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text19",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
+  }
+ ],
+ "pendentes": [
+  {
+   "local": "principal",
+   "objeto": "Text50",
+   "texto_pt": "V.V.B.    =    Valor Venda Bruto\nV.P.A.    =    Veiculo por Atendente\nM.P.V.   =    Media Por Veiculo\n",
+   "es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+   "id": 265
+  },
+  {
+   "local": "principal",
+   "objeto": "Text7",
+   "texto_pt": "V.V.L.    =    Valor Venda Liquido\nL.B.%   =     Lucro Bruto Percentual\nQ.D.S.   = Qtde Doc. Por Situação",
+   "es": "V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación",
+   "id": 267
+  },
+  {
+   "local": "principal",
+   "objeto": "Text30",
+   "texto_pt": "L.B.$     = Lucro Bruto Valor\nDESC.    =    Desconto\nV.V.U.  =    Valor Venda Unitario\n",
+   "es": "G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario",
+   "id": 112
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "OS.   = Ordem de Serviço\t               \nV.C.U.   = Valor Custo Unitário\t\nV.C.T.     =       Valor Custo Total \t\n\t\t\n",
+   "es": "OS. = Orden de Servicio V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total",
+   "id": 141
+  },
+  {
+   "local": "principal",
+   "objeto": "Text23",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text28",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "principal",
+   "objeto": "Text20",
+   "texto_pt": "DESC\nITEM\n",
+   "es": "DESC ÍTEM",
+   "id": 70
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text44",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "principal",
+   "objeto": "Text32",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "Text59",
+   "texto_pt": "DESC\nITEM\n",
+   "es": "DESC ÍTEM",
+   "id": 70
+  },
+  {
+   "local": "principal",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text39",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "principal",
+   "objeto": "Text37",
+   "texto_pt": "DESC.\nITEM\n",
+   "es": "DESC. ÍTEM",
+   "id": 74
+  },
+  {
+   "local": "principal",
+   "objeto": "Text31",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text33",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text38",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "principal",
+   "objeto": "Text5",
+   "texto_pt": "DESC.\nITEM\n",
+   "es": "DESC. ÍTEM",
+   "id": 74
+  },
+  {
+   "local": "principal",
+   "objeto": "Text70",
+   "texto_pt": "Ticket médio sobre lucro (OS)",
+   "es": "Ticket promedio sobre ganancia (OS)",
+   "id": 215
+  },
+  {
+   "local": "principal",
+   "objeto": "Text75",
+   "texto_pt": "Ticket médio sobre lucro (veículos)\n",
+   "es": "Ticket promedio sobre ganancia (vehículos)",
+   "id": 216
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text1",
+   "texto_pt": "RESUMO POR VENDEDOR DA O.S.",
+   "es": "RESUMEN POR VENDEDOR DE LA O.S.",
+   "id": 185
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text44",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text35",
+   "texto_pt": "DESC.\nITEM\n",
+   "es": "DESC. ÍTEM",
+   "id": 74
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text2",
+   "texto_pt": "VENDEDOR DA O.S.",
+   "es": "VENDEDOR DE LA O.S.",
+   "id": 286
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text5",
+   "texto_pt": "Q.V.A",
+   "es": "C.V.A",
+   "id": 164
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text7",
+   "texto_pt": "Q.V.A",
+   "es": "C.V.A",
+   "id": 164
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text4",
+   "texto_pt": "DESC\nGERAL\n",
+   "es": "DESC GENERAL",
+   "id": 69
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text2",
+   "texto_pt": "COND. DE PAGAMENTO",
+   "es": "COND. DE PAGO",
+   "id": 39
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text35",
+   "texto_pt": "DESC\nITEM\n",
+   "es": "DESC ÍTEM",
+   "id": 70
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text44",
+   "texto_pt": "V.V.L.",
+   "es": "V.V.N.",
+   "id": 266
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text37",
+   "texto_pt": "DESC\nGERAL\n",
+   "es": "DESC GENERAL",
+   "id": 69
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text8",
+   "texto_pt": "DESC\nITEM\n",
+   "es": "DESC ÍTEM",
+   "id": 70
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text9",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text10",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text14",
+   "texto_pt": "Rodapé do Veiculo manutenção",
+   "es": "Pie del Vehículo mantenimiento",
+   "id": 187
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text1",
+   "texto_pt": "Ticket Médio P/Lucro:",
+   "es": "Ticket Promedio P/Ganancia:",
+   "id": 212
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text5",
+   "texto_pt": "Q.D.S",
+   "es": "C.D.S",
+   "id": 163
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text7",
+   "texto_pt": "Q.D.S",
+   "es": "C.D.S",
+   "id": 163
+  }
+ ],
+ "literais_formula": [
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Pendente",
+   "es": "Pendiente"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Faturado",
+   "es": "Facturado"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Cancelado",
+   "es": "Cancelado"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Aprovado",
+   "es": "Aprobado"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado",
+   "es": "Agrupado"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado/Faturado",
+   "es": "Agrupado/Facturado"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado/Pendente",
+   "es": "Agrupado/Pendiente"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado/Fechado",
+   "es": "Agrupado/Cerrado"
+  }
+ ],
+ "literais_pendentes": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "formula": "{@NomeStatus}",
+   "literal_pt": "Agrupado/Faturado/NF",
+   "es": "Agrupado/Facturado/CFE"
+  }
+ ]
+}
