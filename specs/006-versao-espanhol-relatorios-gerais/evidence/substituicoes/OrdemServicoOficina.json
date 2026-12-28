@@ -87,6 +87,13 @@
    "id": 131
   },
   {
+   "local": "subrelatorio:Apontamentos",
+   "objeto": "Text13",
+   "texto_pt": "APONTAMENTOS",
+   "es": "REGISTROS DE TRABAJO",
+   "id": 6
+  },
+  {
    "local": "subrelatorio:Itens",
    "objeto": "Text13",
    "texto_pt": "PRODUTOS",
@@ -220,15 +227,7 @@
    "id": 169
   }
  ],
- "pendentes": [
-  {
-   "local": "subrelatorio:Apontamentos",
-   "objeto": "Text13",
-   "texto_pt": "APONTAMENTOS",
-   "es": "ANOTACIONES",
-   "id": 6
-  }
- ],
+ "pendentes": [],
  "literais_formula": [],
  "literais_pendentes": [
   {

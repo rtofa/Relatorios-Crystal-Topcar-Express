@@ -17,7 +17,7 @@ Fonte: `evidence/raw/*.json` (principal e subrelatórios) → 330 textos únicos
 
 (Literais de fórmula, parâmetros e gráficos estão nas seções 2 a 4; cada um tem exatamente uma classe.)
 
-Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
+Tradução: sim 223 | não (igual ou manter) 105 | em dúvida 2.
 
 ## 1. Textos de objetos de texto (TextObject)
 
@@ -27,8 +27,8 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 2 | manter | nao | manter | - | (igual) | 20 (principal,sub) | - |  |
 | 3 | titulo | sim | aprovado | : : : : : : : : : : ITENS/SERVIÇOS NÃO APROVADOS : : : : : : : : : : | : : : : : : : : : : ÍTEMS/SERVICIOS NO APROBADOS : : : : : : : : : : | 3 (sub) | provado (principal e subrelatório) |  |
 | 4 | rotulo | sim | aprovado | ANO | AÑO | 4 (sub) | provado (principal e subrelatório) |  |
-| 5 | rotulo | sim D | proposto | Apontamentos | Anotaciones | 2 (sub) | provado (principal e subrelatório) | "Apontamentos" (registros de trabalho da OS): "Anotaciones" proposto; confirmar o sentido. PENDENTE: usuário não escolheu entre "Anotaciones" e "Registros de trabajo". |
-| 6 | rotulo | sim D | proposto | APONTAMENTOS | ANOTACIONES | 1 (sub) | provado (principal e subrelatório) | Idem (maiusculas). PENDENTE: usuário não escolheu entre "Anotaciones" e "Registros de trabajo". |
+| 5 | rotulo | sim | aprovado | Apontamentos | Registros de trabajo | 2 (sub) | provado (principal e subrelatório) | "Apontamentos" (registros de trabalho da OS): "Anotaciones" proposto; confirmar o sentido. Rodada 2: aprovado. Texto mais longo: se estourar, aplicar D-14 (alargar só o próprio objeto) e reportar. |
+| 6 | rotulo | sim | aprovado | APONTAMENTOS | REGISTROS DE TRABAJO | 1 (sub) | provado (principal e subrelatório) | Idem (maiusculas). Rodada 2: aprovado. Texto mais longo: se estourar, aplicar D-14 (alargar só o próprio objeto) e reportar. |
 | 7 | rotulo | sim | aprovado | Assinatura do cliente | Firma del cliente | 4 (principal) | provado (principal e subrelatório) |  |
 | 8 | rotulo | sim | aprovado | ATENDENTE | ASESOR | 1 (sub) | provado (principal e subrelatório) | Atendente do PT: "Asesor" proposto; alternativa "Vendedor" (decisao do usuario, D-07). D-07: Atendente = Asesor (aprovado). |
 | 9 | rotulo | sim | aprovado | Atendente: {documento.atendente_id} - {documento.atendente_razao_social} | Asesor: {documento.atendente_id} - {documento.atendente_razao_social} | 1 (principal) | provado (principal e subrelatório) | Atendente do PT: "Asesor" proposto; alternativa "Vendedor" (decisao do usuario, D-07). D-07: Atendente = Asesor (aprovado). |
@@ -132,9 +132,9 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 107 | manter | nao F | manter | INSCRIÇÃO ESTADUAL | (igual) | 3 (principal) | - | D-03: manter sem tradução (rejeitado/manter); reavaliar quando o cliente confirmar como preenche o campo. |
 | 108 | titulo | sim | aprovado | ITENS/SERVIÇOS NÃO APROVADOS | ÍTEMS/SERVICIOS NO APROBADOS | 2 (sub) | provado (principal e subrelatório) |  |
 | 109 | rotulo | nao | igual | KM | (igual) | 4 (sub) | provado (principal e subrelatório) |  |
-| 110 | rotulo | sim | proposto | L.B. % | G.B. % | 19 (principal,sub) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 111 | rotulo | sim D | proposto | L.B.$ | G.B.$ | 19 (principal,sub) | provado (principal e subrelatório) | Sigla L.B.$ (Lucro Bruto) proposta como G.B.$ (Ganancia Bruta); L.B.% como G.B.%. PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 112 | legenda | sim | proposto | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario | 19 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 110 | rotulo | sim | aprovado | L.B. % | G.B. % | 19 (principal,sub) | provado (principal e subrelatório) | Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
+| 111 | rotulo | sim D | aprovado | L.B.$ | G.B.$ | 19 (principal,sub) | provado (principal e subrelatório) | Sigla L.B.$ (Lucro Bruto) proposta como G.B.$ (Ganancia Bruta); L.B.% como G.B.%. Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
+| 112 | legenda | sim | proposto | L.B.$ = Lucro Bruto Valor DESC. = Desconto V.V.U. = Valor Venda Unitario | G.B.$ = Valor Ganancia Bruta DESC. = Descuento V.V.U. = Valor Venta Unitario | 19 (principal) | provado (principal e subrelatório) |  |
 | 113 | rotulo | sim D | proposto | Lancto. | Asto. | 2 (principal) | provado (principal e subrelatório) |  |
 | 114 | rotulo | sim | aprovado | LAUDO: {documento_manutencao.diagnostico} | DIAGNÓSTICO: {documento_manutencao.diagnostico} | 3 (sub) | provado (principal e subrelatório) | "Laudo": DIAGNÓSTICO proposto; alternativa "Informe técnico". D-15: aprovado. |
 | 115 | rotulo | sim | aprovado | LAUDO: {objeto_manutencao.diagnostico} | DIAGNÓSTICO: {objeto_manutencao.diagnostico} | 1 (sub) | provado (principal e subrelatório) | "Laudo": DIAGNÓSTICO proposto; alternativa "Informe técnico". D-15: aprovado. |
@@ -143,7 +143,7 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 118 | titulo | sim | aprovado | Lucratividade | Rentabilidad | 18 (principal) | provado (principal e subrelatório) |  |
 | 119 | titulo | sim | aprovado | Lucratividade (veículos) | Rentabilidad (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
 | 120 | rotulo | sim | aprovado | Lucratividade: | Rentabilidad: | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 121 | rotulo | nao | igual | M.P.V | (igual) | 19 (sub) | provado (principal e subrelatório) | Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...). |
+| 121 | rotulo | nao | igual | M.P.V | (igual) | 19 (sub) | provado (principal e subrelatório) | Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...). Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
 | 122 | rotulo | nao | igual | MARCA | (igual) | 3 (sub) | provado (principal e subrelatório) |  |
 | 123 | rotulo | nao D | igual | Marca Marca | (igual) | 1 (principal) | provado (principal e subrelatório) |  |
 | 124 | rotulo | nao | igual | Modelo: {objeto_manutencao.modelo} | (igual) | 1 (sub) | provado (principal e subrelatório) |  |
@@ -209,7 +209,7 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 184 | titulo | sim | aprovado | RESUMO POR SITUAÇÃO | RESUMEN POR SITUACIÓN | 19 (sub) | provado (principal e subrelatório) |  |
 | 185 | titulo | sim | proposto | RESUMO POR VENDEDOR DA O.S. | RESUMEN POR VENDEDOR DE LA O.S. | 18 (sub) | provado (principal e subrelatório) |  |
 | 186 | titulo | sim | aprovado | RESUMO TOTAL POR DOCUMENTOS (OS) | RESUMEN TOTAL POR DOCUMENTOS (OS) | 18 (principal) | provado (principal e subrelatório) |  |
-| 187 | rotulo | duvida D | proposto | Rodapé do Veiculo manutenção | Pie del Vehículo mantenimiento | 18 (sub) | provado (principal e subrelatório) | Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir. Visibilidade (sonda): seção ReportFooterSection1 do subrelatório "Resumo Ticket Médio Veículo" e o objeto NÃ |
+| 187 | rotulo | sim | aprovado | Rodapé do Veiculo manutenção | Pie del Vehículo mantenimiento | 18 (sub) | provado (principal e subrelatório) | Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir. D-22: traduzir; confirmar na renderização do lote. |
 | 188 | rotulo | nao | igual | Saldo | (igual) | 2 (principal) | provado (principal e subrelatório) |  |
 | 189 | rotulo | nao | igual | Saldo Acumulado | (igual) | 1 (principal) | provado (principal e subrelatório) |  |
 | 190 | rotulo | nao | igual | SALDO ACUMULADO | (igual) | 1 (principal) | provado (principal e subrelatório) |  |
@@ -234,11 +234,11 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 209 | rotulo | sim | aprovado | Telefone: {documento.empresa_celular} | Teléfono: {documento.empresa_celular} | 1 (principal) | provado (principal e subrelatório) |  |
 | 210 | rotulo | sim | aprovado | Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra} | Teléfono: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra} | 3 (principal) | provado (principal e subrelatório) |  |
 | 211 | rotulo | sim | aprovado | Telefone: {documento.pessoa_telefone} - Telefone Celular: {documento.pessoa_celular} | Teléfono: {documento.pessoa_telefone} - Teléfono Celular: {documento.pessoa_celular} | 1 (principal) | provado (principal e subrelatório) |  |
-| 212 | rotulo | duvida D | proposto | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | 19 (sub) | provado (principal e subrelatório) | "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 213 | rotulo | sim | proposto | Ticket Médio S/Lucro: | Ticket Promedio S/Ganancia: | 1 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 212 | rotulo | duvida D | proposto | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | 19 (sub) | provado (principal e subrelatório) | "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). |
+| 213 | rotulo | sim | aprovado | Ticket Médio S/Lucro: | Ticket Promedio S/Ganancia: | 1 (principal) | provado (principal e subrelatório) |  |
 | 214 | rotulo | sim | aprovado | Ticket Médio S/Venda: | Ticket Promedio S/Venta: | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 215 | rotulo | sim | proposto | Ticket médio sobre lucro (OS) | Ticket promedio sobre ganancia (OS) | 18 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 216 | rotulo | sim | proposto | Ticket médio sobre lucro (veículos) | Ticket promedio sobre ganancia (vehículos) | 18 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 215 | rotulo | sim | aprovado | Ticket médio sobre lucro (OS) | Ticket promedio sobre ganancia (OS) | 18 (principal) | provado (principal e subrelatório) |  |
+| 216 | rotulo | sim | aprovado | Ticket médio sobre lucro (veículos) | Ticket promedio sobre ganancia (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
 | 217 | rotulo | sim | aprovado | Ticket médio sobre venda (OS) | Ticket promedio sobre venta (OS) | 18 (principal) | provado (principal e subrelatório) |  |
 | 218 | rotulo | sim | aprovado | Ticket médio sobre venda (veículos) | Ticket promedio sobre venta (vehículos) | 18 (principal) | provado (principal e subrelatório) |  |
 | 219 | rotulo | nao | igual | Tipo | (igual) | 2 (principal) | provado (principal e subrelatório) |  |
@@ -285,13 +285,13 @@ Tradução: sim 222 | não (igual ou manter) 105 | em dúvida 3.
 | 260 | rotulo | nao D | igual | V.C.U. | (igual) | 19 (principal) | provado (principal e subrelatório) |  |
 | 261 | rotulo | nao | igual | V.P.A | (igual) | 19 (sub) | provado (principal e subrelatório) |  |
 | 262 | rotulo | nao | igual | V.P.V | (igual) | 19 (sub) | provado (principal e subrelatório) |  |
-| 263 | legenda | sim | proposto | V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo | 1 (principal) | provado (principal e subrelatório) |  |
+| 263 | legenda | sim | proposto | V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo | 1 (principal) | provado (principal e subrelatório) |  |
 | 264 | rotulo | nao | igual | V.V.B. | (igual) | 18 (principal,sub) | provado (principal e subrelatório) |  |
-| 265 | legenda | sim | proposto | V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo | 18 (principal) | provado (principal e subrelatório) |  |
-| 266 | rotulo | sim | proposto | V.V.L. | V.V.N. | 18 (principal,sub) | provado (principal e subrelatório) | V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto. |
-| 267 | legenda | sim D | proposto | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 18 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 265 | legenda | sim | proposto | V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo | V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo | 18 (principal) | provado (principal e subrelatório) |  |
+| 266 | rotulo | sim | aprovado | V.V.L. | V.V.N. | 18 (principal,sub) | provado (principal e subrelatório) | V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto. Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo). |
+| 267 | legenda | sim D | proposto | V.V.L. = Valor Venda Liquido L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.N. = Valor Venta Neto G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 18 (principal) | provado (principal e subrelatório) |  |
 | 268 | rotulo | nao | igual | V.V.T. | (igual) | 19 (principal,sub) | provado (principal e subrelatório) |  |
-| 269 | legenda | sim D | proposto | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 1 (principal) | provado (principal e subrelatório) | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 269 | legenda | sim D | proposto | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por Situação | V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. Por Situación | 1 (principal) | provado (principal e subrelatório) |  |
 | 270 | rotulo | nao | igual | V.V.U. | (igual) | 20 (principal) | provado (principal e subrelatório) |  |
 | 271 | legenda | sim | proposto | V.V.U. = Valor Venda Unitario | V.V.U. = Valor Venta Unitario | 1 (principal) | provado (principal e subrelatório) |  |
 | 272 | rotulo | nao | igual | VALOR | (igual) | 3 (sub) | provado (principal e subrelatório) |  |

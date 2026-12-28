@@ -64,10 +64,11 @@ O `PedidoCliente_NOVO.rpt` (feature 005, já entregue só em português) entra n
 - Texto fixo dentro de fórmula: ser literal de exibição (traduz) ou de lógica, como comparação ou condição (não traduz). Em dúvida, parar e perguntar (Princípio XIV c).
 - Texto traduzido mais longo que o português (corte ou estouro no objeto): reportar, sem ajustar largura sem aprovação.
 - Texto em subrelatório ou gráfico: entra sempre no inventário; só entra na tradução se houver caminho de edição PROVADO (prova registrada em `viabilidade.md`). Sem prova, vira item obrigatório em `duvidas.md` e o lote afetado não começa sem decisão do usuário.
+- Subrelatórios em seções suprimidas (que não imprimem, como "Resumo por Situação" e "SubOcultar" em `OrdemServicoDocumento`) são traduzidos com as mesmas tabelas; falha de edição NELES não marca PARCIAL: apenas reportar (decisão D-23).
 - Um `_ES` com subrelatório ou gráfico ainda em português fica marcado PARCIAL e NÃO conta como validado até aprovação do usuário por escrito, registrada no changelog.
 - Prova de viabilidade que falha (`ñ ¿ ¡`, literal em fórmula, parâmetro, acesso a subrelatório) ou contagem de subrelatórios divergente: item obrigatório em `duvidas.md`; o lote afetado não começa sem decisão do usuário.
 - Pull que traga `.rpt` novo ou alterado: reportar e refazer a linha de base de hashes antes de continuar (Princípio XIII b).
-- Nome de arquivo com possível nome de cliente (por exemplo `OrdemServico_Ocean`): perguntar ao usuário se é nome de cliente; não decidir sozinho (Princípio XIV a).
+- Nome de arquivo com possível nome de cliente: perguntar ao usuário se é nome de cliente; não decidir sozinho (Princípio XIV a). Resolvido no G1: `OrdemServico_Ocean` É nome de cliente e fica FORA do escopo (33 relatórios GERAIS).
 - Texto fixo que deve ser mantido (nome da empresa, valores vindos do banco, símbolo de moeda, formatos): classificado como "manter"; a moeda fica em real em todos os `_ES`; a única exceção autorizada é a versão `_ES_PESOS` de `OrdemServico` e de `Orcamento` (FR-020).
 - Relatório sem nenhum texto fixo traduzível: listado no inventário; a decisão de gerar ou não o `_ES` vai para `duvidas.md`.
 - Existir `<Nome>_ES.rpt` antes de gerar: não sobrescrever; vale a regra de regeneração com backup do XIV d.
@@ -120,7 +121,7 @@ O `PedidoCliente_NOVO.rpt` (feature 005, já entregue só em português) entra n
 - **SC-006**: 100% dos textos traduzidos que estouram ou cortam são reportados antes da entrega, e 0 larguras são ajustadas sem aprovação.
 - **SC-007**: Os 18 relatórios `OrdemServicoDocumento*` (base e 17 variações) usam a mesma tradução para os textos iguais, validada em cada um dos 18 arquivos.
 - **SC-008**: Antes de cada commit, 100% dos `.rpt` em português têm o hash conferido e idêntico à linha de base.
-- **SC-009**: O inventário lista 34 arquivos GERAIS; ao fim, existem 31 `_ES` (34 menos o não vigente de cada um dos 3 pares: Pedido, Extrato e Pagamentos) mais 2 `_ES_PESOS` (OrdemServico e Orcamento), 33 arquivos em espanhol no total, e nenhum `_ES` conta como validado se estiver PARCIAL sem aprovação escrita.
+- **SC-009**: O levantamento leu 34 arquivos; 33 estão no escopo GERAL (`OrdemServico_Ocean` é de cliente e saiu). Ao fim, existem 30 `_ES` (33 menos o não vigente de cada um dos 3 pares: Pedido, Extrato e Pagamentos) mais 2 `_ES_PESOS` (OrdemServico e Orcamento), 32 arquivos em espanhol no total, e nenhum `_ES` conta como validado se estiver PARCIAL sem aprovação escrita.
 - **SC-010**: 0 commits parciais de lote: cada lote é commitado inteiro depois de validado, ou nada é commitado.
 
 ## Assumptions
@@ -130,7 +131,8 @@ O `PedidoCliente_NOVO.rpt` (feature 005, já entregue só em português) entra n
 - Decisões do usuário (2026-12-28): o espanhol é o do **Uruguai** (espanhol rioplatense/uruguaio; moeda peso uruguaio e termos locais de documentos e impostos a propor no glossário); **não há ordem de prioridade entre módulos** (a ordem dos lotes será proposta no plano e aprovada por ele); o **`PedidoCliente_NOVO` entra agora**, e o vigente desse par é o `_NOVO` (o `PedidoCliente.rpt` original não é traduzido).
 - O glossário não existe ainda e será criado nesta feature a partir dos textos reais; vale só depois de aprovado pelo usuário. É rastreado pelo git e commitado conforme o Princípio XIII(a) e (d), emendado na v1.7.0 (já gravada e enviada ao remoto).
 - Os relatórios em português existentes foram entregues e validados em features anteriores; esta feature os trata como "versão em português vigente, final e validada" (Princípio XIV d), sem nova alteração neles.
-- `OrdemServico_Ocean` está em `Relatórios Padrões` e foi levantado como GERAL; a pergunta se "Ocean" é nome de cliente vai para `duvidas.md`.
+- `OrdemServico_Ocean` (em `Relatórios Padrões`) foi levantado, mas o usuário confirmou no G1 que "Ocean" é nome de cliente: fica fora do escopo e não é traduzido nem alterado (D-04).
+- O PDF `REFERENCIAS\59821d30-cbfa-4399-9e4d-fd9c046d9c63.pdf` é a saída de `OrdemServicoCliente.rpt` (D-19).
 - Decisão do usuário sobre moeda: todos os `_ES` mantêm o real (símbolo e formato inalterados). Exceção: `OrdemServico` e `Orcamento` também têm `_ES_PESOS`, só com símbolo e formato de moeda trocados, sem conversão de valores (FR-020). Formatos de data e número continuam inalterados.
 - Autorização no Princípio XIV (v1.7.0, gravada em 2026-12-28 e enviada ao remoto): o XIV(d) aceita a variante `<Nome>_ES_<MOEDA>.rpt` só para relatórios designados na spec da feature; o XIV(b) e o XIV(f) abrem a exceção de símbolo e formato de moeda, sem converter valores e sem alterar fórmulas, campos ou ligações. Designação desta feature, feita pelo usuário: `OrdemServico` e `Orcamento`, com a variante `_ES_PESOS`. Antes de gerar qualquer `_ES_PESOS`, conferir a versão da constituição (v1.7.0 ou posterior).
 - Termos regionais (orçamento, nota, impostos, CNPJ/CPF etc.) devem seguir o uso do Uruguai e cada termo vai ao glossário para aprovação; termos fiscais brasileiros sem equivalente uruguaio vão para `duvidas.md`.

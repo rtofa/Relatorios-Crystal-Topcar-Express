@@ -46,3 +46,6 @@ Gerado a partir de `evidence/raw/*.json` (probe-textos-es.ps1, x86, cópia tempo
 ## Exclusões conferidas
 
 Fora do inventário, conforme a constituição: pastas de cliente (ALIBERTI, RENOVACAR, BRAKE SISTEMA ANTIGO), `NAO USADO` (não existe na raiz hoje), `BACKUPS`, `REFERENCIAS`, arquivos `*_ES.rpt` (nenhum existe) e arquivos com nome de cliente no nome (nenhum evidente; `OrdemServico_Ocean` vai para `duvidas.md`).
+
+---
+**Nota (G1, rodada 2, D-04)**: `OrdemServico_Ocean` é nome de cliente e saiu do escopo: 33 relatórios GERAIS, 30 `_ES` + 2 `_ES_PESOS`. O levantamento leu 34 arquivos; o Ocean continua nas contagens brutas desta evidência, mas não tem tabela de substituição nem lote.

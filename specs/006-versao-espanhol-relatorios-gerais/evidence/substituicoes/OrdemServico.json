@@ -227,6 +227,13 @@
    "id": 104
   },
   {
+   "local": "subrelatorio:Apontamentos",
+   "objeto": "Text3",
+   "texto_pt": "Apontamentos",
+   "es": "Registros de trabajo",
+   "id": 5
+  },
+  {
    "local": "subrelatorio:CondicoesPagamento",
    "objeto": "Text18",
    "texto_pt": "Condições de Pagamento: {documento_parcela.condicao_pagamento_nome}",
@@ -416,13 +423,6 @@
    "texto_pt": "Prezado cliente, informamos que as peças aplicadas em seu veículo quando fornecidas pela nossa empresa serão dadas as garantias de fábrica. Peças adquiridas em concessionárias tem garantia de 3 meses (vide manual de garantia). Não será dado garantia nos serviços executados quando as peças aplicadas forem fornecidas pelo cliente. A garantia se estende somente para as peças trocadas nesta ordem de serviço, ficando as demais em observação. Entende-se por garantia de fábrica o prazo de validade da peça aplicada que se inicia a partir da data de sua aplicação, ou a quilometragem máxima garantida pelo fabricante ou a que ocorrer primeiro.",
    "es": "Estimado cliente, le informamos que los repuestos aplicados en su vehículo, cuando son suministrados por nuestra empresa, cuentan con garantía de fábrica. Los repuestos adquiridos en concesionarias tienen garantía de 3 meses (ver manual de garantía). No se otorgará garantía en los servicios realizados cuando los repuestos aplicados sean suministrados por el cliente. La garantía se extiende únicamente a los repuestos cambiados en esta orden de servicio, quedando los demás en observación. Se entiende por garantía de fábrica el plazo de validez del repuesto aplicado, que comienza a partir de la fecha de su aplicación, o el kilometraje máximo garantizado por el fabricante, lo que ocurra primero.",
    "id": 152
-  },
-  {
-   "local": "subrelatorio:Apontamentos",
-   "objeto": "Text3",
-   "texto_pt": "Apontamentos",
-   "es": "Anotaciones",
-   "id": 5
   },
   {
    "local": "subrelatorio:Itens",

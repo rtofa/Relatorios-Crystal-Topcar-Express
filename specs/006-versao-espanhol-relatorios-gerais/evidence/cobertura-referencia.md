@@ -1,6 +1,6 @@
 # Cobertura: PDF de referência × glossário (feature 006)
 
-Arquivo pedido: `REFERENCIAS\OrdemServicoCliente_exemplo.pdf` **não existe** na pasta (há 3 PDFs: `59821d30-cbfa-4399-9e4d-fd9c046d9c63.pdf`, `DRE 012026 Agro AR Jardim v2.pdf`, `Impresso- ExtratoCaixaBanco.pdf`). Usei o `59821d30-….pdf` (5 páginas, "Relatório de Ordem de Serviço Agrupado por Cliente", que corresponde ao OrdemServicoCliente). **Confirme se é esse o exemplo**. O PDF não é commitado nem copiado; nenhum dado de cliente foi gravado aqui.
+Arquivo pedido: `REFERENCIAS\OrdemServicoCliente_exemplo.pdf` **não existe** na pasta (há 3 PDFs: `59821d30-cbfa-4399-9e4d-fd9c046d9c63.pdf`, `DRE 012026 Agro AR Jardim v2.pdf`, `Impresso- ExtratoCaixaBanco.pdf`). O `59821d30-cbfa-4399-9e4d-fd9c046d9c63.pdf` (5 páginas) é a saída de `OrdemServicoCliente.rpt` (confirmado pelo usuário, D-19). O PDF não é commitado nem copiado; nenhum dado de cliente foi gravado aqui.
 
 ## Os 8 itens que você listou
 

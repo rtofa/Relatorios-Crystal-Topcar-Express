@@ -1,6 +1,7 @@
 ---
 
 description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios GERAIS"
+
 ---
 
 # Tasks: Versão em espanhol (_ES) dos relatórios GERAIS existentes
@@ -26,6 +27,15 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 - **G4** (T001, T022, T026, T032, T038): pull `--ff-only`, árvore conforme o XIII(a) (só `specs/006-...` e o glossário em edição), backup confirmado. Pull que traga `.rpt`: reportar e refazer a linha de base (XIII b).
 - **G5** (validação de cada lote): XIV f. Falha de validação, estouro não aprovado ou termo fora do glossário ⇒ PARAR, não commitar NADA do lote, reportar e perguntar. Sem commit parcial por iniciativa própria (FR-015).
 
+
+**Decisões do usuário no G1 (rodadas 1 e 2)** (valem para todos os lotes):
+- Escopo: 33 relatórios GERAIS (`OrdemServico_Ocean` é de cliente e fica fora, D-04); 30 `_ES` + 2 `_ES_PESOS`. Vigentes: `ExtratoCaixaBanco_NOVO`, `PedidoCliente_NOVO`; `PagamentosContaContabil_NOVO` é gerado POR ÚLTIMO e só depois de o usuário confirmar que está definitivo (D-02).
+- D-14: pode alargar o PRÓPRIO objeto de texto até o espaço livre, sem sobrepor outro objeto nem passar da margem da página; qualquer outra solução (fonte menor, mexer em objeto vizinho): perguntar. Reportar todo alargamento (ex.: "REGISTROS DE TRABAJO").
+- D-23: subrelatórios em seções suprimidas também são traduzidos com as mesmas tabelas; falha de edição neles NÃO marca PARCIAL: apenas reportar.
+- D-22: traduzir "Rodapé do Veiculo manutenção" e confirmar na renderização do lote. D-09/D-21: verificar na renderização se `{@Titulo}` e `{@Filtro}` são sobrescritos pelo aplicativo e reportar.
+- D-17 ("Verdadeiro", campo booleano `{@cabpagamento}`): NÃO traduzir nem alterar o formato do campo; D-17 e D-20 vão para uma feature de português (`evidence/achados-pt.md`).
+- D-10: `{@GrupoLancamento}` traduzido mantendo os prefixos "1:" e "2:"; a validação prova mesma ordem e mesmos grupos.
+
 ---
 
 ## Phase 1: Setup
@@ -49,12 +59,12 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 ## Phase 3: User Story 1 — Levantamento somente leitura e proposta de glossário (P1) 🎯 MVP
 
 **Objetivo**: inventário, classificação, glossário proposto, viabilidade e `duvidas.md`, sem alterar nenhum `.rpt`.
-**Teste independente**: 34 arquivos no inventário; todo texto com exatamente uma classe; glossário sem repetições; hashes idênticos à linha de base; nenhum `_ES` criado (SC-001 a SC-004).
+**Teste independente**: 34 arquivos no inventário (33 no escopo após D-04); todo texto com exatamente uma classe; glossário sem repetições; hashes idênticos à linha de base; nenhum `_ES` criado (SC-001 a SC-004).
 
 - [X] T009 [US1] Rodar `probe-textos-es.ps1` em x86 nos arquivos de VENDAS (Comissao OS, Orcamentos, Ordens de Servicos, Pedidos incluindo `PedidoCliente_NOVO.rpt`) gravando `evidence/raw/` (FR-002, FR-003).
 - [X] T010 [P] [US1] Rodar a sondagem em FINANCEIRO (ExtratoCaixaBanco e `_NOVO`, PagamentosContaContabil e `_NOVO`) e em Relatórios Padrões (EstoqueSaldoFamilia, OrdemServico, OrdemServicoModelo2, OrdemServicoOficina, OrdemServico_Ocean) gravando `evidence/raw/`.
 - [X] T011 [US1] Recontar subrelatórios e gráficos por arquivo (a contagem anterior era inconsistente) e confirmar, por hash do conjunto de textos e fórmulas, que as 18 `OrdemServicoDocumento*` são idênticas ou listar as diferenças por arquivo (ex.: `_DataEmissao` e `_EmissaoCliente` com 6 literais contra 4); registrar em `evidence/subrelatorios.md` (`RelatorioGeral.qtd_subrelatorios`, `RelatorioGeral.grupo_modelo`). Qualquer divergência entra no gate T018.
-- [X] T012 [US1] Gerar `evidence/inventario.md` com pasta, nome, classificação GERAL/CLIENTE, lista de clientes afetados (por relatório, para o G1), vigente (`RelatorioGeral.vigente`: a perguntar em Extrato e Pagamentos; `_NOVO` em Pedido), contagens e totais por módulo. Total esperado: 34 arquivos, 31 `_ES` e 2 `_ES_PESOS` ao fim (33 em espanhol; 34 menos o não vigente dos 3 pares, mais as 2 variantes em pesos). Confirmar que nenhum `*_ES.rpt` existe (FR-002, SC-001, SC-009; Princípio II).
+- [X] T012 [US1] Gerar `evidence/inventario.md` com pasta, nome, classificação GERAL/CLIENTE, lista de clientes afetados (por relatório, para o G1), vigente (`RelatorioGeral.vigente`: a perguntar em Extrato e Pagamentos; `_NOVO` em Pedido), contagens e totais por módulo. Total esperado: 34 arquivos, 30 `_ES` e 2 `_ES_PESOS` ao fim (33 em espanhol; 34 menos o não vigente dos 3 pares, mais as 2 variantes em pesos). Confirmar que nenhum `*_ES.rpt` existe (FR-002, SC-001, SC-009; Princípio II).
 - [X] T013 [US1] Gerar `evidence/classificacao.md`: uma das 8 classes por texto (rótulo, título, legenda, parâmetro, literal de exibição, literal de lógica, gráfico, **manter**: nome da empresa, valores do banco, símbolo de moeda e formatos; a moeda continua em real, exceto nas variantes `_ES_PESOS` de `OrdemServico` e `Orcamento`, FR-020); todo literal de fórmula analisado pelo uso real (aparece no PDF ou participa de condição ou chave); dúvidas marcadas (`TextoFixo.classe`, `TextoFixo.traduzir`; FR-005, SC-002).
 - [X] T014 [US1] Executar as provas de T007 em rascunho e registrar resultado e hash do rascunho em `evidence/viabilidade.md`: provado, não provado ou impossível por tipo (`TextoFixo.editavel`; FR-007). O resultado "não provado" NÃO é tratado aqui: vai ao gate T018.
 - [X] T015 [US1] Estimar estouro: comprimento aproximado do texto em espanhol contra a largura de cada objeto (twips); listar candidatos em `evidence/viabilidade.md` (FR-007, SC-006).
@@ -92,8 +102,8 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 
 ### Lote 2: Relatórios Padrões (inclui `OrdemServico_ES_PESOS`)
 
-- [ ] T032 [US2] Gate G4 e backup do PT vigente dos 5 arquivos (EstoqueSaldoFamilia, OrdemServico, OrdemServicoModelo2, OrdemServicoOficina, OrdemServico_Ocean) em `BACKUPS\Relatórios Padrões\`, com as mesmas verificações de T026 (pull `--ff-only`, árvore, rebaseline se o pull trouxer `.rpt`, tamanho e hash idênticos, sem backup não gera). Se `OrdemServico_Ocean` for confirmado como nome de cliente, sair do lote (XIV a).
-- [ ] T033 [US2] Preparar dados fictícios do lote (EstoqueSaldoFamilia e as 4 variantes de OrdemServico; reutilizar `build-os-testdata.py` e criar o que faltar).
+- [ ] T032 [US2] Gate G4 e backup do PT vigente dos 4 arquivos (EstoqueSaldoFamilia, OrdemServico, OrdemServicoModelo2, OrdemServicoOficina; `OrdemServico_Ocean` é de cliente e está FORA, D-04) em `BACKUPS\Relatórios Padrões\`, com as mesmas verificações de T026 (pull `--ff-only`, árvore, rebaseline se o pull trouxer `.rpt`, tamanho e hash idênticos, sem backup não gera).
+- [ ] T033 [US2] Preparar dados fictícios do lote (EstoqueSaldoFamilia e as 3 variantes de OrdemServico (OrdemServico, Modelo2, Oficina); reutilizar `build-os-testdata.py` e criar o que faltar).
 - [ ] T034 [US2] Gerar os `_ES` (parâmetros só se a prova T014 permitir; senão registrar PENDENTE e perguntar; subrelatórios conforme a decisão de `duvidas.md`; sem commit). Gerar também `OrdemServico_ES_PESOS.rpt` do PT vigente (não do `_ES`), com a decisão de moeda do G1, SOMENTE depois de conferir a versão da constituição (v1.7.0 ou posterior); se a prova T014 (e) não passou, PARAR e perguntar. `OrdemServico.rpt` fica em Relatórios Padrões, portanto a PESOS é gerada neste lote e não no de Vendas.
 - [ ] T035 [US2] Validar PT x ES do lote (G5) com dados fictícios, incluindo `OrdemServico_ES_PESOS` (mesmos números, só o símbolo e o formato de moeda mudam), conferir o hash de todos os `.rpt` PT e gravar `evidence/lote-padroes.md`; mesma regra de parada e de PARCIAL de T029.
 - [ ] T036 [US2] Changelog (uma entrada por `_ES`), conformidade, entrega sem envio.
@@ -123,7 +133,7 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 
 ## Phase 6: Polish e encerramento
 
-- [ ] T047 Revisão de conformidade final (Princípios I a XIV) em `evidence/conformidade.md`, incluindo "versão em espanhol gerada e validada" para todos os GERAIS (31 `_ES` e 2 `_ES_PESOS`; PARCIAL só com aprovação escrita; confirmar que a constituição estava na v1.7.0 ou posterior antes das PESOS) e verificação de que nenhum `.rpt` de cliente, NAO USADO ou REFERENCIAS foi tocado (SC-009).
+- [ ] T047 Revisão de conformidade final (Princípios I a XIV) em `evidence/conformidade.md`, incluindo "versão em espanhol gerada e validada" para todos os GERAIS (30 `_ES` e 2 `_ES_PESOS`; PARCIAL só com aprovação escrita; confirmar que a constituição estava na v1.7.0 ou posterior antes das PESOS) e verificação de que nenhum `.rpt` de cliente, NAO USADO ou REFERENCIAS foi tocado (SC-009).
 - [ ] T048 Conferir o hash de todos os `.rpt` PT contra a linha de base (só os `_ES` novos aparecem) e gravar `evidence/hash-depois-final.txt`.
 - [ ] T049 [P] Atualizar `..\tools\README.md` e `.specify/memory/glossario-es.md` (versão final aprovada e termos adicionados por aprovação durante os lotes).
 - [ ] T050 Commit e push finais dos documentos da spec e do glossário por caminho (`docs: spec, plano, tarefas e evidências da feature 006 (feature 006)`; sem PDFs de dados reais).

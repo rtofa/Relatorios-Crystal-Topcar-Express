@@ -32,7 +32,7 @@ Provas feitas SOMENTE em cópias de rascunho em `..\tools\rascunho-es\` (fora de
 
 ## Candidatos a estouro (estimativa)
 
-Critério: texto fixo ES com largura estimada acima de 98% da largura do objeto e maior que o PT; para textos com campo embutido, acréscimo de mais de 200 twips só na parte fixa. Total de ocorrências sinalizadas: 145 em 26 textos distintos.
+Critério: texto fixo ES com largura estimada acima de 98% da largura do objeto e maior que o PT; para textos com campo embutido, acréscimo de mais de 200 twips só na parte fixa. Total de ocorrências sinalizadas: 146 em 27 textos distintos.
 
 | Texto PT | ES proposto | Largura do objeto (twips) | PT estim. | ES estim. | Situação | Ocorrências (arquivo/objeto) |
 |---|---|---|---|---|---|---|
@@ -55,6 +55,7 @@ Critério: texto fixo ES com largura estimada acima de 98% da largura do objeto 
 | Data Inicial: | Fecha Inicial: | 870 | 814 | 889 | estoura | ComissoesLiquido/Text3 |
 | Preço de Custo | Precio de Costo | 930 | 1072 | 1114 | estoura | EstoqueSaldoFamilia/Text14 |
 | VALOR ENTRADA | VALOR DE ENTRADA | 1425 | 1252 | 1492 | estoura | ExtratoCaixaBanco_NOVO/Text12 |
+| V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Vei | V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehí | 2400 | 6312 | 6327 | estoura | OrdemServicoCliente/Text50 |
 | V.V.T. = Valor Venda Total L.B.% = Lucro Bruto Percentual Q.D.S. = Qtde Doc. Por | V.V.T. = Valor Venta Total G.B.% = Ganancia Bruta Porcentual C.D.S. = Cant. Doc. | 2520 | 6662 | 7007 | estoura | OrdemServicoCliente/Text7 |
 | Cidade: {documento.empresa_municipio} - Estado: {documento.empresa_uf} - CEP: {@ | Ciudad: {documento.empresa_municipio} - Departamento: {documento.empresa_uf} - C | 8925 | 1740 | 2820 | campo embutido: +1080 twips fixos | OrdemServicoModelo2/Text29 |
 | Site: {documento.empresa_site} | Sitio web: {documento.empresa_site} | 2430 | 296 | 682 | campo embutido: +386 twips fixos | OrdemServicoModelo2/Text31 |

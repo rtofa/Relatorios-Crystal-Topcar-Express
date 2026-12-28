@@ -32,6 +32,20 @@
   },
   {
    "local": "principal",
+   "objeto": "Text23",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
    "objeto": "Text21",
    "texto_pt": "        Cod.  -   Produto",
    "es": "Cód. - Producto",
@@ -46,6 +60,20 @@
   },
   {
    "local": "principal",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
    "objeto": "Text10",
    "texto_pt": "    Cod.  -   Cliente",
    "es": "Cód. - Cliente",
@@ -53,10 +81,38 @@
   },
   {
    "local": "principal",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "principal",
    "objeto": "Text19",
    "texto_pt": "Totalizadores:",
    "es": "Totales:",
    "id": 252
+  },
+  {
+   "local": "principal",
+   "objeto": "Text31",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "principal",
+   "objeto": "Text33",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
   },
   {
    "local": "principal",
@@ -116,6 +172,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text59",
+   "texto_pt": "Ticket Médio S/Lucro:",
+   "es": "Ticket Promedio S/Ganancia:",
+   "id": 213
+  },
+  {
+   "local": "principal",
    "objeto": "Text60",
    "texto_pt": "Ticket Médio S/Venda:",
    "es": "Ticket Promedio S/Venta:",
@@ -144,6 +207,20 @@
   },
   {
    "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text2",
    "texto_pt": "ATENDENTE",
    "es": "ASESOR",
@@ -158,10 +235,38 @@
   },
   {
    "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text19",
    "texto_pt": "Totalizadores:",
    "es": "Totales:",
    "id": 252
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
@@ -172,10 +277,38 @@
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text19",
    "texto_pt": "Totalizadores:",
    "es": "Totales:",
    "id": 252
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
@@ -190,6 +323,20 @@
    "texto_pt": "VEÍCULO - PLACA",
    "es": "VEHÍCULO - MATRÍCULA",
    "id": 288
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text9",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo Ticket Médio Veículo",
+   "objeto": "Text10",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
@@ -235,10 +382,38 @@
   },
   {
    "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text46",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text45",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text2",
    "texto_pt": "SITUAÇÃO",
    "es": "SITUACIÓN",
    "id": 200
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text43",
+   "texto_pt": "L.B. %\n",
+   "es": "G.B. %",
+   "id": 110
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text41",
+   "texto_pt": "L.B.$\n",
+   "es": "G.B.$",
+   "id": 111
   },
   {
    "local": "subrelatorio:Resumo por Situação",
@@ -260,7 +435,7 @@
    "local": "principal",
    "objeto": "Text50",
    "texto_pt": "V.P.V.    =    Venda Por Veiculo\nV.P.A.    =    Veiculo por Atendente\nM.P.V.   =    Media Por Veiculo\n",
-   "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+   "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
    "id": 263
   },
   {
@@ -286,38 +461,10 @@
   },
   {
    "local": "principal",
-   "objeto": "Text23",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "principal",
-   "objeto": "Text17",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "principal",
    "objeto": "Text25",
    "texto_pt": "QTD.",
    "es": "CANT.",
    "id": 167
-  },
-  {
-   "local": "principal",
-   "objeto": "Text46",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "principal",
-   "objeto": "Text45",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
   },
   {
    "local": "principal",
@@ -328,38 +475,10 @@
   },
   {
    "local": "principal",
-   "objeto": "Text43",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "principal",
-   "objeto": "Text41",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "principal",
    "objeto": "Text22",
    "texto_pt": "QTD.",
    "es": "CANT.",
    "id": 167
-  },
-  {
-   "local": "principal",
-   "objeto": "Text31",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "principal",
-   "objeto": "Text33",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
   },
   {
    "local": "principal",
@@ -369,46 +488,11 @@
    "id": 167
   },
   {
-   "local": "principal",
-   "objeto": "Text59",
-   "texto_pt": "Ticket Médio S/Lucro:",
-   "es": "Ticket Promedio S/Ganancia:",
-   "id": 213
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text46",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text45",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text5",
    "texto_pt": "Q.V.A",
    "es": "C.V.A",
    "id": 164
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text43",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text41",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
   },
   {
    "local": "subrelatorio:Resumo Atendente",
@@ -419,66 +503,10 @@
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
-   "objeto": "Text46",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Condição de Pagamento",
-   "objeto": "Text45",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text2",
    "texto_pt": "COND. DE PAGAMENTO",
    "es": "COND. DE PAGO",
    "id": 39
-  },
-  {
-   "local": "subrelatorio:Resumo Condição de Pagamento",
-   "objeto": "Text43",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Condição de Pagamento",
-   "objeto": "Text41",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "subrelatorio:Resumo Ticket Médio Veículo",
-   "objeto": "Text46",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Ticket Médio Veículo",
-   "objeto": "Text45",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "subrelatorio:Resumo Ticket Médio Veículo",
-   "objeto": "Text9",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo Ticket Médio Veículo",
-   "objeto": "Text10",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
@@ -489,38 +517,10 @@
   },
   {
    "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text46",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text45",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text5",
    "texto_pt": "Q.D.S",
    "es": "C.D.S",
    "id": 163
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text43",
-   "texto_pt": "L.B. %\n",
-   "es": "G.B. %",
-   "id": 110
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text41",
-   "texto_pt": "L.B.$\n",
-   "es": "G.B.$",
-   "id": 111
   },
   {
    "local": "subrelatorio:Resumo por Situação",

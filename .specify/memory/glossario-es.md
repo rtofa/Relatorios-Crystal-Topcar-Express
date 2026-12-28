@@ -1,4 +1,4 @@
-# Glossário ES (Uruguai) - versão 2 (após respostas do G1), atualizado em 2026-12-28 (T021)
+# Glossário ES (Uruguai) - versão 3 (após as respostas do G1, rodada 2), atualizado em 2026-12-28
 
 País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10). Gerado a partir dos textos reais de 34 relatórios GERAIS.
 
@@ -6,14 +6,15 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 
 | Estado | Significado | Termos (fragmentos) | Textos de objeto |
 |---|---|---|---|
-| aprovado | Usado na geração | 135 | 189 |
-| proposto | Volta para sua aprovação (terá nova versão do glossário) | 11 | 36 |
+| aprovado | Usado na geração | 140 | 198 |
+| proposto | Volta para sua aprovação (terá nova versão do glossário) | 6 | 27 |
 | manter (rejeitado) | D-03: sem tradução por enquanto | - | 32 |
 | igual | Mesmo texto em espanhol | - | 73 |
 
-**Critério de aprovação aplicado**: aprovado = termo não tocado pelas suas correções, sem dúvida aberta, que não é sigla nem termo fiscal; ou termo cujo ES você ditou nas respostas (UF → Dpto., CEP → Cód. Postal, Cidade/Município → Ciudad, Estado → Departamento, Asesor, DIAGNÓSTICO, Cierre). Todo o resto está `proposto`.
+**Critério de aprovação**: aprovado = termo que você aprovou (explicitamente ou por não ser tocado pelas suas correções, sem dúvida, sem ser sigla/fiscal) ou cujo ES você ditou. Na rodada 2 passaram a aprovado SÓ: Registros de trabajo / REGISTROS DE TRABAJO, G.B.$ e G.B.% (Ganancia), V.V.N., Media Por Vehículo (M.P.V.) e Pie del Vehículo mantenimiento. Todo o resto que estava proposto continua proposto (tabela curta em `evidence/pendentes-aprovacao.md`).
 
-**Pendências suas neste glossário**: (1) Lucro Bruto: Ganancia (G.B.) ou Utilidad (U.B.), em todo o glossário; (2) "Apontamentos": "Anotaciones" ou "Registros de trabalho"; (3) "Rodapé do Veiculo manutenção": confirmar se imprime; (4) `OrdemServico_Ocean` é nome de cliente? (D-04, em duvidas.md).
+**Escopo**: 33 relatórios GERAIS (`OrdemServico_Ocean` é de cliente e saiu, D-04; ele ainda entra nas contagens de "arquivos" porque o levantamento leu 34).
+
 
 ## 1. Termos e frases
 
@@ -26,7 +27,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 5 | : : : : : : : : : : ITENS/SERVIÇOS NÃO APROVADOS : : : : : : : : : : | : : : : : : : : : : ÍTEMS/SERVICIOS NO APROBADOS : : : : : : : : : : | 1 | 3 |  | aprovado |  |
 | 6 | [Classificação: | [Clasificación: | 2 | 2 |  | aprovado |  |
 | 7 | ANO | AÑO | 2 | 22 | ANO → AÑO; Ano: → Año: | aprovado |  |
-| 8 | Apontamentos | Anotaciones | 2 | 3 | Apontamentos → Anotaciones; APONTAMENTOS → ANOTACIONES | proposto | DÚVIDA "Apontamentos" (registros de trabalho da OS): "Anotaciones" proposto; confirmar o sentido. Idem (maiusculas). |
+| 8 | Apontamentos | Registros de trabajo | 2 | 3 | Apontamentos → Registros de trabajo; APONTAMENTOS → REGISTROS DE TRABAJO | aprovado | "Apontamentos" (registros de trabalho da OS): "Anotaciones" proposto; confirmar o sentido. Idem (maiusculas). |
 | 9 | Assinatura do cliente | Firma del cliente | 1 | 4 |  | aprovado |  |
 | 10 | ATENDENTE | ASESOR | 3 | 5 | ATENDENTE → ASESOR; Atendente: → Asesor: | aprovado | Atendente do PT: "Asesor" proposto; alternativa "Vendedor" (decisao do usuario, D-07). Atendente do PT: "Asesor" proposto; alternativa "Vendedor" (decisao do usuario, D-07). Aqui o campo ligado e vendedor_id. |
 | 11 | AVARIAS: | DAÑOS: | 2 | 4 |  | aprovado |  |
@@ -108,7 +109,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 87 | RESUMO POR SITUAÇÃO | RESUMEN POR SITUACIÓN | 1 | 19 |  | aprovado |  |
 | 88 | RESUMO POR VENDEDOR DA O.S. | RESUMEN POR VENDEDOR DE LA O.S. | 1 | 18 |  | proposto |  |
 | 89 | RESUMO TOTAL POR DOCUMENTOS (OS) | RESUMEN TOTAL POR DOCUMENTOS (OS) | 1 | 18 |  | aprovado |  |
-| 90 | Rodapé do Veiculo manutenção | Pie del Vehículo mantenimiento | 1 | 18 |  | proposto | DÚVIDA Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir. Visibilidade (sonda): seção ReportFooterSection1 do subrelatório "Resumo Ticket Médio Veículo" e o objeto NÃO estão suprimidos; o subrelatóri |
+| 90 | Rodapé do Veiculo manutenção | Pie del Vehículo mantenimiento | 1 | 18 |  | aprovado | D-22: traduzir; confirmar na renderização do lote. Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir. |
 | 91 | SERVICO | SERVICIO | 1 | 2 |  | aprovado |  |
 | 92 | SERVIÇO | SERVICIO | 2 | 3 | SERVIÇO → SERVICIO; Serviço → Servicio | aprovado |  |
 | 93 | SERVIÇOS | SERVICIOS | 1 | 5 |  | aprovado |  |
@@ -117,11 +118,11 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 96 | Subtotal Ordem de Serviço: | Subtotal Orden de Servicio: | 1 | 18 |  | aprovado |  |
 | 97 | Telefone: | Teléfono: | 9 | 23 | Telefone: → Teléfono:; TELEFONE → TELÉFONO | aprovado |  |
 | 98 | Telefone Celular: | Teléfono Celular: | 3 | 4 |  | aprovado |  |
-| 99 | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | 1 | 19 |  | proposto | DÚVIDA "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 100 | Ticket Médio S/Lucro: | Ticket Promedio S/Ganancia: | 1 | 1 |  | proposto | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 99 | Ticket Médio P/Lucro: | Ticket Promedio P/Ganancia: | 1 | 19 |  | proposto | DÚVIDA "P/" e "S/": proposta manter as abreviaturas P/ e S/ (para/sobre). |
+| 100 | Ticket Médio S/Lucro: | Ticket Promedio S/Ganancia: | 1 | 1 |  | aprovado |  |
 | 101 | Ticket Médio S/Venda: | Ticket Promedio S/Venta: | 1 | 19 |  | aprovado |  |
-| 102 | Ticket médio sobre lucro (OS) | Ticket promedio sobre ganancia (OS) | 1 | 18 |  | proposto | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
-| 103 | Ticket médio sobre lucro (veículos) | Ticket promedio sobre ganancia (vehículos) | 1 | 18 |  | proposto | PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto. |
+| 102 | Ticket médio sobre lucro (OS) | Ticket promedio sobre ganancia (OS) | 1 | 18 |  | aprovado |  |
+| 103 | Ticket médio sobre lucro (veículos) | Ticket promedio sobre ganancia (vehículos) | 1 | 18 |  | aprovado |  |
 | 104 | Ticket médio sobre venda (OS) | Ticket promedio sobre venta (OS) | 1 | 18 |  | aprovado |  |
 | 105 | Ticket médio sobre venda (veículos) | Ticket promedio sobre venta (vehículos) | 1 | 18 |  | aprovado |  |
 | 106 | Tipo atendimento: | Tipo de atención: | 1 | 2 |  | aprovado |  |
@@ -178,17 +179,17 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 1 | DOC. | DOC. | Documento | Documento | sim | 2 | proposto |  |
 | 2 | V.C.U. | V.C.U. | Valor Custo Unitário | Valor Costo Unitario | sim | 19 | proposto |  |
 | 3 | V.C.T. | V.C.T. | Valor Custo Total | Valor Costo Total | sim | 19 | proposto |  |
-| 4 | L.B.$ | G.B.$ | Lucro Bruto Valor | Valor Ganancia Bruta | sim | 19 | proposto | PENDENTE Lucro Bruto (G.B. x U.B.) sigla trocada: L.B.$ → G.B.$ |
+| 4 | L.B.$ | G.B.$ | Lucro Bruto Valor | Valor Ganancia Bruta | sim | 19 | aprovado | sigla trocada: L.B.$ → G.B.$ |
 | 5 | DESC. | DESC. | Desconto | Descuento | sim | 19 | proposto |  |
 | 6 | V.V.U. | V.V.U. | Valor Venda Unitario | Valor Venta Unitario | sim | 20 | proposto |  |
 | 7 | OS. | OS. | Ordem de Serviço | Orden de Servicio | sim | 18 | proposto |  |
 | 8 | Q.V.A. | C.V.A. | Qtde Venda Por Atendente | Cant. Venta Por Asesor | sim | 1 | proposto | sigla trocada: Q.V.A. → C.V.A. |
 | 9 | V.P.V. | V.P.V. | Venda Por Veiculo | Venta Por Vehículo | sim | 1 | proposto |  |
 | 10 | V.P.A. | V.P.A. | Veiculo por Atendente | Vehículo por Asesor | sim | 19 | proposto |  |
-| 11 | M.P.V. | M.P.V. | Media Por Veiculo | Media por Vehículo | sim | 19 | proposto |  |
+| 11 | M.P.V. | M.P.V. | Media Por Veiculo | Media Por Vehículo | sim | 19 | aprovado |  |
 | 12 | V.V.B. | V.V.B. | Valor Venda Bruto | Valor Venta Bruto | sim | 18 | proposto |  |
-| 13 | V.V.L. | V.V.N. | Valor Venda Liquido | Valor Venta Neto | sim | 18 | proposto | sigla trocada: V.V.L. → V.V.N. |
-| 14 | L.B.% | G.B.% | Lucro Bruto Percentual | Ganancia Bruta Porcentual | sim | 19 | proposto | PENDENTE Lucro Bruto (G.B. x U.B.) sigla trocada: L.B.% → G.B.% |
+| 13 | V.V.L. | V.V.N. | Valor Venda Liquido | Valor Venta Neto | sim | 18 | aprovado | sigla trocada: V.V.L. → V.V.N. |
+| 14 | L.B.% | G.B.% | Lucro Bruto Percentual | Ganancia Bruta Porcentual | sim | 19 | aprovado | sigla trocada: L.B.% → G.B.% |
 | 15 | Q.D.S. | C.D.S. | Qtde Doc. Por Situação | Cant. Doc. Por Situación | sim | 19 | proposto | sigla trocada: Q.D.S. → C.D.S. |
 | 16 | V.V.T. | V.V.T. | Valor Venda Total | Valor Venta Total | sim | 1 | proposto |  |
 

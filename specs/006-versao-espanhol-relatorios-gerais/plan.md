@@ -8,7 +8,7 @@
 
 Duas entregas, com parada obrigatória entre elas.
 
-1. **Levantamento (somente leitura)**: ler pelo SDK (x86, por cópia temporária) os 34 `.rpt` GERAIS e produzir (a) inventário com pasta, nome e quantidade de textos fixos; (b) classificação de cada texto (rótulo, título, legenda, parâmetro, literal de exibição em fórmula, literal de lógica, gráfico); (c) proposta de glossário único para o espanhol do **Uruguai** em `.specify/memory/glossario-es.md` (aguardando aprovação); (d) viabilidade e riscos de edição pelo motor; (e) `duvidas.md`. **PARA e aguarda a aprovação do glossário (Gate G1).** Antes do G1, um gate de viabilidade (T018) transforma toda prova "não provada" e toda contagem divergente em item obrigatório de `duvidas.md`. Depois do G1, commit e push só de documentos (glossário e entrega 1) antes de qualquer lote.
+1. **Levantamento (somente leitura)**: ler pelo SDK (x86, por cópia temporária) os 34 `.rpt` encontrados (33 GERAIS no escopo, após a decisão D-04 de que `OrdemServico_Ocean` é de cliente) e produzir (a) inventário com pasta, nome e quantidade de textos fixos; (b) classificação de cada texto (rótulo, título, legenda, parâmetro, literal de exibição em fórmula, literal de lógica, gráfico); (c) proposta de glossário único para o espanhol do **Uruguai** em `.specify/memory/glossario-es.md` (aguardando aprovação); (d) viabilidade e riscos de edição pelo motor; (e) `duvidas.md`. **PARA e aguarda a aprovação do glossário (Gate G1).** Antes do G1, um gate de viabilidade (T018) transforma toda prova "não provada" e toda contagem divergente em item obrigatório de `duvidas.md`. Depois do G1, commit e push só de documentos (glossário e entrega 1) antes de qualquer lote.
 2. **Geração dos `_ES` (após aprovação)**: em lotes por módulo (ordem proposta por mim e aprovada pelo usuário, pois ele não definiu prioridade), por relatório: backup do português vigente, cópia `_ES`, aplicar só os textos do glossário, validar PT x ES com dados fictícios, conferir o hash de todos os `.rpt` em português, changelog, entrega sem envio, commit e push por lote. Falha de validação, estouro não aprovado ou termo fora do glossário PARA o lote: nada do lote é commitado (sem commit parcial por iniciativa própria). Um `_ES` com subrelatório ou gráfico em português fica PARCIAL e não conta como validado sem aprovação escrita do usuário. Exceção de moeda decidida pelo usuário: `OrdemServico` (Relatórios Padrões) e `Orcamento` (VENDAS) ganham também `<Nome>_ES_PESOS.rpt`, com símbolo e formato de moeda em pesos, sem conversão de valores; os demais `_ES` mantêm o real.
 
 Os 34 relatórios são quase todos variações do mesmo trabalho: as 18 `OrdemServicoDocumento*` têm os mesmos 66 textos e 54 fórmulas, o que permite traduzir uma vez e reaproveitar (SC-007).
@@ -24,7 +24,7 @@ Os 34 relatórios são quase todos variações do mesmo trabalho: as 18 `OrdemSe
 | FINANCEIRO | 4 | Extrato Caixa-Banco e Pagamentos, cada um com original e `_NOVO` (vigente a perguntar) |
 | Relatórios Padrões | 5 | todos com subrelatórios e 1 a 8 parâmetros; `OrdemServico` ganha também `_ES_PESOS` |
 
-Total 34, 0 gráficos no relatório principal (os gráficos conhecidos vivem em subrelatórios). Cerca de 1.600 `TextObject` no principal (cerca de 650 distintos se as 18 `OrdemServicoDocumento*` forem contadas uma vez). Contagens de subrelatório e de fórmulas com literal são estimativas; a contagem definitiva é a primeira tarefa do levantamento. Os textos dentro de subrelatórios ainda não foram contados.
+Total 34 levantados (33 no escopo), 0 gráficos no relatório principal (os gráficos conhecidos vivem em subrelatórios). Cerca de 1.600 `TextObject` no principal (cerca de 650 distintos se as 18 `OrdemServicoDocumento*` forem contadas uma vez). Contagens de subrelatório e de fórmulas com literal são estimativas; a contagem definitiva é a primeira tarefa do levantamento. Os textos dentro de subrelatórios ainda não foram contados.
 
 ## Technical Context
 
@@ -42,7 +42,7 @@ Total 34, 0 gráficos no relatório principal (os gráficos conhecidos vivem em 
 
 **Constraints**: Constituição v1.6.0 (Princípio XIV); relatórios GERAIS; nada excluído, nada enviado; sem acesso a banco; conexões intocadas. Limites conhecidos: PDF de teste sai com fontes a 75% (tamanho de fonte confere-se nas propriedades, largura em twips); `Set-Elements` não cria elementos novos; subrelatórios não têm `GetSubreportDocument` no RAS.
 
-**Scale/Scope**: 34 arquivos; ~650 textos distintos no principal; subrelatórios e gráficos ainda sem contagem.
+**Scale/Scope**: 33 arquivos GERAIS no escopo (34 levantados; `OrdemServico_Ocean` é de cliente); 30 `_ES` + 2 `_ES_PESOS`; ~650 textos distintos no principal; subrelatórios e gráficos ainda sem contagem.
 
 ## Constitution Check
 
@@ -111,7 +111,7 @@ Sem violações a justificar.
 - Vigente dos pares ExtratoCaixaBanco e PagamentosContaContabil (original ou `_NOVO`).
 - Tratamento dos subrelatórios (maioria dos arquivos de Vendas e Relatórios Padrões): se a edição via motor não for provada, o `_ES` fica sem traduzir os textos dos subrelatórios ou exige trabalho no designer.
 - Ordem dos lotes por módulo (proposta no levantamento).
-- `OrdemServico_Ocean`: "Ocean" é nome de cliente? (Princípio XIV a; não decidir sozinho.)
+- `OrdemServico_Ocean`: RESOLVIDO no G1: é nome de cliente, fora do escopo (Princípio XIV a).
 - Versão em pesos de `OrdemServico` e `Orcamento`: símbolo exato e formato de moeda do Uruguai a propor; conversão de valores só se o usuário pedir no G1 (padrão: não converter); emenda do XIV para o nome `_ES_PESOS` e a exceção de formato já estão autorizados pelo XIV (v1.7.0); a designação de `OrdemServico` e `Orcamento` está em FR-020.
 - Todo resultado "não provado" das provas de viabilidade e toda contagem de subrelatório divergente (gate T018).
 - Termos fiscais brasileiros sem equivalente uruguaio (a propor no glossário).

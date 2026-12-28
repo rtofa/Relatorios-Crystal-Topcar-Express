@@ -60,34 +60,34 @@
   "texto": "Apontamentos",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "Anotaciones",
+  "es": "Registros de trabajo",
   "tipo": "termo",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "apontamentos de oficina",
   "obs": [
    "\"Apontamentos\" (registros de trabalho da OS): \"Anotaciones\" proposto; confirmar o sentido.",
-   "PENDENTE: usuário não escolheu entre \"Anotaciones\" e \"Registros de trabajo\"."
+   "Rodada 2: aprovado. Texto mais longo: se estourar, aplicar D-14 (alargar só o próprio objeto) e reportar."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 6,
   "texto": "APONTAMENTOS",
   "classe": "rotulo",
   "traduzir": "sim",
-  "es": "ANOTACIONES",
+  "es": "REGISTROS DE TRABAJO",
   "tipo": "termo",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "",
   "obs": [
    "Idem (maiusculas).",
-   "PENDENTE: usuário não escolheu entre \"Anotaciones\" e \"Registros de trabajo\"."
+   "Rodada 2: aprovado. Texto mais longo: se estourar, aplicar D-14 (alargar só o próprio objeto) e reportar."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 7,
@@ -1584,9 +1584,9 @@
   "duvida": false,
   "motivo": "L.B. = Lucro Bruto; sigla propuesta G.B.",
   "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
+   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 111,
@@ -1601,9 +1601,9 @@
   "motivo": "símbolo $ forma parte de la sigla; se mantiene",
   "obs": [
    "Sigla L.B.$ (Lucro Bruto) proposta como G.B.$ (Ganancia Bruta); L.B.% como G.B.%.",
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
+   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 112,
@@ -1616,9 +1616,7 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "V.V.U. se mantiene (coincide en español)",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
+  "obs": [],
   "estado": "proposto"
  },
  {
@@ -1746,12 +1744,13 @@
   "traduzir": "nao",
   "es": "M.P.V",
   "tipo": "sigla",
-  "legenda_es": "Media por Vehículo",
+  "legenda_es": "Media Por Vehículo",
   "fiscal": false,
   "duvida": false,
   "motivo": "sigla sin legenda conocida; no se puede traducir con seguridad",
   "obs": [
-   "Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...)."
+   "Legenda proposta: Promedio por Vehículo (vem das frases V.P.V. = ... M.P.V. = ...).",
+   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
   ],
   "estado": "igual"
  },
@@ -2693,18 +2692,18 @@
   "id": 187,
   "texto": "Rodapé do Veiculo manutenção",
   "classe": "rotulo",
-  "traduzir": "duvida",
+  "traduzir": "sim",
   "es": "Pie del Vehículo mantenimiento",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "parece nome interno de seção/objeto, não texto de exibição; confirmar se é visível",
   "obs": [
    "Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir.",
-   "Visibilidade (sonda): seção ReportFooterSection1 do subrelatório \"Resumo Ticket Médio Veículo\" e o objeto NÃO estão suprimidos; o subrelatório fica em seção não suprimida em OrdemServicoDocumento. Provavelmente impresso. Sem PDF de OrdemServicoDocumento para confirmar. Regra do usuário: se não aparece impresso, não traduzir."
+   "D-22: traduzir; confirmar na renderização do lote."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 188,
@@ -3054,8 +3053,7 @@
   "duvida": true,
   "motivo": "P/ (provável 'sobre'); mantido P/ e traduzido Lucro por Ganancia; confirmar sigla",
   "obs": [
-   "\"P/\" e \"S/\": proposta manter as abreviaturas P/ e S/ (para/sobre).",
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
+   "\"P/\" e \"S/\": proposta manter as abreviaturas P/ e S/ (para/sobre)."
   ],
   "estado": "proposto"
  },
@@ -3070,10 +3068,8 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "S/ = sobre; Lucro = Ganancia",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
-  "estado": "proposto"
+  "obs": [],
+  "estado": "aprovado"
  },
  {
   "id": 214,
@@ -3100,10 +3096,8 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "rótulo de resumo/gráfico",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
-  "estado": "proposto"
+  "obs": [],
+  "estado": "aprovado"
  },
  {
   "id": 216,
@@ -3116,10 +3110,8 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "rótulo de resumo/gráfico",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
-  "estado": "proposto"
+  "obs": [],
+  "estado": "aprovado"
  },
  {
   "id": 217,
@@ -3779,9 +3771,9 @@
   "texto": "V.P.V. = Venda Por Veiculo V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo",
   "classe": "legenda",
   "traduzir": "sim",
-  "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+  "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
   "tipo": "sigla",
-  "legenda_es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+  "legenda_es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
   "fiscal": false,
   "duvida": false,
   "motivo": "legenda de siglas; siglas mantidas",
@@ -3807,9 +3799,9 @@
   "texto": "V.V.B. = Valor Venda Bruto V.P.A. = Veiculo por Atendente M.P.V. = Media Por Veiculo",
   "classe": "legenda",
   "traduzir": "sim",
-  "es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+  "es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
   "tipo": "sigla",
-  "legenda_es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media por Vehículo",
+  "legenda_es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
   "fiscal": false,
   "duvida": false,
   "motivo": "legenda de siglas; siglas mantidas",
@@ -3828,9 +3820,10 @@
   "duvida": false,
   "motivo": "sigla mantida",
   "obs": [
-   "V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto."
+   "V.V.L. só aparece em texto fixo (rótulo 266 e legenda 267); sigla ES V.V.N. = Valor Venta Neto.",
+   "Rodada 2: sigla aprovada (G.B. / V.V.N. / Media Por Vehículo)."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 267,
@@ -3843,9 +3836,7 @@
   "fiscal": false,
   "duvida": true,
   "motivo": "Q.D.S. (Qtde) vira C.D.S. (Cant.); sigla alterada, confirmar",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
+  "obs": [],
   "estado": "proposto"
  },
  {
@@ -3873,9 +3864,7 @@
   "fiscal": false,
   "duvida": true,
   "motivo": "Q.D.S. (Qtde) vira C.D.S. (Cant.); sigla alterada, confirmar",
-  "obs": [
-   "PENDENTE: usuário não escolheu entre Ganancia (G.B.) e Utilidad (U.B.) para Lucro Bruto."
-  ],
+  "obs": [],
   "estado": "proposto"
  },
  {
