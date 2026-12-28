@@ -6,14 +6,14 @@
    "local": "principal",
    "objeto": "Text4",
    "texto_pt": "Data Final: ",
-   "es": "Fecha Final:",
+   "es": "Fecha Final: ",
    "id": 62
   },
   {
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data Inicial: ",
-   "es": "Fecha Inicial:",
+   "es": "Fecha Inicial: ",
    "id": 64
   },
   {
@@ -56,7 +56,8 @@
    "objeto": "Text13",
    "texto_pt": "Refer.fabricante\nRefer.fabricante\nMarca",
    "es": "Ref. fabricante Ref. fabricante Marca",
-   "id": 173
+   "id": 173,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -69,7 +70,7 @@
    "local": "principal",
    "objeto": "Text2",
    "texto_pt": "Total Por Família [ {estoque.familia_nome} ] : ",
-   "es": "Total Por Familia [ {estoque.familia_nome} ] :",
+   "es": "Total Por Familia [ {estoque.familia_nome} ] : ",
    "id": 238
   },
   {

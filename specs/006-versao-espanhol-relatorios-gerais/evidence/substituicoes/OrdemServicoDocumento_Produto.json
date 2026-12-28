@@ -27,29 +27,33 @@
    "local": "principal",
    "objeto": "Text50",
    "texto_pt": "V.V.B.    =    Valor Venda Bruto\nV.P.A.    =    Veiculo por Atendente\nM.P.V.   =    Media Por Veiculo\n",
-   "es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
-   "id": 265
+   "es": "V.V.B. = Valor Venta Bruto V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo\n",
+   "id": 265,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text7",
    "texto_pt": "V.V.L.    =    Valor Venda Liquido\nL.B.%   =     Lucro Bruto Percentual\nQ.D.S.   = Qtde Doc. Por Situação",
    "es": "V.V.N. = Valor Venta Neto B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
-   "id": 267
+   "id": 267,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text30",
    "texto_pt": "L.B.$     = Lucro Bruto Valor\nDESC.    =    Desconto\nV.V.U.  =    Valor Venda Unitario\n",
-   "es": "B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario",
-   "id": 112
+   "es": "B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario\n",
+   "id": 112,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text29",
    "texto_pt": "OS.   = Ordem de Serviço\t               \nV.C.U.   = Valor Custo Unitário\t\nV.C.T.     =       Valor Custo Total \t\n\t\t\n",
-   "es": "OS. = Orden de Servicio V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total",
-   "id": 141
+   "es": "OS. = Orden de Servicio V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total \t\n\t\t\n",
+   "id": 141,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -62,15 +66,17 @@
    "local": "principal",
    "objeto": "Text23",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text17",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -83,8 +89,9 @@
    "local": "principal",
    "objeto": "Text20",
    "texto_pt": "DESC\nITEM\n",
-   "es": "DESC ÍTEM",
-   "id": 70
+   "es": "DESC ÍTEM\n",
+   "id": 70,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -111,15 +118,17 @@
    "local": "principal",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text45",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -146,14 +155,15 @@
    "local": "principal",
    "objeto": "Text59",
    "texto_pt": "DESC\nITEM\n",
-   "es": "DESC ÍTEM",
-   "id": 70
+   "es": "DESC ÍTEM\n",
+   "id": 70,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text1",
    "texto_pt": "Ordem de Serviço: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Telefone: {@Telefones} Placa: {documento.veiculo_placa}  Marca/Modelo: {documento.veiculo_nome} Ano: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
-   "es": "Orden de Servicio: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Teléfono: {@Telefones} Matrícula: {documento.veiculo_placa} Marca/Modelo: {documento.veiculo_nome} Año: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
+   "es": "Orden de Servicio: {documento.id} - Cliente: {documento.cliente_id} - {documento.cliente_razao_social} Teléfono: {@Telefones} Matrícula: {documento.veiculo_placa}  Marca/Modelo: {documento.veiculo_nome} Año: {documento.veiculo_ano_fabricacao}/{documento.veiculo_ano_modelo}",
    "id": 138
   },
   {
@@ -167,15 +177,17 @@
    "local": "principal",
    "objeto": "Text43",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text41",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -188,8 +200,9 @@
    "local": "principal",
    "objeto": "Text37",
    "texto_pt": "DESC.\nITEM\n",
-   "es": "DESC. ÍTEM",
-   "id": 74
+   "es": "DESC. ÍTEM\n",
+   "id": 74,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -202,15 +215,17 @@
    "local": "principal",
    "objeto": "Text31",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text33",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -230,8 +245,9 @@
    "local": "principal",
    "objeto": "Text5",
    "texto_pt": "DESC.\nITEM\n",
-   "es": "DESC. ÍTEM",
-   "id": 74
+   "es": "DESC. ÍTEM\n",
+   "id": 74,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -335,15 +351,17 @@
    "local": "principal",
    "objeto": "Text74",
    "texto_pt": "Ticket médio sobre venda (veículos)\n",
-   "es": "Ticket promedio sobre venta (vehículos)",
-   "id": 218
+   "es": "Ticket promedio sobre venta (vehículos)\n",
+   "id": 218,
+   "multilinha": true
   },
   {
    "local": "principal",
    "objeto": "Text75",
    "texto_pt": "Ticket médio sobre lucro (veículos)\n",
-   "es": "Ticket promedio sobre beneficio (vehículos)",
-   "id": 216
+   "es": "Ticket promedio sobre beneficio (vehículos)\n",
+   "id": 216,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -363,15 +381,17 @@
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text45",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Atendente",
@@ -384,8 +404,9 @@
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text35",
    "texto_pt": "DESC.\nITEM\n",
-   "es": "DESC. ÍTEM",
-   "id": 74
+   "es": "DESC. ÍTEM\n",
+   "id": 74,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Atendente",
@@ -405,15 +426,17 @@
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text43",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text41",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Atendente",
@@ -440,8 +463,9 @@
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text4",
    "texto_pt": "DESC\nGERAL\n",
-   "es": "DESC GENERAL",
-   "id": 69
+   "es": "DESC GENERAL\n",
+   "id": 69,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
@@ -454,8 +478,9 @@
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text35",
    "texto_pt": "DESC\nITEM\n",
-   "es": "DESC ÍTEM",
-   "id": 70
+   "es": "DESC ÍTEM\n",
+   "id": 70,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
@@ -468,36 +493,41 @@
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text45",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text43",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text41",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text37",
    "texto_pt": "DESC\nGERAL\n",
-   "es": "DESC GENERAL",
-   "id": 69
+   "es": "DESC GENERAL\n",
+   "id": 69,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
@@ -510,22 +540,25 @@
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text8",
    "texto_pt": "DESC\nITEM\n",
-   "es": "DESC ÍTEM",
-   "id": 70
+   "es": "DESC ÍTEM\n",
+   "id": 70,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
    "objeto": "Text45",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
@@ -545,15 +578,17 @@
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
    "objeto": "Text9",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
    "objeto": "Text10",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo Ticket Médio Veículo",
@@ -615,15 +650,17 @@
    "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text45",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo por Situação",
@@ -643,15 +680,17 @@
    "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text43",
    "texto_pt": "L.B. %\n",
-   "es": "B.B. %",
-   "id": 110
+   "es": "B.B. %\n",
+   "id": 110,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text41",
    "texto_pt": "L.B.$\n",
-   "es": "B.B.$",
-   "id": 111
+   "es": "B.B.$\n",
+   "id": 111,
+   "multilinha": true
   },
   {
    "local": "subrelatorio:Resumo por Situação",

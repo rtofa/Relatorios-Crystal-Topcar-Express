@@ -6,14 +6,14 @@
    "local": "principal",
    "objeto": "Text4",
    "texto_pt": "Data Final: ",
-   "es": "Fecha Final:",
+   "es": "Fecha Final: ",
    "id": 62
   },
   {
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data Inicial: ",
-   "es": "Fecha Inicial:",
+   "es": "Fecha Inicial: ",
    "id": 64
   },
   {
@@ -83,14 +83,14 @@
    "local": "principal",
    "objeto": "Text1",
    "texto_pt": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
-   "es": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome} [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
+   "es": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
    "id": 326
   },
   {
    "local": "principal",
    "objeto": "Text27",
    "texto_pt": "Total Geral : ",
-   "es": "Total General :",
+   "es": "Total General : ",
    "id": 230
   }
  ],
@@ -115,5 +115,16 @@
    "es": "IMP"
   }
  ],
- "literais_pendentes": []
+ "literais_pendentes": [],
+ "ajustes_largura": [
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "esquerda_pt": 6980,
+   "largura_pt": 1425,
+   "esquerda": 6860,
+   "largura": 1545,
+   "motivo": "D-14: 'VALOR DE ENTRADA' cortado; objeto alinhado a direita alargado para a esquerda (borda direita 8405 preservada), folga ate Text2 (termina 6850)"
+  }
+ ]
 }

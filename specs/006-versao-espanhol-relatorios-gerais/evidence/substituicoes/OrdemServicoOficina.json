@@ -6,7 +6,7 @@
    "local": "principal",
    "objeto": "Text45",
    "texto_pt": "Endereço: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_complemento}",
-   "es": "Dirección: {documento.empresa_logradouro}, {documento.empresa_numero}, {documento.empresa_complemento}",
+   "es": "Dirección: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_complemento}",
    "id": 92
   },
   {
@@ -27,7 +27,7 @@
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data De Emissão: ",
-   "es": "Fecha de Emisión:",
+   "es": "Fecha de Emisión: ",
    "id": 60
   },
   {
@@ -62,8 +62,9 @@
    "local": "principal",
    "objeto": "Text21",
    "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
-   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Barrio: {documento.pessoa_bairro}",
-   "id": 94
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Barrio: {documento.pessoa_bairro}\n\n",
+   "id": 94,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -76,7 +77,7 @@
    "local": "principal",
    "objeto": "Text24",
    "texto_pt": "Telefone:  {@MascaraTelefonePessoa} Telefone  Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
-   "es": "Teléfono: {@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
+   "es": "Teléfono:  {@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
    "id": 208
   },
   {

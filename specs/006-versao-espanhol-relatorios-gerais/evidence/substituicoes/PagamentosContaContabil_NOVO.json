@@ -6,14 +6,14 @@
    "local": "principal",
    "objeto": "Text4",
    "texto_pt": "Data Final: ",
-   "es": "Fecha Final:",
+   "es": "Fecha Final: ",
    "id": 62
   },
   {
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data Inicial: ",
-   "es": "Fecha Inicial:",
+   "es": "Fecha Inicial: ",
    "id": 64
   },
   {
@@ -83,7 +83,7 @@
    "local": "principal",
    "objeto": "Text16",
    "texto_pt": "Total Por Conta Contábil [ {lancamentos.conta_contabil_nome} ] : ",
-   "es": "Total Por Cuenta Contable [ {lancamentos.conta_contabil_nome} ] :",
+   "es": "Total Por Cuenta Contable [ {lancamentos.conta_contabil_nome} ] : ",
    "id": 237
   },
   {
@@ -111,7 +111,7 @@
    "local": "principal",
    "objeto": "Text19",
    "texto_pt": "Total Geral :    ",
-   "es": "Total General :",
+   "es": "Total General :    ",
    "id": 230
   }
  ],

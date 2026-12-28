@@ -6,7 +6,7 @@
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data De Emissão: ",
-   "es": "Fecha de Emisión:",
+   "es": "Fecha de Emisión: ",
    "id": 60
   },
   {
@@ -20,7 +20,7 @@
    "local": "principal",
    "objeto": "Text27",
    "texto_pt": "Endereço: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento}  - Bairro: {documento.empresa_bairro}",
-   "es": "Dirección: {documento.empresa_logradouro}, {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento} - Barrio: {documento.empresa_bairro}",
+   "es": "Dirección: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_letra}, {documento.empresa_complemento}  - Barrio: {documento.empresa_bairro}",
    "id": 93
   },
   {
@@ -48,8 +48,9 @@
    "local": "principal",
    "objeto": "Text21",
    "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
-   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Barrio: {documento.pessoa_bairro}",
-   "id": 94
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Barrio: {documento.pessoa_bairro}\n\n",
+   "id": 94,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -62,7 +63,7 @@
    "local": "principal",
    "objeto": "Text24",
    "texto_pt": "Telefone: {@MascaraTelefonePessoa}  Telefone  Celular: {@MascaraCelularPessoa}",
-   "es": "Teléfono: {@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa}",
+   "es": "Teléfono: {@MascaraTelefonePessoa}  Teléfono Celular: {@MascaraCelularPessoa}",
    "id": 207
   },
   {
@@ -111,8 +112,9 @@
    "local": "principal",
    "objeto": "Text12",
    "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
-   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento} - Barrio: {documento.pessoa_bairro}",
-   "id": 94
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Barrio: {documento.pessoa_bairro}\n\n",
+   "id": 94,
+   "multilinha": true
   },
   {
    "local": "principal",
@@ -321,7 +323,7 @@
    "local": "subrelatorio:ObjetoManutencao",
    "objeto": "Text3",
    "texto_pt": "Placa: {objeto_manutencao.placa}    ",
-   "es": "Matrícula: {objeto_manutencao.placa}",
+   "es": "Matrícula: {objeto_manutencao.placa}        ",
    "id": 150
   },
   {
@@ -342,7 +344,7 @@
    "local": "subrelatorio:ObjetoManutencao2.rpt",
    "objeto": "Text3",
    "texto_pt": "Placa: {objeto_manutencao.placa}    ",
-   "es": "Matrícula: {objeto_manutencao.placa}",
+   "es": "Matrícula: {objeto_manutencao.placa}        ",
    "id": 150
   },
   {

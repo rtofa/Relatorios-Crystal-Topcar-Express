@@ -141,3 +141,12 @@ Formato (Constituição, Princípio VIII): data, arquivo (geral/cliente), seçã
 - **Dúvidas decididas** (D-01 a D-13, propostas aceitas pelo usuário em 2026-12-28): `evidence\confirmacao.md`. Textos fixos: T-01 e T-04 trocados conforme proposta; os demais citados em D-04 pertencem a itens PENDENTES e não entram.
 - **Validação**: abre em x86 (motor 13.0.33.4485); servidor, tabelas, campos e fórmulas idênticos à base; dados fictícios, totais conferem com o cálculo manual nos dois formatos; estrutura comparada com o PDF de exemplo (só rótulos e posições).
 - **Risco aceito pelo usuário**: versão do runtime do Crystal nos clientes (`TODO(RUNTIME_VERSION)` da constituição). Nada foi enviado a clientes (Princípio XII).
+
+## 2026-12-28 — Versão em espanhol de ExtratoCaixaBanco_NOVO (feature 006, lote 1 Financeiro)
+- **Arquivo**: `FINANCEIRO\Extrato Caixa-Banco\ExtratoCaixaBanco_NOVO_ES.rpt` (novo; **GERAL** — pasta de módulo FINANCEIRO). SHA-256 do `_ES`: `1EC302E574D1EA2A3AEDDB91635F894FC7297EA9AB14F13D857EBA06277367A7`.
+- **Origem** `ExtratoCaixaBanco_NOVO.rpt` (vigente): NÃO alterado; SHA-256 antes e depois `CBECB1A9496D1B221116D4B3BD4A5CCA8CAFDF05DAF28E98740EDF26FBB80EDA`. Backup: `BACKUPS\FINANCEIRO\Extrato Caixa-Banco\ExtratoCaixaBanco_NOVO_20261228-1624.rpt` (hash idêntico).
+- **Motivo**: Princípio XIV, versão em espanhol (Uruguai) dos relatórios gerais; glossário v4 aprovado (`.specify/memory/glossario-es.md`).
+- **Alterado só no `_ES`**: 13 textos fixos e 1 fórmula (literais de exibição); largura do objeto Text12 ("VALOR DE ENTRADA") de 1425 para 1545 twips (Left 6980→6860), autorizado por D-14, sem sobrepor vizinho.
+- **Não alterado**: conexões, credenciais, campos de dados, nomes de campos/fórmulas/grupos/seções, literais de lógica, empresa e logo.
+- **Validação**: abre em x86 (motor 13.0.33.4485); dados fictícios, PT × ES com mesma estrutura e números idênticos, diferenças só em textos fixos; sem estouros novos; hash dos 73 `.rpt` da linha de base inalterados. Detalhe: `specs\006-versao-espanhol-relatorios-gerais\evidence\lote-financeiro.md`.
+- **Pendência**: `PagamentosContaContabil_NOVO_ES` não gerado (aguarda confirmação do usuário de que o `_NOVO` está definitivo, D-02). Nada foi enviado a clientes (Princípio XII).

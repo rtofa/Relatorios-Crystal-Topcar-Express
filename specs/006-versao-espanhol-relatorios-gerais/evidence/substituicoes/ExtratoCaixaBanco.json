@@ -6,14 +6,14 @@
    "local": "principal",
    "objeto": "Text4",
    "texto_pt": "Data Final: ",
-   "es": "Fecha Final:",
+   "es": "Fecha Final: ",
    "id": 62
   },
   {
    "local": "principal",
    "objeto": "Text3",
    "texto_pt": "Data Inicial: ",
-   "es": "Fecha Inicial:",
+   "es": "Fecha Inicial: ",
    "id": 64
   },
   {
@@ -76,28 +76,28 @@
    "local": "principal",
    "objeto": "Text18",
    "texto_pt": "Conta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
-   "es": "Cuenta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome} [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
+   "es": "Cuenta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
    "id": 46
   },
   {
    "local": "principal",
    "objeto": "Text1",
    "texto_pt": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
-   "es": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome} [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
+   "es": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
    "id": 326
   },
   {
    "local": "principal",
    "objeto": "Text16",
    "texto_pt": "Totais : ",
-   "es": "Totales :",
+   "es": "Totales : ",
    "id": 221
   },
   {
    "local": "principal",
    "objeto": "Text27",
    "texto_pt": "Total Geral : ",
-   "es": "Total General :",
+   "es": "Total General : ",
    "id": 230
   }
  ],

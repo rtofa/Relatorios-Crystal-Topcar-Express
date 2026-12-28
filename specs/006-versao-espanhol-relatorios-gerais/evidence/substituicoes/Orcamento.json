@@ -13,7 +13,7 @@
    "local": "principal",
    "objeto": "Text27",
    "texto_pt": "Endereço: {documento.empresa_endereco_logradouro},  {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
-   "es": "Dirección: {documento.empresa_endereco_logradouro}, {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
+   "es": "Dirección: {documento.empresa_endereco_logradouro},  {documento.empresa_endereco_numero}  {documento.empresa_endereco_complemento}",
    "id": 91
   },
   {
@@ -41,7 +41,7 @@
    "local": "principal",
    "objeto": "Text30",
    "texto_pt": "Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
-   "es": "Teléfono: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
+   "es": "Teléfono: {documento.empresa_telefone}  {documento.empresa_telefone_adicional}  {documento.empresa_telefone_extra}",
    "id": 210
   },
   {

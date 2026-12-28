@@ -6,7 +6,7 @@
    "local": "principal",
    "objeto": "Text27",
    "texto_pt": "Endereço: {documento.empresa_endereco_logradouro},  {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
-   "es": "Dirección: {documento.empresa_endereco_logradouro}, {documento.empresa_endereco_numero} {documento.empresa_endereco_complemento}",
+   "es": "Dirección: {documento.empresa_endereco_logradouro},  {documento.empresa_endereco_numero}  {documento.empresa_endereco_complemento}",
    "id": 91
   },
   {
@@ -20,7 +20,7 @@
    "local": "principal",
    "objeto": "Text30",
    "texto_pt": "Telefone: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
-   "es": "Teléfono: {documento.empresa_telefone} {documento.empresa_telefone_adicional} {documento.empresa_telefone_extra}",
+   "es": "Teléfono: {documento.empresa_telefone}  {documento.empresa_telefone_adicional}  {documento.empresa_telefone_extra}",
    "id": 210
   },
   {
@@ -146,7 +146,7 @@
    "local": "principal",
    "objeto": "Text6",
    "texto_pt": "{documento.cliente_endereco_logradouro},  {documento.cliente_endereco_numero}, {documento.cliente_endereco_letra}, {documento.cliente_endereco_complemento}  - Bairro: {documento.cliente_bairro_nome}",
-   "es": "{documento.cliente_endereco_logradouro}, {documento.cliente_endereco_numero}, {documento.cliente_endereco_letra}, {documento.cliente_endereco_complemento} - Barrio: {documento.cliente_bairro_nome}",
+   "es": "{documento.cliente_endereco_logradouro},  {documento.cliente_endereco_numero}, {documento.cliente_endereco_letra}, {documento.cliente_endereco_complemento}  - Barrio: {documento.cliente_bairro_nome}",
    "id": 316
   },
   {
@@ -160,7 +160,7 @@
    "local": "principal",
    "objeto": "Text14",
    "texto_pt": " {@MascaraTelefonePessoa}  Telefone  Celular: {@MascaraCelularPessoa}  E-mail: {documento.cliente_email}",
-   "es": "{@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa} E-mail: {documento.cliente_email}",
+   "es": "  {@MascaraTelefonePessoa}  Teléfono Celular: {@MascaraCelularPessoa}  E-mail: {documento.cliente_email}",
    "id": 310
   },
   {
