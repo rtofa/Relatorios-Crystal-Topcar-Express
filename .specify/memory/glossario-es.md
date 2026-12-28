@@ -1,4 +1,4 @@
-# Glossário ES (Uruguai) - versão 3 (após as respostas do G1, rodada 2), atualizado em 2026-12-28
+# Glossário ES (Uruguai) - versão 4 (após a aprovação da rodada 5), atualizado em 2026-12-28
 
 País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10). Gerado a partir dos textos reais de 34 relatórios GERAIS.
 
@@ -6,12 +6,12 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 
 | Estado | Significado | Termos (fragmentos) | Textos de objeto |
 |---|---|---|---|
-| aprovado | Usado na geração | 141 | 199 |
-| proposto | Volta para sua aprovação (terá nova versão do glossário) | 5 | 26 |
+| aprovado | Usado na geração | 146 | 225 |
+| proposto | Volta para sua aprovação (terá nova versão do glossário) | 0 | 0 |
 | manter (rejeitado) | D-03: sem tradução por enquanto | - | 32 |
 | igual | Mesmo texto em espanhol | - | 73 |
 
-**Critério de aprovação**: aprovado = termo que você aprovou (explicitamente ou por não ser tocado pelas suas correções, sem dúvida, sem ser sigla/fiscal) ou cujo ES você ditou. Na rodada 2 passaram a aprovado SÓ: Registros de trabajo / REGISTROS DE TRABAJO, B.B.$ e B.B.% (Beneficio Bruto, D-18 revisada na rodada 3) e os textos de ticket com "Beneficio", V.V.N., Media Por Vehículo (M.P.V.) e Pie del Vehículo mantenimiento. Todo o resto que estava proposto continua proposto (tabela curta em `evidence/pendentes-aprovacao.md`).
+**Critério de aprovação**: só termos `aprovado` entram na geração. Rodada 5: o usuário aprovou todos os que estavam propostos (termos, siglas, abreviaturas, literais de fórmula `{@Titulo}`, `{@Filtro}`, `{@GrupoLancamento}` e títulos de gráfico, com a caixa do PT preservada: "Ranking Por Asesor", "Ranking Por Situación") e rejeitou/mandou manter `{@TipoTitulo}` CX e CR e os prompts de parâmetro. **Condições**: (1) o texto de garantia está aprovado para gerar, mas a revisão do cliente é condição para ENTREGAR `OrdemServico_ES` a ele (registrar no changelog e na spec); (2) "Refer.fabricante Refer.fabricante Marca" muda de tamanho dentro de um único objeto: conferir o alinhamento das colunas na renderização do lote.
 
 **Escopo**: 33 relatórios GERAIS (`OrdemServico_Ocean` é de cliente e saiu, D-04; ele ainda entra nas contagens de "arquivos" porque o levantamento leu 34).
 
@@ -86,7 +86,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 64 | PESSOA | PERSONA | 3 | 5 | PESSOA → PERSONA; Pessoa → Persona; Pessoa: → Persona: | aprovado |  |
 | 65 | Placa: | Matrícula: | 3 | 23 | Placa: → Matrícula:; PLACA → MATRÍCULA | aprovado |  |
 | 66 | Plano de Contas: | Plan de Cuentas: | 1 | 1 |  | aprovado |  |
-| 67 | Prezado cliente, informamos que as peças aplicadas em seu veículo quando fornecidas pela nossa empresa serão dadas as garantias de fábrica. Peças adquiridas em concessionárias tem garantia de 3 meses (vide manual de garantia). Não será dado garantia nos serviços executados quando as peças aplicadas forem fornecidas pelo cliente. A garantia se estende somente para as peças trocadas nesta ordem de serviço, ficando as demais em observação. Entende-se por garantia de fábrica o prazo de validade da peça aplicada que se inicia a partir da data de sua aplicação, ou a quilometragem máxima garantida pelo fabricante ou a que ocorrer primeiro. | Estimado cliente, le informamos que los repuestos aplicados en su vehículo, cuando son suministrados por nuestra empresa, cuentan con garantía de fábrica. Los repuestos adquiridos en concesionarias tienen garantía de 3 meses (ver manual de garantía). No se otorgará garantía en los servicios realizados cuando los repuestos aplicados sean suministrados por el cliente. La garantía se extiende únicamente a los repuestos cambiados en esta orden de servicio, quedando los demás en observación. Se entiende por garantía de fábrica el plazo de validez del repuesto aplicado, que comienza a partir de la fecha de su aplicación, o el kilometraje máximo garantizado por el fabricante, lo que ocurra primero. | 1 | 2 |  | proposto | DÚVIDA Texto de garantia: revisar juridicamente antes de aprovar. |
+| 67 | Prezado cliente, informamos que as peças aplicadas em seu veículo quando fornecidas pela nossa empresa serão dadas as garantias de fábrica. Peças adquiridas em concessionárias tem garantia de 3 meses (vide manual de garantia). Não será dado garantia nos serviços executados quando as peças aplicadas forem fornecidas pelo cliente. A garantia se estende somente para as peças trocadas nesta ordem de serviço, ficando as demais em observação. Entende-se por garantia de fábrica o prazo de validade da peça aplicada que se inicia a partir da data de sua aplicação, ou a quilometragem máxima garantida pelo fabricante ou a que ocorrer primeiro. | Estimado cliente, le informamos que los repuestos aplicados en su vehículo, cuando son suministrados por nuestra empresa, cuentan con garantía de fábrica. Los repuestos adquiridos en concesionarias tienen garantía de 3 meses (ver manual de garantía). No se otorgará garantía en los servicios realizados cuando los repuestos aplicados sean suministrados por el cliente. La garantía se extiende únicamente a los repuestos cambiados en esta orden de servicio, quedando los demás en observación. Se entiende por garantía de fábrica el plazo de validez del repuesto aplicado, que comienza a partir de la fecha de su aplicación, o el kilometraje máximo garantizado por el fabricante, lo que ocurra primero. | 1 | 2 |  | aprovado | Rodada 5: aprovado. Texto de garantia: revisar juridicamente antes de aprovar. |
 | 68 | Preço de Custo | Precio de Costo | 1 | 1 |  | aprovado |  |
 | 69 | Preço de Venda | Precio de Venta | 1 | 1 |  | aprovado |  |
 | 70 | PRODUTO | PRODUCTO | 2 | 23 | PRODUTO → PRODUCTO; Produto → Producto | aprovado |  |
@@ -95,7 +95,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 73 | QUANTIDADE | CANTIDAD | 2 | 5 | QUANTIDADE → CANTIDAD; Quantidade → Cantidad | aprovado |  |
 | 74 | Quantidade de atendimentos | Cantidad de atenciones | 1 | 18 |  | aprovado |  |
 | 75 | Quantidade de veículos atendidos | Cantidad de vehículos atendidos | 1 | 18 |  | aprovado |  |
-| 76 | Refer.fabricante Refer.fabricante Marca | Ref. fabricante Ref. fabricante Marca | 1 | 1 |  | proposto | DÚVIDA Provavel uma linha de cabecalhos de varias colunas num so objeto; confirmar com dado real. |
+| 76 | Refer.fabricante Refer.fabricante Marca | Ref. fabricante Ref. fabricante Marca | 1 | 1 |  | aprovado | Provavel uma linha de cabecalhos de varias colunas num so objeto; confirmar com dado real. Rodada 5: aprovado. |
 | 77 | Relatório Completo/Detalhado | Informe Completo/Detallado | 1 | 20 |  | aprovado |  |
 | 78 | Relatório de Ordem de Serviço Agrupado por Cliente | Informe de Orden de Servicio Agrupado por Cliente | 1 | 1 |  | aprovado |  |
 | 79 | Relatório de Ordem de Serviço Agrupado por Documento | Informe de Orden de Servicio Agrupado por Documento | 1 | 18 |  | aprovado |  |
@@ -107,7 +107,7 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 85 | RESUMO POR ATENDENTES | RESUMEN POR ASESORES | 1 | 1 |  | aprovado | Atendente do PT: "Asesor" proposto; alternativa "Vendedor" (decisao do usuario, D-07). D-07: Atendente = Asesor (aprovado). |
 | 86 | RESUMO POR OS COM VEICULO | RESUMEN POR OS CON VEHÍCULO | 1 | 18 |  | aprovado |  |
 | 87 | RESUMO POR SITUAÇÃO | RESUMEN POR SITUACIÓN | 1 | 19 |  | aprovado |  |
-| 88 | RESUMO POR VENDEDOR DA O.S. | RESUMEN POR VENDEDOR DE LA O.S. | 1 | 18 |  | proposto |  |
+| 88 | RESUMO POR VENDEDOR DA O.S. | RESUMEN POR VENDEDOR DE LA O.S. | 1 | 18 |  | aprovado | Rodada 5: aprovado. |
 | 89 | RESUMO TOTAL POR DOCUMENTOS (OS) | RESUMEN TOTAL POR DOCUMENTOS (OS) | 1 | 18 |  | aprovado |  |
 | 90 | Rodapé do Veiculo manutenção | Pie del Vehículo mantenimiento | 1 | 18 |  | aprovado | D-22: traduzir; confirmar na renderização do lote. Pode ser nome interno de secao; se estiver impresso, traduzir; se for oculto, nao traduzir. |
 | 91 | SERVICO | SERVICIO | 1 | 2 |  | aprovado |  |
@@ -145,14 +145,14 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 123 | TOTALIZADORES | TOTALES | 2 | 20 | TOTALIZADORES → TOTALES; Totalizadores: → Totales: | aprovado |  |
 | 124 | Unidade | Unidad | 1 | 1 |  | aprovado |  |
 | 125 | Valor Comissão | Valor Comisión | 1 | 2 |  | aprovado |  |
-| 126 | Valor Entrada | Valor de Entrada | 2 | 2 | Valor Entrada → Valor de Entrada; VALOR ENTRADA → VALOR DE ENTRADA | proposto | DÚVIDA Contexto fluxo de caixa assumido (Extrato); confirmar. Contexto fluxo de caixa assumido; confirmar. |
+| 126 | Valor Entrada | Valor de Entrada | 2 | 2 | Valor Entrada → Valor de Entrada; VALOR ENTRADA → VALOR DE ENTRADA | aprovado | Contexto fluxo de caixa assumido (Extrato); confirmar. Contexto fluxo de caixa assumido; confirmar. |
 | 127 | VALOR GERAL | VALOR GENERAL | 1 | 1 |  | aprovado |  |
 | 128 | Valor Líquido | Valor Neto | 1 | 1 |  | aprovado |  |
 | 129 | Valor Saída | Valor de Salida | 2 | 2 | Valor Saída → Valor de Salida; VALOR SAÍDA → VALOR DE SALIDA | aprovado |  |
 | 130 | Valor Venda | Valor Venta | 1 | 2 |  | aprovado |  |
 | 131 | VEICULO | VEHÍCULO | 1 | 4 |  | aprovado |  |
 | 132 | VENCIMENTO | VENCIMIENTO | 1 | 3 |  | aprovado |  |
-| 133 | VENDEDOR DA O.S. | VENDEDOR DE LA O.S. | 1 | 18 |  | proposto |  |
+| 133 | VENDEDOR DA O.S. | VENDEDOR DE LA O.S. | 1 | 18 |  | aprovado | Rodada 5: aprovado. |
 | 134 | VEÍCULO - PLACA | VEHÍCULO - MATRÍCULA | 1 | 19 |  | aprovado |  |
 | 135 | Vl. Comissão | Vl. Comisión | 1 | 2 |  | aprovado |  |
 | 136 | Vl. Desconto | Vl. Descuento | 2 | 4 | Vl. Desconto → Vl. Descuento; VL. DESCONTO → VL. DESCUENTO | aprovado |  |
@@ -176,36 +176,36 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 
 | # | Sigla PT | Sigla ES | Expansão PT | Legenda ES | Iniciais batem | Arquivos | Estado | Observação |
 |---|---|---|---|---|---|---|---|---|
-| 1 | DOC. | DOC. | Documento | Documento | sim | 2 | proposto |  |
-| 2 | V.C.U. | V.C.U. | Valor Custo Unitário | Valor Costo Unitario | sim | 19 | proposto |  |
-| 3 | V.C.T. | V.C.T. | Valor Custo Total | Valor Costo Total | sim | 19 | proposto |  |
+| 1 | DOC. | DOC. | Documento | Documento | sim | 2 | aprovado |  |
+| 2 | V.C.U. | V.C.U. | Valor Custo Unitário | Valor Costo Unitario | sim | 19 | aprovado |  |
+| 3 | V.C.T. | V.C.T. | Valor Custo Total | Valor Costo Total | sim | 19 | aprovado |  |
 | 4 | L.B.$ | B.B.$ | Lucro Bruto Valor | Beneficio Bruto Valor | sim | 19 | aprovado | sigla trocada: L.B.$ → B.B.$ |
-| 5 | DESC. | DESC. | Desconto | Descuento | sim | 19 | proposto |  |
-| 6 | V.V.U. | V.V.U. | Valor Venda Unitario | Valor Venta Unitario | sim | 20 | proposto |  |
-| 7 | OS. | OS. | Ordem de Serviço | Orden de Servicio | sim | 18 | proposto |  |
-| 8 | Q.V.A. | C.V.A. | Qtde Venda Por Atendente | Cant. Venta Por Asesor | sim | 1 | proposto | sigla trocada: Q.V.A. → C.V.A. |
-| 9 | V.P.V. | V.P.V. | Venda Por Veiculo | Venta Por Vehículo | sim | 1 | proposto |  |
-| 10 | V.P.A. | V.P.A. | Veiculo por Atendente | Vehículo por Asesor | sim | 19 | proposto |  |
+| 5 | DESC. | DESC. | Desconto | Descuento | sim | 19 | aprovado |  |
+| 6 | V.V.U. | V.V.U. | Valor Venda Unitario | Valor Venta Unitario | sim | 20 | aprovado |  |
+| 7 | OS. | OS. | Ordem de Serviço | Orden de Servicio | sim | 18 | aprovado |  |
+| 8 | Q.V.A. | C.V.A. | Qtde Venda Por Atendente | Cant. Venta Por Asesor | sim | 1 | aprovado | sigla trocada: Q.V.A. → C.V.A. |
+| 9 | V.P.V. | V.P.V. | Venda Por Veiculo | Venta Por Vehículo | sim | 1 | aprovado |  |
+| 10 | V.P.A. | V.P.A. | Veiculo por Atendente | Vehículo por Asesor | sim | 19 | aprovado |  |
 | 11 | M.P.V. | M.P.V. | Media Por Veiculo | Media Por Vehículo | sim | 19 | aprovado |  |
-| 12 | V.V.B. | V.V.B. | Valor Venda Bruto | Valor Venta Bruto | sim | 18 | proposto |  |
+| 12 | V.V.B. | V.V.B. | Valor Venda Bruto | Valor Venta Bruto | sim | 18 | aprovado |  |
 | 13 | V.V.L. | V.V.N. | Valor Venda Liquido | Valor Venta Neto | sim | 18 | aprovado | sigla trocada: V.V.L. → V.V.N. |
 | 14 | L.B.% | B.B.% | Lucro Bruto Percentual | Beneficio Bruto Porcentual | sim | 19 | aprovado | sigla trocada: L.B.% → B.B.% |
-| 15 | Q.D.S. | C.D.S. | Qtde Doc. Por Situação | Cant. Doc. Por Situación | sim | 19 | proposto | sigla trocada: Q.D.S. → C.D.S. |
-| 16 | V.V.T. | V.V.T. | Valor Venda Total | Valor Venta Total | sim | 1 | proposto |  |
+| 15 | Q.D.S. | C.D.S. | Qtde Doc. Por Situação | Cant. Doc. Por Situación | sim | 19 | aprovado | sigla trocada: Q.D.S. → C.D.S. |
+| 16 | V.V.T. | V.V.T. | Valor Venda Total | Valor Venta Total | sim | 1 | aprovado |  |
 
 ## 4. Abreviaturas sem legenda no relatório
 
 | # | PT | ES | Legenda ES | Arquivos | Estado | Observação |
 |---|---|---|---|---|---|---|
-| 1 | COND. DE PAGAMENTO | COND. DE PAGO | Condición de Pago | 19 | proposto | sigla: volta para sua aprovação |
-| 2 | DESC GERAL | DESC GENERAL | Descuento General | 18 | proposto | sigla: volta para sua aprovação |
-| 3 | DESC ITEM | DESC ÍTEM | Descuento del Ítem | 18 | proposto | sigla: volta para sua aprovação |
-| 4 | DESC. ITEM | DESC. ÍTEM | Descuento del Ítem | 18 | proposto | sigla: volta para sua aprovação |
-| 5 | Lancto. | Asto. | Asiento | 2 | proposto | sigla: volta para sua aprovação |
-| 6 | Lcto. | Asto. | Asiento | 2 | proposto | sigla: volta para sua aprovação |
-| 7 | QTD | CANT | Cantidad | 3 | proposto | sigla: volta para sua aprovação |
-| 8 | QTD. | CANT. | Cantidad | 20 | proposto | sigla: volta para sua aprovação |
-| 9 | Qtde. | Cant. | Cantidad | 2 | proposto | sigla: volta para sua aprovação |
+| 1 | COND. DE PAGAMENTO | COND. DE PAGO | Condición de Pago | 19 | aprovado | rodada 5 |
+| 2 | DESC GERAL | DESC GENERAL | Descuento General | 18 | aprovado | rodada 5 |
+| 3 | DESC ITEM | DESC ÍTEM | Descuento del Ítem | 18 | aprovado | rodada 5 |
+| 4 | DESC. ITEM | DESC. ÍTEM | Descuento del Ítem | 18 | aprovado | rodada 5 |
+| 5 | Lancto. | Asto. | Asiento | 2 | aprovado | rodada 5 |
+| 6 | Lcto. | Asto. | Asiento | 2 | aprovado | rodada 5 |
+| 7 | QTD | CANT | Cantidad | 3 | aprovado | rodada 5 |
+| 8 | QTD. | CANT. | Cantidad | 20 | aprovado | rodada 5 |
+| 9 | Qtde. | Cant. | Cantidad | 2 | aprovado | rodada 5 |
 
 ## 5. Termos fiscais MANTIDOS sem tradução (D-03: ICMS, PIS, COFINS, NFE, NF, CPF, CNPJ, RG, IE, INSCRIÇÃO ESTADUAL)
 
@@ -219,6 +219,9 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | 257 | V. Icms | manter (sem tradução) | rejeitado/manter | D-03 |
 | 258 | V. Pis | manter (sem tradução) | rejeitado/manter | D-03 |
 | {@TipoTitulo} | NFE | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
+| {@TipoTitulo} | CX | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
+| {@TipoTitulo} | CR | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
+| {@TipoTitulo} | CX | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
 | {@DescricaoInscricao} | RG: | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
 | {@DescricaoInscricao} | IE: | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
 | {@DescricaoTipoPessoa} | CPF : | manter (sem tradução) | rejeitado/manter | D-03 (literal de exibição) |
@@ -342,13 +345,10 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 
 | Fórmula | PT | ES | Estado | Observação |
 |---|---|---|---|---|
-| {@Titulo} | Relatório Demonstração | Informe de Demostración | proposto | Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; se for sobrescrito, a tradução no arquivo não surte efeito e o título real vem  |
+| {@Titulo} | Relatório Demonstração | Informe de Demostración | aprovado | Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; se for sobrescrito, a tradução no arquivo não surte efeito e o título real vem  |
 | {@TipoTitulo} | CP | CP | aprovado | Sigla; Contas a Pagar -> Cuentas a Pagar (sigla idêntica). |
-| {@TipoTitulo} | CX | CJ | proposto | Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
-| {@TipoTitulo} | CR | CC | proposto | Sigla de tipo de título trocada (CR → CC); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
-| {@TipoTitulo} | CX | CJ | proposto | Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário. |
 | {@TipoTitulo} | IMP | IMP | aprovado | Sigla; Imposto -> Impuesto (sigla idêntica). |
-| {@Filtro} | Código Empresa: 1 | Código de Empresa: 1 | proposto | Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só vale se não for sobrescrito. Decisão do usuário/viabilidade: o aplicativo hospedeir |
+| {@Filtro} | Código Empresa: 1 | Código de Empresa: 1 | aprovado | Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só vale se não for sobrescrito. Decisão do usuário/viabilidade: o aplicativo hospedeir |
 | {@Porduto/Servico} | PRODUTOS | PRODUCTOS | aprovado |  |
 | {@Porduto/Servico} | SERVIÇOS | SERVICIOS | aprovado |  |
 | {@NomeStatus} | Pendente | Pendiente | aprovado |  |
@@ -363,23 +363,23 @@ País: Uruguai. Moeda: real em todos os `_ES` (exceção `_ES_PESOS`, seção 10
 | {@TipoMovimentacao} | Caixa | Caja | aprovado | Sigla/palavra; cabe na coluna. |
 | {@TipoMovimentacao} | CP | CP | aprovado | Sigla idêntica em ES. |
 | {@TipoMovimentacao} | AN | AN | aprovado | Sigla idêntica em ES (AN = Anticipo; Adiantamento). |
-| {@GrupoLancamento} | 1: Pagamentos | 1: Pagos | proposto | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos "1:" e "2:"; a validação deve provar mesma ordem e mesmos grupos. |
-| {@GrupoLancamento} | 2: Adiantamentos | 2: Anticipos | proposto | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos "1:" e "2:"; a validação deve provar mesma ordem e mesmos grupos. |
+| {@GrupoLancamento} | 1: Pagamentos | 1: Pagos | aprovado | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos "1:" e "2:"; a validação deve provar mesma ordem e mesmos grupos. |
+| {@GrupoLancamento} | 2: Adiantamentos | 2: Anticipos | aprovado | D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos "1:" e "2:"; a validação deve provar mesma ordem e mesmos grupos. |
 
 ## 9. Prompts de parâmetros e títulos de gráficos
 
 | Tipo | PT | ES proposto | Estado | Observação |
 |---|---|---|---|---|
-| parâmetro | Pm-estoque.produto_id | Producto (ID) | proposto | nome técnico não muda; cada subrelatório tem o seu |
-| parâmetro | Pm-documento.id | Documento (ID) | proposto | nome técnico não muda; cada subrelatório tem o seu |
-| gráfico Title | Ranking Por Vendedor Atendente | Ranking por Asesor | proposto | Atendente = Asesor (D-07) |
-| gráfico GroupTitle | Vendedor Atendente | Asesor | proposto |  |
-| gráfico DataTitle | Total de Venda (%) | Total de Venta (%) | proposto |  |
-| gráfico Title | Ranking por Condição de Pagamento | Ranking por Condición de Pago | proposto |  |
-| gráfico GroupTitle | Condição de Pagamento | Condición de Pago | proposto |  |
-| gráfico Title | Ranking Por Situação | Ranking por Situación | proposto |  |
-| gráfico GroupTitle | Situação | Situación | proposto |  |
-| gráfico DataTitle | Total de Venda Orçada % | Total de Venta Presupuestada % | proposto | "Orçada" = Presupuestada, coerente com "Total Vendas Orçadas:" |
+| parâmetro | Pm-estoque.produto_id | (manter, sem tradução) | rejeitado/manter | rodada 5: prompt fica como está; o nome técnico não muda |
+| parâmetro | Pm-documento.id | (manter, sem tradução) | rejeitado/manter | rodada 5: prompt fica como está; o nome técnico não muda |
+| gráfico Title | Ranking Por Vendedor Atendente | Ranking Por Asesor | aprovado | Atendente = Asesor (D-07) |
+| gráfico GroupTitle | Vendedor Atendente | Asesor | aprovado |  |
+| gráfico DataTitle | Total de Venda (%) | Total de Venta (%) | aprovado |  |
+| gráfico Title | Ranking por Condição de Pagamento | Ranking por Condición de Pago | aprovado |  |
+| gráfico GroupTitle | Condição de Pagamento | Condición de Pago | aprovado |  |
+| gráfico Title | Ranking Por Situação | Ranking Por Situación | aprovado |  |
+| gráfico GroupTitle | Situação | Situación | aprovado |  |
+| gráfico DataTitle | Total de Venda Orçada % | Total de Venta Presupuestada % | aprovado | "Orçada" = Presupuestada, coerente com "Total Vendas Orçadas:" |
 
 ## 10. Moeda da variante `_ES_PESOS` (OrdemServico e Orcamento)
 

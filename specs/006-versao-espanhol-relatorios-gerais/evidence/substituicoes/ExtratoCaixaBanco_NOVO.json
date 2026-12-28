@@ -39,6 +39,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "VALOR ENTRADA",
+   "es": "VALOR DE ENTRADA",
+   "id": 275
+  },
+  {
+   "local": "principal",
    "objeto": "Text13",
    "texto_pt": "Conta",
    "es": "Cuenta",
@@ -57,6 +64,13 @@
    "texto_pt": "Valor Saída",
    "es": "Valor de Salida",
    "id": 279
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Valor Entrada",
+   "es": "Valor de Entrada",
+   "id": 274
   },
   {
    "local": "principal",
@@ -80,23 +94,14 @@
    "id": 230
   }
  ],
- "pendentes": [
-  {
-   "local": "principal",
-   "objeto": "Text12",
-   "texto_pt": "VALOR ENTRADA",
-   "es": "VALOR DE ENTRADA",
-   "id": 275
-  },
-  {
-   "local": "principal",
-   "objeto": "Text21",
-   "texto_pt": "Valor Entrada",
-   "es": "Valor de Entrada",
-   "id": 274
-  }
- ],
+ "pendentes": [],
  "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
   {
    "local": "principal",
    "formula": "{@TipoTitulo}",
@@ -110,30 +115,5 @@
    "es": "IMP"
   }
  ],
- "literais_pendentes": [
-  {
-   "local": "principal",
-   "formula": "{@Titulo}",
-   "literal_pt": "Relatório Demonstração",
-   "es": "Informe de Demostración"
-  },
-  {
-   "local": "principal",
-   "formula": "{@TipoTitulo}",
-   "literal_pt": "CX",
-   "es": "CJ"
-  },
-  {
-   "local": "principal",
-   "formula": "{@TipoTitulo}",
-   "literal_pt": "CR",
-   "es": "CC"
-  },
-  {
-   "local": "principal",
-   "formula": "{@TipoTitulo}",
-   "literal_pt": "CX",
-   "es": "CJ"
-  }
- ]
+ "literais_pendentes": []
 }

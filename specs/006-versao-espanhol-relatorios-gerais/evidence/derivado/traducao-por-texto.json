@@ -580,8 +580,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 40,
@@ -1002,8 +1004,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 70,
@@ -1016,8 +1020,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 71,
@@ -1072,8 +1078,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 75,
@@ -1142,8 +1150,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "siglas mantidas (iguais em espanhol)",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 80,
@@ -1618,8 +1628,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "V.V.U. se mantiene (coincide en español)",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 113,
@@ -1630,10 +1642,12 @@
   "tipo": "sigla",
   "legenda_es": "Asiento",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "Lançamento: abreviatura propuesta Asto. (asiento contable)",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 114,
@@ -1678,10 +1692,12 @@
   "tipo": "sigla",
   "legenda_es": "Asiento",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "Lançamento: abreviatura propuesta Asto.",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 117,
@@ -2040,8 +2056,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "siglas se mantienen (coinciden en español)",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 142,
@@ -2192,12 +2210,13 @@
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "texto legal de garantía; revisar jurídicamente",
   "obs": [
-   "Texto de garantia: revisar juridicamente antes de aprovar."
+   "Texto de garantia: revisar juridicamente antes de aprovar.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 153,
@@ -2352,12 +2371,13 @@
   "tipo": "sigla",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "sigla sin legenda conocida; no se puede traducir con seguridad",
   "obs": [
-   "Sigla Q.D.S. (Qtde Doc. Por Situacao) proposta como C.D.S.; a legenda no relatorio traz a mesma troca."
+   "Sigla Q.D.S. (Qtde Doc. Por Situacao) proposta como C.D.S.; a legenda no relatorio traz a mesma troca.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 164,
@@ -2368,12 +2388,13 @@
   "tipo": "sigla",
   "legenda_es": "Cantidad Venta por Atendente",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "Q.V.A = Qtde Venda por Atendente; sigla propuesta C.V.A.",
   "obs": [
-   "Atendente do PT: \"Asesor\" proposto; alternativa \"Vendedor\" (decisao do usuario, D-07). Sigla Q.V.A. proposta como C.V.A."
+   "Atendente do PT: \"Asesor\" proposto; alternativa \"Vendedor\" (decisao do usuario, D-07). Sigla Q.V.A. proposta como C.V.A.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 165,
@@ -2384,12 +2405,13 @@
   "tipo": "sigla",
   "legenda_es": "C.V.A. = Cant. Venta Por Atendente",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "'Atendente' mantenido; alternativa Vendedor",
   "obs": [
-   "Atendente do PT: \"Asesor\" proposto; alternativa \"Vendedor\" (decisao do usuario, D-07)."
+   "Atendente do PT: \"Asesor\" proposto; alternativa \"Vendedor\" (decisao do usuario, D-07).",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 166,
@@ -2402,8 +2424,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "QTD",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 167,
@@ -2416,8 +2440,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "cabeçalho de coluna; abreviatura de cantidad",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 168,
@@ -2430,8 +2456,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "cabeçalho de coluna; abreviatura de cantidad",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 169,
@@ -2493,17 +2521,18 @@
   "id": 173,
   "texto": "Refer.fabricante Refer.fabricante Marca",
   "classe": "rotulo",
-  "traduzir": "duvida",
+  "traduzir": "sim",
   "es": "Ref. fabricante Ref. fabricante Marca",
   "tipo": "frase",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "texto repetido (provável cabeçalho de colunas num só objeto); largura estreita, abreviado",
   "obs": [
-   "Provavel uma linha de cabecalhos de varias colunas num so objeto; confirmar com dado real."
+   "Provavel uma linha de cabecalhos de varias colunas num so objeto; confirmar com dado real.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 174,
@@ -2673,8 +2702,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "título de seção",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 186,
@@ -3786,8 +3817,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "legenda de siglas; siglas mantidas",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 264,
@@ -3814,8 +3847,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "legenda de siglas; siglas mantidas",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 266,
@@ -3843,10 +3878,12 @@
   "tipo": "sigla",
   "legenda_es": "V.V.L. = Valor Venta Líquido L.B.% = Lucro Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "Q.D.S. (Qtde) vira C.D.S. (Cant.); sigla alterada, confirmar",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 268,
@@ -3871,10 +3908,12 @@
   "tipo": "sigla",
   "legenda_es": "V.V.T. = Valor Venta Total L.B.% = Lucro Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "Q.D.S. (Qtde) vira C.D.S. (Cant.); sigla alterada, confirmar",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 270,
@@ -3901,8 +3940,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "legenda de sigla",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 272,
@@ -3941,12 +3982,13 @@
   "tipo": "termo",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "igual em espanhol",
   "obs": [
-   "Contexto fluxo de caixa assumido (Extrato); confirmar."
+   "Contexto fluxo de caixa assumido (Extrato); confirmar.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 275,
@@ -3957,12 +3999,13 @@
   "tipo": "termo",
   "legenda_es": "",
   "fiscal": false,
-  "duvida": true,
+  "duvida": false,
   "motivo": "igual em espanhol",
   "obs": [
-   "Contexto fluxo de caixa assumido; confirmar."
+   "Contexto fluxo de caixa assumido; confirmar.",
+   "Rodada 5: aprovado."
   ],
-  "estado": "proposto"
+  "estado": "aprovado"
  },
  {
   "id": 276,
@@ -4117,8 +4160,10 @@
   "fiscal": false,
   "duvida": false,
   "motivo": "O.S. = Orden de Servicio, sigla mantida",
-  "obs": [],
-  "estado": "proposto"
+  "obs": [
+   "Rodada 5: aprovado."
+  ],
+  "estado": "aprovado"
  },
  {
   "id": 287,

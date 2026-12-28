@@ -49,9 +49,9 @@
      "traduzir": true,
      "es": "Informe de Demostración",
      "uso": "Exibida no cabeçalho de página (PageHeaderSection2, objetos Titulo1/Titulo2) em 17 relatórios; nenhuma fórmula ou seleção compara o resultado. O literal é só valor padrão de teste ('Relatório Demonstração'): o aplicativo hospedeiro pode sobrescrever a fórmula em tempo de execução.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Valor padrão que o aplicativo hospedeiro pode sobrescrever em tempo de execução; se for sobrescrito, a tradução no arquivo não surte efeito e o título real vem do aplicativo (fora do escopo do .rpt). Decisão do usuário: traduzir o padrão ou manter.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ]
   },
@@ -101,12 +101,12 @@
     {
      "literal": "01/01/2015",
      "classe": "manter",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Valor padrão de teste (data); exibida ao lado dos rótulos 'Data inicial:'/'Data final:' (textos com marcador {@DataInicio}/{@DataFim}); nenhuma fórmula a compara. Pode ser sobrescrita pelo aplicativo.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Data de teste, não é texto. Dúvida registrada: pode ser sobrescrita em tempo de execução; o formato dd/mm/aaaa é o mesmo no Uruguai.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ]
   },
@@ -156,12 +156,12 @@
     {
      "literal": "01/01/2015",
      "classe": "manter",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Valor padrão de teste (data); exibida ao lado dos rótulos 'Data inicial:'/'Data final:' (textos com marcador {@DataInicio}/{@DataFim}); nenhuma fórmula a compara. Pode ser sobrescrita pelo aplicativo.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Data de teste, não é texto. Dúvida registrada: pode ser sobrescrita em tempo de execução; o formato dd/mm/aaaa é o mesmo no Uruguai.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ]
   },
@@ -189,12 +189,12 @@
     {
      "literal": "M8 Sistemas",
      "classe": "manter",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "variante": "M8 Sistemas"
@@ -237,38 +237,38 @@
     {
      "literal": "CX",
      "classe": "literal_exibicao",
-     "traduzir": true,
-     "es": "CJ",
+     "traduzir": false,
+     "es": "CX",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
-     "duvida": true,
-     "motivo": "Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
+     "duvida": false,
+     "motivo": "Rodada 5: CX e CR ficam sem tradução, como CP, IMP e NFE (códigos técnicos do sistema): rejeitado/manter.",
      "fiscal": false,
      "legenda": "Caixa -> Caja (saída, case 4). Sigla ES 'CJ'.",
-     "estado": "proposto"
+     "estado": "manter"
     },
     {
      "literal": "CR",
      "classe": "literal_exibicao",
-     "traduzir": true,
-     "es": "CC",
+     "traduzir": false,
+     "es": "CR",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
-     "duvida": true,
-     "motivo": "Sigla de tipo de título trocada (CR → CC); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
+     "duvida": false,
+     "motivo": "Rodada 5: CX e CR ficam sem tradução, como CP, IMP e NFE (códigos técnicos do sistema): rejeitado/manter.",
      "fiscal": false,
      "legenda": "Contas a Receber -> Cuentas a Cobrar (sigla ES 'CC').",
-     "estado": "proposto"
+     "estado": "manter"
     },
     {
      "literal": "CX",
      "classe": "literal_exibicao",
-     "traduzir": true,
-     "es": "CJ",
+     "traduzir": false,
+     "es": "CX",
      "uso": "Exibida na coluna estreita (largura 403 twips) do detalhe (TSection4, objeto TipoTitulo1) de ExtratoCaixaBanco e ExtratoCaixaBanco_NOVO. Nenhuma fórmula/seleção compara o resultado; a chave do 'select' é {extrato_caixa.tipo_titulo} (código do banco, não traduzir). Sem coluna de cabeçalho nem legenda no relatório. Legenda proposta: Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
-     "duvida": true,
-     "motivo": "Sigla de tipo de título trocada (CX → CJ); CR pode ser Cuenta Corriente ou Cuentas por Cobrar: decisão do usuário.",
+     "duvida": false,
+     "motivo": "Rodada 5: CX e CR ficam sem tradução, como CP, IMP e NFE (códigos técnicos do sistema): rejeitado/manter.",
      "fiscal": false,
      "legenda": "Caixa -> Caja (entrada, case 52; mesmo texto de case 4).",
-     "estado": "proposto"
+     "estado": "manter"
     },
     {
      "literal": "IMP",
@@ -315,9 +315,9 @@
      "traduzir": true,
      "es": "Código de Empresa: 1",
      "uso": "Exibida em TSection1 (Filtro1) sob o título 'Filtros Utilizados' em 15 relatórios; nenhuma fórmula a compara. Valor padrão de teste que o aplicativo hospedeiro pode sobrescrever com o texto real dos filtros.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Texto de filtro montado pelo aplicativo em execução: a tradução do padrão só vale se não for sobrescrito. Decisão do usuário/viabilidade: o aplicativo hospedeiro gera o texto em português?",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ]
   },
@@ -336,12 +336,12 @@
     {
      "literal": "Topcar",
      "classe": "manter",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "variante": "Topcar"
@@ -517,13 +517,13 @@
     {
      "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
      "classe": "literal_logica",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
      "fiscal": true,
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
@@ -543,13 +543,13 @@
     {
      "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
      "classe": "literal_logica",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
      "fiscal": true,
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
@@ -801,12 +801,12 @@
     {
      "literal": "TopCar",
      "classe": "manter",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Nome do aplicativo/empresa exibido em TSection3 (NomeAplicativo1) no rodapé; nenhuma fórmula o compara. Pode ser sobrescrito pelo aplicativo hospedeiro.",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Nome de empresa/aplicativo: não traduzir (Princípio XIV). Dúvida registrada: sobrescrita em tempo de execução.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "variante": "TopCar"
@@ -1380,13 +1380,13 @@
     {
      "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
      "classe": "literal_logica",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
      "fiscal": true,
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
@@ -1452,13 +1452,13 @@
     {
      "literal": "separadores/máscara de formatação ('.', '-', '/', '(', ')', ' ')",
      "classe": "literal_logica",
-     "traduzir": false,
+     "traduzir": true,
      "es": null,
      "uso": "Máscara CNPJ 00.000.000/0000-00 e CPF 000.000.000-00 aplicada a dado do banco; exibida em texto com marcador/campo do cabeçalho. Tamanho 14/11 escolhe o ramo (lógica).",
-     "duvida": true,
+     "duvida": false,
      "motivo": "Máscara de CNPJ/CPF brasileiro sobre dado do banco; manter. Formato uruguaio (RUT/C.I.) é decisão separada do usuário.",
      "fiscal": true,
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "nota": "Formato fiscal brasileiro; registrar dúvida se o Uruguai exige outra máscara."
@@ -1668,7 +1668,7 @@
      "uso": "Fórmula usada como chave de grupo/ordenação (prefixos '1:' e '2:' garantem a ordem); não aparece em nenhum campo ou texto do JSON e nenhuma outra fórmula a referencia. A seleção de grupos dos JSON está vazia (a definição de grupos não é capturada).",
      "duvida": false,
      "motivo": "D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos \"1:\" e \"2:\"; a validação deve provar mesma ordem e mesmos grupos.",
-     "estado": "proposto"
+     "estado": "aprovado"
     },
     {
      "literal": "2: Adiantamentos",
@@ -1678,7 +1678,7 @@
      "uso": "Idem; ramo else de {lancamentos.tipo_titulo} <> 99.",
      "duvida": false,
      "motivo": "D-10: chave de agrupamento cujo texto é exibido; traduzir mantendo os prefixos \"1:\" e \"2:\"; a validação deve provar mesma ordem e mesmos grupos.",
-     "estado": "proposto"
+     "estado": "aprovado"
     }
    ],
    "nota": "Sugestão: marcar como dúvida e não alterar até verificar se o nome do grupo é impresso."
@@ -1724,12 +1724,12 @@
     "EstoqueSaldoFamilia"
    ],
    "classe": "parametro",
-   "traduzir": true,
-   "es": "Producto (ID)",
+   "traduzir": false,
+   "es": "Pm-estoque.produto_id",
    "duvida": true,
    "motivo": "O texto do prompt é idêntico ao nome técnico do parâmetro (tabela.campo). Traduzir só o prompt visível; o NOME do parâmetro não muda. Se o prompt técnico for o desejado, manter. Decisão do usuário.",
    "uso": "Prompt exibido ao pedir o parâmetro de produto no relatório de estoque; só relevante se o relatório for aberto com solicitação de parâmetro (o aplicativo hospedeiro pode fornecer o valor sem prompt).",
-   "estado": "proposto"
+   "estado": "manter"
   },
   {
    "nome": "Pm-documento.id",
@@ -1742,8 +1742,8 @@
     "OrdemServico_Ocean"
    ],
    "classe": "parametro",
-   "traduzir": true,
-   "es": "Documento (ID)",
+   "traduzir": false,
+   "es": "Pm-documento.id",
    "duvida": true,
    "motivo": "Prompt idêntico ao nome técnico do parâmetro. Candidato: 'Documento (ID)' em Orcamento ('Presupuesto (ID)') e Orden de Servicio nos demais. Decisão do usuário.",
    "uso": "Prompt do parâmetro de documento; valor normalmente passado pelo aplicativo hospedeiro.",
@@ -1754,7 +1754,7 @@
     "OrdemServicoOficina": "Orden de Servicio (ID)",
     "OrdemServico_Ocean": "Orden de Servicio (ID)"
    },
-   "estado": "proposto"
+   "estado": "manter"
   }
  ],
  "graficos": [

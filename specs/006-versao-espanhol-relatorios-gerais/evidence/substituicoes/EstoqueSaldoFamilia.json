@@ -53,6 +53,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "Refer.fabricante\nRefer.fabricante\nMarca",
+   "es": "Ref. fabricante Ref. fabricante Marca",
+   "id": 173
+  },
+  {
+   "local": "principal",
    "objeto": "Text24",
    "texto_pt": "Família: {estoque.familia_id} - {estoque.familia_nome}",
    "es": "Familia: {estoque.familia_id} - {estoque.familia_nome}",
@@ -73,22 +80,14 @@
    "id": 129
   }
  ],
- "pendentes": [
-  {
-   "local": "principal",
-   "objeto": "Text13",
-   "texto_pt": "Refer.fabricante\nRefer.fabricante\nMarca",
-   "es": "Ref. fabricante Ref. fabricante Marca",
-   "id": 173
-  }
- ],
- "literais_formula": [],
- "literais_pendentes": [
+ "pendentes": [],
+ "literais_formula": [
   {
    "local": "principal",
    "formula": "{@Titulo}",
    "literal_pt": "Relatório Demonstração",
    "es": "Informe de Demostración"
   }
- ]
+ ],
+ "literais_pendentes": []
 }

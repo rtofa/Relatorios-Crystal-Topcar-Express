@@ -34,6 +34,9 @@ description: "Tarefas da feature 006: versão em espanhol (_ES) dos relatórios 
 - D-23: subrelatórios em seções suprimidas também são traduzidos com as mesmas tabelas; falha de edição neles NÃO marca PARCIAL: apenas reportar.
 - D-22: traduzir "Rodapé do Veiculo manutenção" e confirmar na renderização do lote. D-09/D-21: verificar na renderização se `{@Titulo}` e `{@Filtro}` são sobrescritos pelo aplicativo e reportar.
 - D-17 ("Verdadeiro", campo booleano `{@cabpagamento}`): NÃO traduzir nem alterar o formato do campo; D-17 e D-20 vão para uma feature de português (`evidence/achados-pt.md`).
+- Rodada 5 (glossário v4, tudo aprovado): `{@TipoTitulo}` CX, CR, CP, IMP e NFE ficam SEM tradução (códigos técnicos); prompts de parâmetro (`Pm-estoque.produto_id`, `Pm-documento.id`) ficam SEM tradução; títulos de gráfico traduzidos preservando a caixa do PT ("Ranking Por Asesor", "Ranking Por Situación", "Ranking por Condición de Pago").
+- Condição do texto de garantia: aprovado para gerar; a revisão do cliente é condição para ENTREGAR `OrdemServico_ES` (e `OrdemServico_ES_PESOS`, `Orcamento`, e qualquer `_ES` que o contenha) a ele; registrar no changelog (T030, T036, T043) e na spec.
+- Condição "Refer.fabricante Refer.fabricante Marca": o texto muda de tamanho dentro de um único objeto; na validação do lote conferir na renderização o alinhamento das colunas e reportar.
 - D-10: `{@GrupoLancamento}` traduzido mantendo os prefixos "1:" e "2:"; a validação prova mesma ordem e mesmos grupos.
 
 ---

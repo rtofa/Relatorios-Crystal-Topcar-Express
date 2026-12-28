@@ -18,10 +18,24 @@
   },
   {
    "local": "principal",
+   "objeto": "Text20",
+   "texto_pt": "Lcto.",
+   "es": "Asto.",
+   "id": 116
+  },
+  {
+   "local": "principal",
    "objeto": "Text21",
    "texto_pt": "Produto/Serviço",
    "es": "Producto/Servicio",
    "id": 159
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "Qtde.",
+   "es": "Cant.",
+   "id": 168
   },
   {
    "local": "principal",
@@ -59,29 +73,14 @@
    "id": 233
   }
  ],
- "pendentes": [
-  {
-   "local": "principal",
-   "objeto": "Text20",
-   "texto_pt": "Lcto.",
-   "es": "Asto.",
-   "id": 116
-  },
-  {
-   "local": "principal",
-   "objeto": "Text25",
-   "texto_pt": "Qtde.",
-   "es": "Cant.",
-   "id": 168
-  }
- ],
- "literais_formula": [],
- "literais_pendentes": [
+ "pendentes": [],
+ "literais_formula": [
   {
    "local": "principal",
    "formula": "{@Titulo}",
    "literal_pt": "Relatório Demonstração",
    "es": "Informe de Demostración"
   }
- ]
+ ],
+ "literais_pendentes": []
 }

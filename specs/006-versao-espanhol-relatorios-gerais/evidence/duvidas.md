@@ -74,3 +74,10 @@ Lista curta em `pendentes-aprovacao.md`.
 
 - `{@NomeStatus}` "Agrupado/Faturado/NF" → "Agrupado/Facturado/NF" (D-03: NF e NFE sem tradução): respondida, aprovado. `{@TipoTitulo}` mantém "NFE" (conferido; não há "CFE" em nenhuma tabela).
 - `{@TipoTitulo}` "CX" → "CJ" e "CR" → "CC" (siglas trocadas) voltaram para `proposto` (CR pode ser Cuenta Corriente ou Cuentas por Cobrar): aberta.
+
+## F. Rodada 5 (aprovação do glossário v4)
+
+- Aprovados: itens 67, 76, 88, 126 e 133 da seção 1; todas as siglas e abreviaturas; `{@Titulo}`, `{@Filtro}`, `{@GrupoLancamento}`; títulos de gráfico (caixa do PT preservada).
+- Rejeitado/manter: `{@TipoTitulo}` CX e CR (como CP, IMP e NFE) e os prompts de parâmetro.
+- Condições: revisão do cliente sobre o texto de garantia antes de ENTREGAR `OrdemServico_ES`; conferir o alinhamento das colunas de "Refer.fabricante" na renderização do lote.
+- Pendentes de aprovação: nenhum. Lote 1 (Financeiro) liberado, aguardando o seu comando.

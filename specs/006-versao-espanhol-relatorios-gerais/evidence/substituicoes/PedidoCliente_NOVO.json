@@ -25,10 +25,24 @@
   },
   {
    "local": "principal",
+   "objeto": "LegendaVVU1",
+   "texto_pt": "V.V.U.  =  Valor Venda Unitario",
+   "es": "V.V.U. = Valor Venta Unitario",
+   "id": 271
+  },
+  {
+   "local": "principal",
    "objeto": "Text21",
    "texto_pt": "Cod.  -  Produto",
    "es": "Cód. - Producto",
    "id": 37
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
   },
   {
    "local": "principal",
@@ -53,40 +67,17 @@
   },
   {
    "local": "principal",
-   "objeto": "Text19",
-   "texto_pt": "Totalizadores:",
-   "es": "Totales:",
-   "id": 252
-  },
-  {
-   "local": "principal",
-   "objeto": "TotQtdRotS2",
-   "texto_pt": "Totalizadores:",
-   "es": "Totales:",
-   "id": 252
-  }
- ],
- "pendentes": [
-  {
-   "local": "principal",
-   "objeto": "LegendaVVU1",
-   "texto_pt": "V.V.U.  =  Valor Venda Unitario",
-   "es": "V.V.U. = Valor Venta Unitario",
-   "id": 271
-  },
-  {
-   "local": "principal",
-   "objeto": "Text25",
-   "texto_pt": "QTD.",
-   "es": "CANT.",
-   "id": 167
-  },
-  {
-   "local": "principal",
    "objeto": "QtdSimpl1",
    "texto_pt": "QTD.",
    "es": "CANT.",
    "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
   },
   {
    "local": "principal",
@@ -101,15 +92,23 @@
    "texto_pt": "QTD.",
    "es": "CANT.",
    "id": 167
+  },
+  {
+   "local": "principal",
+   "objeto": "TotQtdRotS2",
+   "texto_pt": "Totalizadores:",
+   "es": "Totales:",
+   "id": 252
   }
  ],
- "literais_formula": [],
- "literais_pendentes": [
+ "pendentes": [],
+ "literais_formula": [
   {
    "local": "principal",
    "formula": "{@Titulo}",
    "literal_pt": "Relatório Demonstração",
    "es": "Informe de Demostración"
   }
- ]
+ ],
+ "literais_pendentes": []
 }

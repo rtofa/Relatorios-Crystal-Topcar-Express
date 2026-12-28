@@ -290,6 +290,13 @@
    "id": 157
   },
   {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text4",
+   "texto_pt": "QTD",
+   "es": "CANT",
+   "id": 166
+  },
+  {
    "local": "subrelatorio:ItensNaoAprovados",
    "objeto": "Text13",
    "texto_pt": "ITENS/SERVIÇOS NÃO APROVADOS",
@@ -423,16 +430,20 @@
    "id": 306
   }
  ],
- "pendentes": [
-  {
-   "local": "subrelatorio:Itens",
-   "objeto": "Text4",
-   "texto_pt": "QTD",
-   "es": "CANT",
-   "id": 166
-  }
- ],
+ "pendentes": [],
  "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@Filtro}",
+   "literal_pt": "Código Empresa: 1",
+   "es": "Código de Empresa: 1"
+  },
   {
    "local": "subrelatorio:ItensNaoAprovados",
    "formula": "{@Porduto/Servico}",
@@ -446,18 +457,5 @@
    "es": "SERVICIOS"
   }
  ],
- "literais_pendentes": [
-  {
-   "local": "principal",
-   "formula": "{@Titulo}",
-   "literal_pt": "Relatório Demonstração",
-   "es": "Informe de Demostración"
-  },
-  {
-   "local": "principal",
-   "formula": "{@Filtro}",
-   "literal_pt": "Código Empresa: 1",
-   "es": "Código de Empresa: 1"
-  }
- ]
+ "literais_pendentes": []
 }

@@ -25,6 +25,41 @@
   },
   {
    "local": "principal",
+   "objeto": "Text54",
+   "texto_pt": "Q.V.A.    =    Qtde Venda Por          \t\tAtendente\n\n",
+   "es": "C.V.A. = Cant. Venta Por Asesor",
+   "id": 165
+  },
+  {
+   "local": "principal",
+   "objeto": "Text50",
+   "texto_pt": "V.P.V.    =    Venda Por Veiculo\nV.P.A.    =    Veiculo por Atendente\nM.P.V.   =    Media Por Veiculo\n",
+   "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
+   "id": 263
+  },
+  {
+   "local": "principal",
+   "objeto": "Text7",
+   "texto_pt": "V.V.T.    =    Valor Venda Total\nL.B.%   =     Lucro Bruto Percentual\nQ.D.S.   = Qtde Doc. Por Situação",
+   "es": "V.V.T. = Valor Venta Total B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
+   "id": 269
+  },
+  {
+   "local": "principal",
+   "objeto": "Text30",
+   "texto_pt": "L.B.$     = Lucro Bruto Valor\nDESC.    =    Desconto\nV.V.U.  =    Valor Venda Unitario\n",
+   "es": "B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario",
+   "id": 112
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "DOC.   = Documento\t               \nV.C.U.   = Valor Custo Unitário\t\nV.C.T.     =       Valor Custo Total \t\n\t\t\n",
+   "es": "DOC. = Documento V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total",
+   "id": 79
+  },
+  {
+   "local": "principal",
    "objeto": "Text24",
    "texto_pt": "Relatório Completo/Detalhado",
    "es": "Informe Completo/Detallado",
@@ -43,6 +78,13 @@
    "texto_pt": "L.B.$\n",
    "es": "B.B.$",
    "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
   },
   {
    "local": "principal",
@@ -74,6 +116,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text32",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
    "objeto": "Text10",
    "texto_pt": "    Cod.  -   Cliente",
    "es": "Cód. - Cliente",
@@ -95,6 +144,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text22",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
+  },
+  {
+   "local": "principal",
    "objeto": "Text19",
    "texto_pt": "Totalizadores:",
    "es": "Totales:",
@@ -113,6 +169,13 @@
    "texto_pt": "L.B.$\n",
    "es": "B.B.$",
    "id": 111
+  },
+  {
+   "local": "principal",
+   "objeto": "Text47",
+   "texto_pt": "QTD.",
+   "es": "CANT.",
+   "id": 167
   },
   {
    "local": "principal",
@@ -235,6 +298,13 @@
   },
   {
    "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text5",
+   "texto_pt": "Q.V.A",
+   "es": "C.V.A",
+   "id": 164
+  },
+  {
+   "local": "subrelatorio:Resumo Atendente",
    "objeto": "Text43",
    "texto_pt": "L.B. %\n",
    "es": "B.B. %",
@@ -255,6 +325,13 @@
    "id": 252
   },
   {
+   "local": "subrelatorio:Resumo Atendente",
+   "objeto": "Text7",
+   "texto_pt": "Q.V.A",
+   "es": "C.V.A",
+   "id": 164
+  },
+  {
    "local": "subrelatorio:Resumo Condição de Pagamento",
    "objeto": "Text46",
    "texto_pt": "L.B. %\n",
@@ -267,6 +344,13 @@
    "texto_pt": "L.B.$\n",
    "es": "B.B.$",
    "id": 111
+  },
+  {
+   "local": "subrelatorio:Resumo Condição de Pagamento",
+   "objeto": "Text2",
+   "texto_pt": "COND. DE PAGAMENTO",
+   "es": "COND. DE PAGO",
+   "id": 39
   },
   {
    "local": "subrelatorio:Resumo Condição de Pagamento",
@@ -403,6 +487,13 @@
   },
   {
    "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text5",
+   "texto_pt": "Q.D.S",
+   "es": "C.D.S",
+   "id": 163
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text2",
    "texto_pt": "SITUAÇÃO",
    "es": "SITUACIÓN",
@@ -424,113 +515,27 @@
   },
   {
    "local": "subrelatorio:Resumo por Situação",
+   "objeto": "Text7",
+   "texto_pt": "Q.D.S",
+   "es": "C.D.S",
+   "id": 163
+  },
+  {
+   "local": "subrelatorio:Resumo por Situação",
    "objeto": "Text19",
    "texto_pt": "Totalizadores:",
    "es": "Totales:",
    "id": 252
   }
  ],
- "pendentes": [
-  {
-   "local": "principal",
-   "objeto": "Text54",
-   "texto_pt": "Q.V.A.    =    Qtde Venda Por          \t\tAtendente\n\n",
-   "es": "C.V.A. = Cant. Venta Por Asesor",
-   "id": 165
-  },
-  {
-   "local": "principal",
-   "objeto": "Text50",
-   "texto_pt": "V.P.V.    =    Venda Por Veiculo\nV.P.A.    =    Veiculo por Atendente\nM.P.V.   =    Media Por Veiculo\n",
-   "es": "V.P.V. = Venta Por Vehículo V.P.A. = Vehículo por Asesor M.P.V. = Media Por Vehículo",
-   "id": 263
-  },
-  {
-   "local": "principal",
-   "objeto": "Text7",
-   "texto_pt": "V.V.T.    =    Valor Venda Total\nL.B.%   =     Lucro Bruto Percentual\nQ.D.S.   = Qtde Doc. Por Situação",
-   "es": "V.V.T. = Valor Venta Total B.B.% = Beneficio Bruto Porcentual C.D.S. = Cant. Doc. Por Situación",
-   "id": 269
-  },
-  {
-   "local": "principal",
-   "objeto": "Text30",
-   "texto_pt": "L.B.$     = Lucro Bruto Valor\nDESC.    =    Desconto\nV.V.U.  =    Valor Venda Unitario\n",
-   "es": "B.B.$ = Beneficio Bruto Valor DESC. = Descuento V.V.U. = Valor Venta Unitario",
-   "id": 112
-  },
-  {
-   "local": "principal",
-   "objeto": "Text29",
-   "texto_pt": "DOC.   = Documento\t               \nV.C.U.   = Valor Custo Unitário\t\nV.C.T.     =       Valor Custo Total \t\n\t\t\n",
-   "es": "DOC. = Documento V.C.U. = Valor Costo Unitario V.C.T. = Valor Costo Total",
-   "id": 79
-  },
-  {
-   "local": "principal",
-   "objeto": "Text25",
-   "texto_pt": "QTD.",
-   "es": "CANT.",
-   "id": 167
-  },
-  {
-   "local": "principal",
-   "objeto": "Text32",
-   "texto_pt": "QTD.",
-   "es": "CANT.",
-   "id": 167
-  },
-  {
-   "local": "principal",
-   "objeto": "Text22",
-   "texto_pt": "QTD.",
-   "es": "CANT.",
-   "id": 167
-  },
-  {
-   "local": "principal",
-   "objeto": "Text47",
-   "texto_pt": "QTD.",
-   "es": "CANT.",
-   "id": 167
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text5",
-   "texto_pt": "Q.V.A",
-   "es": "C.V.A",
-   "id": 164
-  },
-  {
-   "local": "subrelatorio:Resumo Atendente",
-   "objeto": "Text7",
-   "texto_pt": "Q.V.A",
-   "es": "C.V.A",
-   "id": 164
-  },
-  {
-   "local": "subrelatorio:Resumo Condição de Pagamento",
-   "objeto": "Text2",
-   "texto_pt": "COND. DE PAGAMENTO",
-   "es": "COND. DE PAGO",
-   "id": 39
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text5",
-   "texto_pt": "Q.D.S",
-   "es": "C.D.S",
-   "id": 163
-  },
-  {
-   "local": "subrelatorio:Resumo por Situação",
-   "objeto": "Text7",
-   "texto_pt": "Q.D.S",
-   "es": "C.D.S",
-   "id": 163
-  }
- ],
+ "pendentes": [],
  "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
   {
    "local": "subrelatorio:Resumo por Situação",
    "formula": "{@NomeStatus}",
@@ -586,12 +591,5 @@
    "es": "Agrupado/Cerrado"
   }
  ],
- "literais_pendentes": [
-  {
-   "local": "principal",
-   "formula": "{@Titulo}",
-   "literal_pt": "Relatório Demonstração",
-   "es": "Informe de Demostración"
-  }
- ]
+ "literais_pendentes": []
 }

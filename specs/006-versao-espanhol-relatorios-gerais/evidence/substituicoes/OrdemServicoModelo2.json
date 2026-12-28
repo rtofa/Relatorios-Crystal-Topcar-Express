@@ -424,8 +424,7 @@
   }
  ],
  "pendentes": [],
- "literais_formula": [],
- "literais_pendentes": [
+ "literais_formula": [
   {
    "local": "principal",
    "formula": "{@Titulo}",
@@ -438,5 +437,6 @@
    "literal_pt": "Código Empresa: 1",
    "es": "Código de Empresa: 1"
   }
- ]
+ ],
+ "literais_pendentes": []
 }

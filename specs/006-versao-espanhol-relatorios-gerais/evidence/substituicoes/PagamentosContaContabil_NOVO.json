@@ -18,6 +18,13 @@
   },
   {
    "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Lancto.",
+   "es": "Asto.",
+   "id": 113
+  },
+  {
+   "local": "principal",
    "objeto": "Text24",
    "texto_pt": "Emissão",
    "es": "Emisión",
@@ -108,16 +115,14 @@
    "id": 230
   }
  ],
- "pendentes": [
+ "pendentes": [],
+ "literais_formula": [
   {
    "local": "principal",
-   "objeto": "Text21",
-   "texto_pt": "Lancto.",
-   "es": "Asto.",
-   "id": 113
-  }
- ],
- "literais_formula": [
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
   {
    "local": "principal",
    "formula": "{@TipoMovimentacao}",
@@ -135,14 +140,6 @@
    "formula": "{@TipoMovimentacao}",
    "literal_pt": "AN",
    "es": "AN"
-  }
- ],
- "literais_pendentes": [
-  {
-   "local": "principal",
-   "formula": "{@Titulo}",
-   "literal_pt": "Relatório Demonstração",
-   "es": "Informe de Demostración"
   },
   {
    "local": "principal",
@@ -156,5 +153,6 @@
    "literal_pt": "2: Adiantamentos",
    "es": "2: Anticipos"
   }
- ]
+ ],
+ "literais_pendentes": []
 }
