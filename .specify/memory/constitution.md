@@ -1,5 +1,17 @@
 <!--
 Sync Impact Report
+Versão: 1.5.0 -> 1.6.0 (MINOR: novo Princípio XIV, Versão em Espanhol)
+Adicionado: Princípio XIV. Versão em Espanhol.
+Alterados: Princípio II (relatório GERAL exige versão ES), Fluxo Obrigatório de Alteração (novo
+  passo 6; antigos 6 a 8 viram 7 a 9), Governance (revisão de conformidade inclui a versão ES).
+Pendente: `.specify/memory/glossario-es.md` não existe; será criado e aprovado na feature 006,
+  a partir dos textos reais. O PedidoCliente_NOVO entra no escopo da feature 006.
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.4.0 -> 1.5.0 (MINOR: novo Princípio XIII, Controle de Versão)
+Alterados: Princípio X, Princípio XII, Fluxo (passos 0 e 8), Governance. Aprovada em 2026-12-28.
+-->
+<!--
+Sync Impact Report (histórico)
 Versão: 1.4.0 -> 1.5.0 (MINOR: novo Princípio XIII, Controle de Versão)
 Adicionado: Princípio XIII. Controle de Versão.
 Alterados: Princípio X (git permitido nos termos do XIII), Princípio XII (push ao repositório do
@@ -41,6 +53,8 @@ cliente só passam a valer por emenda desta constituição.
 Alterações em relatórios GERAIS afetam todos os clientes e DEVEM ter confirmação explícita do
 usuário antes da execução, acompanhada da lista de clientes afetados sempre que possível.
 Alterações em relatórios de CLIENTE afetam somente aquele cliente.
+Todo relatório GERAL criado ou alterado exige também versão em espanhol, nos termos do
+Princípio XIV.
 
 ### III. Isolamento entre Clientes
 NÃO DEVE haver cópia, movimentação ou replicação de alterações entre um relatório geral e um
@@ -147,6 +161,41 @@ e) NUNCA usar push forçado, reescrever histórico, pular verificações (`--no-
 f) NÃO commitar credenciais, PDFs de `REFERENCIAS` nem saídas de teste com dados reais de
    cliente, salvo autorização do usuário. Em dúvida, PARAR e perguntar.
 
+### XIV. Versão em Espanhol
+a) ESCOPO. Todo relatório GERAL (Princípio II) criado ou alterado por uma feature DEVE ganhar
+também uma versão em espanhol, entregue na mesma feature. Relatório específico de cliente
+(pasta de cliente, ou nome de cliente no nome do arquivo) NÃO exige versão em espanhol. A palavra
+"Cliente" em nomes como `OrdemServicoCliente`, `PedidoCliente` ou `OrdemServicoDocumento_Cliente`
+é um tipo de agrupamento, NÃO nome de cliente; relatórios assim são GERAIS.
+
+b) O QUE TRADUZIR: somente os textos fixos escritos no relatório: títulos, rótulos, cabeçalhos de
+coluna, legendas de siglas, rodapés, textos de solicitação de parâmetros, títulos de gráficos e
+literais de exibição dentro de fórmulas.
+
+c) O QUE NÃO TRADUZIR: campos de dados; nomes de campos, fórmulas, parâmetros, grupos e seções;
+literais de fórmula usados em lógica (comparações e condições); valores que vêm do banco
+(situação, condição de pagamento, produto etc.); nome da empresa e logo (parametrizáveis);
+conexões. Em dúvida se um literal é de exibição ou de lógica, o agente PARA e pergunta
+(Princípio XI).
+
+d) NOME E ORIGEM: `<NomeDoRelatório>_ES.rpt`, na mesma pasta da versão em português. É gerado
+SOMENTE a partir da versão em português FINAL e já validada da mesma feature. Se já existir a
+`_ES` e a versão em português correspondente for alterada, a `_ES` é regenerada a partir da nova
+versão, com backup e hash da `_ES` anterior (Princípio IV) e registro no changelog (Princípio
+VIII). Nunca é alterada à mão sem essa regeneração.
+
+e) GLOSSÁRIO ÚNICO em `.specify/memory/glossario-es.md`, aprovado pelo usuário. Se o arquivo não
+existir, é criado com os termos necessários e só vale após aprovação do usuário. Termo ou sigla
+que não esteja nele: propor e AGUARDAR a aprovação antes de usar.
+
+f) VALIDAÇÃO: com dados fictícios, a versão ES DEVE produzir os mesmos números e a mesma
+estrutura (campos, fórmulas, grupos, seções) que a versão PT, diferindo só nos textos fixos.
+Texto que não couber no objeto (corte ou estouro) DEVE ser reportado, e ajuste de largura só com
+aprovação do usuário.
+
+g) Cada spec de feature que cria ou altera relatório GERAL DEVE incluir a versão ES como
+requisito.
+
 ## Restrições de Pastas e Ambiente
 
 - Os relatórios existem SOMENTE nesta máquina. O envio aos clientes é feito manualmente pelo
@@ -181,9 +230,10 @@ f) NÃO commitar credenciais, PDFs de `REFERENCIAS` nem saídas de teste com dad
 3. Criar o backup e confirmá-lo (Princípio IV).
 4. Alterar somente o escopo solicitado (Princípios I e V).
 5. Validar: carregar, executar com dados de teste e comparar com o backup (Princípios VI e VII).
-6. Registrar a alteração no changelog (Princípio VIII).
-7. Entregar para revisão, sem envio (Princípio XII).
-8. Commit e push na `main` após a entrega validada (Princípio XIII).
+6. Gerar e validar a versão em espanhol (Princípio XIV), se o relatório for GERAL.
+7. Registrar a alteração no changelog (Princípio VIII).
+8. Entregar para revisão, sem envio (Princípio XII).
+9. Commit e push na `main` após a entrega validada (Princípio XIII).
 
 Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário.
 
@@ -199,6 +249,7 @@ Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário
   - PATCH: esclarecimentos, correções de texto ou ajustes não semânticos.
 - Revisão de conformidade: antes de cada entrega, o agente DEVE verificar e informar:
   pull feito e push concluído; backup criado e confirmado; classificação GERAL/CLIENTE
-  registrada; changelog gravado; validação aprovada sem divergência não explicada. Qualquer item não conforme BLOQUEIA a entrega.
+  registrada; changelog gravado; validação aprovada sem divergência não explicada; versão em espanhol gerada e validada, ou
+  relatório de CLIENTE (Princípio XIV). Qualquer item não conforme BLOQUEIA a entrega.
 
-**Version**: 1.5.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
+**Version**: 1.6.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
