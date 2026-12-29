@@ -397,3 +397,4 @@ Valem só para o objeto indicado; os demais relatórios seguem a tabela geral.
 | Relatório | Objeto | PT | ES (exceção) | ES geral | Estado | Observação |
 |---|---|---|---|---|---|---|
 | OrdemServico | Text7 | CEP: {documento.empresa_endereco_cep} | C.P.: {documento.empresa_endereco_cep} | Cód. Postal: | aprovado | Lote 2: "Cód. Postal:" estourava a largura (1844 twips, fonte 12). Se "C.P.: 12345-678" ainda cortar, usar "CP:" e reportar. Sem alterar a fonte nem alargar. |
+| Orcamento | Text7 | CEP: {documento.empresa_endereco_cep} | C.P.: {documento.empresa_endereco_cep} | Cód. Postal: | aprovado | Lote 2 (extra), 2026-12-29: mesmo estouro do OrdemServico.Text7 (1800 twips); o usuário estendeu a exceção a este objeto. Sem alterar fonte nem largura. |

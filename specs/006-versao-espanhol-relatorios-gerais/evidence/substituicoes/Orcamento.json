@@ -27,8 +27,9 @@
    "local": "principal",
    "objeto": "Text7",
    "texto_pt": "CEP: {documento.empresa_endereco_cep}",
-   "es": "Cód. Postal: {documento.empresa_endereco_cep}",
-   "id": 19
+   "es": "C.P.: {documento.empresa_endereco_cep}",
+   "id": 19,
+   "excecao": "glossario v5, secao 11"
   },
   {
    "local": "principal",
@@ -209,7 +210,7 @@
    "local": "principal",
    "objeto": "Text14",
    "texto_pt": "TOTAL DESCONTOS GERAL:",
-   "es": "TOTAL GENERAL DE DESCUENTOS:",
+   "es": "TOTAL DESC. GENERAL:",
    "id": 225
   },
   {

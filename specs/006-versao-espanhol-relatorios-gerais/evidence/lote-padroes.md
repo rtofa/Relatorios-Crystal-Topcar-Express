@@ -38,3 +38,10 @@ Textos dos subrelatórios do D-22 ("Pie del Vehículo mantenimiento"), DIAGNÓST
 
 ## Hash
 Todos os 73 `.rpt` da linha de base (`hash-antes-todos.txt`): 0 diferenças antes do commit.
+
+## Adendo (2026-12-29): Orcamento em Relatórios Padrões
+- O usuário moveu `Orcamento.rpt` de `VENDAS\Orcamentos\` para `Relatórios Padrões\` (conteúdo idêntico, SHA-256 `74B5838F...`). O `Orcamento_ES` e o `Orcamento_ES_PESOS` saem neste lote, e não no de Vendas.
+- `Orcamento_ES`: APROVADO (números idênticos, estrutura igual, 0 estouros, 0 cortes). `Orcamento_ES_PESOS`: APROVADO (9 campos de moeda, `R$`→`$U`, valores idênticos).
+- Mesmos estouros do `OrdemServico`: `Text14` "TOTAL DESC. GENERAL:" (termo geral do glossário v5) e `Text7` "C.P.:" (exceção por objeto estendida pelo usuário, glossário seção 11). Sem alterar fonte nem largura.
+- `OrdemServico_ES_PESOS.rpt` foi ajustado manualmente pelo usuário depois do commit `bf89dd4`: `Text29` virou texto fixo "Ciudad: RIVERA" (sem os campos de município/UF) e `Text7` mudou de posição (Left 6598→5044, Top 802→1092). Novo SHA-256 `D37F0CC6A0382AE0687026F932BC43740339BF9B44C541D37A78CAFFAE82D1AE`; commitado como está.
+- Hash da linha de base: 0 diferenças nos `.rpt` em português do escopo; `ComissaoOrdemServicoDocumentoLiquido.rpt` difere por alteração do usuário (fora deste commit).
