@@ -290,3 +290,11 @@ Sem alteração no arquivo; completa as duas entradas anteriores (lido do `_NOVO
 - **Motivo**: pedido do responsável (Total Geral = Produtos + Serviços - Desconto, desconto uma única vez), spec `specs\008-comissao-cartech`.
 - **Conexão de banco**: não tocada.
 - **Validação**: dados fictícios, x86, sem divergência (`specs\008-comissao-cartech\evidence\validacao.md`). Runtime do cliente não conferido (risco aceito). Nada foi enviado a clientes.
+
+## 2026-12-30 — Correção do desconto em dobro nos relatórios CARTECH (feature 008)
+
+- **Arquivos** (**CLIENTE** CARTECH): `CARTECH\ComissaoOrdemServicoBruto.rpt` (SHA-256 `d6d80669df840cf00d40e74d87e75798e7ce0dfc5ba5a150330f70e5ed8a9f3f`, antes `a1810df9…b9fe`) e `CARTECH\ComissaoOrdemServicoDocumentoBruto.rpt` (`d6e54cebb879536778330d3c298b9e36da3ca3846565680aa89583fd24ddf59e`, antes `76a8f326…20ea`). Backups com hash idêntico ao anterior: `BACKUPS\CARTECH\<Nome>_20261230-1625.rpt`. Gerais não alterados.
+- **Problema** (O.S. 378, dados reais): `valor_total_bruto` chegou já com desconto (2.306,44 + 1.343,56 = 3.650,00) e o desconto era subtraído outra vez (3.225,00 em vez de 3.650,00).
+- **Correção**: Produtos, Serviços e "Valor Venda" deixam de usar `valor_total_bruto`. Valor antes do desconto = `valor_total_com_rateio` + desconto do item + desconto em rateio; Total Geral = Produtos + Serviços - Desconto.
+- **Conexão de banco**: não tocada.
+- **Validação**: dados fictícios (metade dos itens com o campo "bruto" já descontado, mais os valores da O.S. 378), x86, sem divergência. Falta a conferência com dados reais. Nada foi enviado a clientes.

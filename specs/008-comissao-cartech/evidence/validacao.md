@@ -29,3 +29,7 @@ Dados fictícios (`mkcartech.py`), motor 13.0.33.4485 em x86. Segue o [quickstar
 
 - Já existe na origem, não alterado: no relatório por vendedor o ano das datas do cabeçalho sai cortado ("01/12/202").
 - Não verificado: dados reais da CARTECH, filtro preenchido e o runtime do cliente (risco aceito pelo responsável).
+
+## Correção de 2026-12-30: desconto em dobro
+
+Com dados reais, `valor_total_bruto` pode vir já descontado (O.S. 378). Os dois relatórios passaram a calcular o valor antes do desconto como `valor_total_com_rateio` + `@ValorDesconto`, o que substitui o uso de `valor_total_bruto` descrito nos demais documentos desta feature. Revalidado com dados fictícios: 68 documentos, 2 vendedores, `erros: []`; O.S. 378 = 2.575,00 + 1.500,00 - 425,00 = 3.650,00; conexão igual à da origem.
