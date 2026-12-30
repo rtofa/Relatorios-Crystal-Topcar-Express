@@ -275,3 +275,18 @@ Sem alteração no arquivo; completa as duas entradas anteriores (lido do `_NOVO
 - **Exceções por objeto e termo** (glossário v5): `Text7` "C.P.: {cep}" (demais relatórios: "Cód. Postal:") e `Text14` "TOTAL DESC. GENERAL:", ambos por falta de largura, sem alterar fonte nem largura.
 - **`Relatórios Padrões\OrdemServico_ES_PESOS.rpt` alterado manualmente pelo usuário** após o commit do lote 2: `Text29` passou a texto fixo "Ciudad: RIVERA" (antes `Ciudad: {município}/{UF}`) e `Text7` mudou de posição (Left 6598 → 5044, Top 802 → 1092). SHA-256 anterior `13653536ED05CD5CB26806DF0C85EA6D616272A3AF20D34FF9202DC390299A92`; novo `D37F0CC6A0382AE0687026F932BC43740339BF9B44C541D37A78CAFFAE82D1AE`. Registrado como está; este arquivo deixa de ser derivação exata do PT.
 - **Validação**: abre em x86 (motor 13.0.33.4485); dados fictícios; PT × ES com números idênticos, mesma estrutura e diferenças só em textos fixos; PESOS × ES só difere no símbolo; hash dos `.rpt` em português inalterados. **Não verificado na renderização**: textos de subrelatórios condicionais, `{@Titulo}`, `{@Filtro}` (conferência com dados reais). Nada foi enviado a clientes (Princípio XII).
+
+## 2026-12-30 — Relatórios de comissão O.S. para a CARTECH (feature 008)
+
+- **Arquivos** (novos; **CLIENTE** CARTECH): `CARTECH\ComissaoOrdemServicoBruto.rpt` (SHA-256 `a1810df95b78efba5a728d4705239d0b07687c9af97a20f41febf77d6d00b9fe`) e `CARTECH\ComissaoOrdemServicoDocumentoBruto.rpt` (`76a8f3262f5e84b2450de774480fe165c368a0fbd533b827126f476ef1ee20ea`).
+- **Origens** (**GERAIS**, `VENDAS\Comissao OS\`, não alteradas): `ComissaoOrdemServicoBruto.rpt` (`d23899dd…968ec3`) e `ComissaoOrdemServicoDocumentoBruto.rpt` (`0124543e…ddb39`). Backups com hash idêntico: `BACKUPS\VENDAS\Comissao OS\<Nome>_20261230-0922.rpt`. O `DocumentoBruto` de origem passa a ser controlado no git, sem alteração.
+- **Por vendedor**: `@ItemProduto` e `@ItemServico` de `valor_total_com_rateio` para `valor_total_bruto`; `@DocTotalGeral` e `@VendedorTotalGeral` de produtos + serviços para produtos + serviços - desconto.
+- **Por documento**:
+  - grupo e ordenação: `documento_fiscal_id` → `documento`;
+  - `@ValorTotal` e `@ValorVendaGeral`: produtos + serviços → menos o desconto;
+  - comissão: `valor_comissao` gravado → (`valor_total` - custo) x percentual (`@ItemComissao`), no detalhado, Simplificado, Resumo Geral e rodapé;
+  - "Valor Venda" do Simplificado, do Resumo Geral e rodapé "Valor Total": soma de `valor_total_bruto` → menos o desconto;
+  - colunas: "Pessoa" → "Cliente", "Valor Produtos" → "Total Produtos", "Valor Serviços" → "Total Serviços", "Valor Venda" → "Total Geral", "Valor Comissão" → "Vl. Comissão"; novas "Desconto" e "% Comissão"; posições do relatório por vendedor, fundo alternado e espaço entre vendedores.
+- **Motivo**: pedido do responsável (Total Geral = Produtos + Serviços - Desconto, desconto uma única vez), spec `specs\008-comissao-cartech`.
+- **Conexão de banco**: não tocada.
+- **Validação**: dados fictícios, x86, sem divergência (`specs\008-comissao-cartech\evidence\validacao.md`). Runtime do cliente não conferido (risco aceito). Nada foi enviado a clientes.
