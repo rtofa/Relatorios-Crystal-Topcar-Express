@@ -1,5 +1,13 @@
 <!--
 Sync Impact Report
+Versão: 1.7.0 -> 1.8.0 (MINOR: nova pasta de CLIENTE `CARTECH`)
+Alterado: Princípio II e Restrições de Pastas e Ambiente (lista de pastas de cliente).
+Motivo: feature 008, relatórios de comissão O.S. específicos da CARTECH.
+Pendente: nenhum.
+Aprovada pelo usuário em 2026-12-30.
+-->
+<!--
+Sync Impact Report (histórico)
 Versão: 1.6.0 -> 1.7.0 (MINOR: variante de moeda da versão ES e glossário no controle de versão)
 Alterados: Princípio XIII(a) (exceção à árvore limpa cobre `.specify/memory/glossario-es.md` em
   edição), XIII(d) (o glossário pode ser commitado quando alterado pela feature), XIV(b)
@@ -57,7 +65,7 @@ pasta de primeiro nível dentro de RELATÓRIOS, conforme as listas explícitas d
 Pastas e Ambiente":
 - GERAL: pasta de módulo (`VENDAS`, `FINANCEIRO`), pasta de relatórios padrão
   (`Relatórios Padrões`) ou qualquer subpasta delas (por exemplo `VENDAS\Ordens de Servicos`);
-- CLIENTE: pasta de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`).
+- CLIENTE: pasta de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`, `CARTECH`).
 Qualquer pasta de primeiro nível que não conste em nenhuma lista, e qualquer `.rpt` solto na
 raiz, é NÃO CLASSIFICADO: o agente PARA e pergunta (Princípio XI). Novas pastas de módulo ou de
 cliente só passam a valer por emenda desta constituição.
@@ -239,7 +247,7 @@ requisito.
   Ela é destino de backups e do changelog.
 - Pastas de módulo (`VENDAS`, `FINANCEIRO`), a pasta `Relatórios Padrões` e suas subpastas contêm
   relatórios GERAIS.
-- Pastas de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`) contêm relatórios
+- Pastas de cliente (`ALIBERTI`, `RENOVACAR`, `BRAKE SISTEMA ANTIGO`, `CARTECH`) contêm relatórios
   específicos daquele cliente.
 - Pastas de apoio, que não são relatório ativo e não mudam de lugar sem pedido explícito:
   `NAO USADO`, `BACKUPS`, `REFERENCIAS`, `specs`, `.specify`, `.claude` e o arquivo `CLAUDE.md`.
@@ -277,4 +285,4 @@ Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário
   registrada; changelog gravado; validação aprovada sem divergência não explicada; versão em espanhol gerada e validada, ou
   relatório de CLIENTE (Princípio XIV). Qualquer item não conforme BLOQUEIA a entrega.
 
-**Version**: 1.7.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28
+**Version**: 1.8.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-30
