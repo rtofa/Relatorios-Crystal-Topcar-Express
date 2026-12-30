@@ -1,0 +1,460 @@
+{
+ "schema": [
+  [
+   "id",
+   "I"
+  ],
+  [
+   "item_id",
+   "I"
+  ],
+  [
+   "empresa_id",
+   "I"
+  ],
+  [
+   "empresa_razao_social",
+   "S"
+  ],
+  [
+   "empresa_fantasia",
+   "S"
+  ],
+  [
+   "data_emissao",
+   "D"
+  ],
+  [
+   "data_faturamento",
+   "D"
+  ],
+  [
+   "data_lancamento",
+   "D"
+  ],
+  [
+   "observacao",
+   "S"
+  ],
+  [
+   "observacao_item",
+   "S"
+  ],
+  [
+   "operacao_fiscal_id",
+   "I"
+  ],
+  [
+   "moeda_id",
+   "I"
+  ],
+  [
+   "contrato_id",
+   "I"
+  ],
+  [
+   "condicao_pagamento_id",
+   "I"
+  ],
+  [
+   "condicao_pagamento_nome",
+   "S"
+  ],
+  [
+   "frete_id",
+   "I"
+  ],
+  [
+   "status",
+   "I"
+  ],
+  [
+   "status_aprovacao",
+   "I"
+  ],
+  [
+   "cliente_id",
+   "I"
+  ],
+  [
+   "cliente_razao_social",
+   "S"
+  ],
+  [
+   "cliente_fantasia",
+   "S"
+  ],
+  [
+   "contato",
+   "S"
+  ],
+  [
+   "unidade",
+   "S"
+  ],
+  [
+   "produto_id",
+   "I"
+  ],
+  [
+   "produto_apelido",
+   "S"
+  ],
+  [
+   "produto_nome",
+   "S"
+  ],
+  [
+   "nome_produto",
+   "S"
+  ],
+  [
+   "quantidade",
+   "N"
+  ],
+  [
+   "valor_unitario",
+   "N"
+  ],
+  [
+   "valor_total",
+   "N"
+  ],
+  [
+   "tipo_item",
+   "I"
+  ],
+  [
+   "unidade_id",
+   "I"
+  ],
+  [
+   "unidade_nome",
+   "S"
+  ],
+  [
+   "peso_bruto",
+   "N"
+  ],
+  [
+   "peso_liquido",
+   "N"
+  ],
+  [
+   "dias_entrega",
+   "I"
+  ],
+  [
+   "data_aprovacao",
+   "D"
+  ],
+  [
+   "fornecedor_id",
+   "I"
+  ],
+  [
+   "fornecedor_razao_social",
+   "S"
+  ],
+  [
+   "vendedor_id",
+   "I"
+  ],
+  [
+   "vendedor_razao_social",
+   "S"
+  ],
+  [
+   "vendedor_fantasia",
+   "S"
+  ],
+  [
+   "aliquota_icms",
+   "N"
+  ],
+  [
+   "aliquota_icms_st",
+   "N"
+  ],
+  [
+   "aliquota_mva",
+   "N"
+  ],
+  [
+   "aliquota_pis",
+   "N"
+  ],
+  [
+   "aliquota_cofins",
+   "N"
+  ],
+  [
+   "aliquota_irrf",
+   "N"
+  ],
+  [
+   "aliquota_inss",
+   "N"
+  ],
+  [
+   "aliquota_csll",
+   "N"
+  ],
+  [
+   "aliquota_iss",
+   "N"
+  ],
+  [
+   "aliquota_ii",
+   "N"
+  ],
+  [
+   "aliquota_ipi",
+   "N"
+  ],
+  [
+   "valor_icms",
+   "N"
+  ],
+  [
+   "base_calculo_icms",
+   "N"
+  ],
+  [
+   "valor_icms_st",
+   "N"
+  ],
+  [
+   "base_calculo_icms_st",
+   "N"
+  ],
+  [
+   "valor_pis",
+   "N"
+  ],
+  [
+   "base_calculo_pis",
+   "N"
+  ],
+  [
+   "valor_cofins",
+   "N"
+  ],
+  [
+   "base_calculo_cofins",
+   "N"
+  ],
+  [
+   "valor_irrf",
+   "N"
+  ],
+  [
+   "base_calculo_irrf",
+   "N"
+  ],
+  [
+   "valor_inss",
+   "N"
+  ],
+  [
+   "base_calculo_inss",
+   "N"
+  ],
+  [
+   "valor_csll",
+   "N"
+  ],
+  [
+   "base_calculo_csll",
+   "N"
+  ],
+  [
+   "valor_iss",
+   "N"
+  ],
+  [
+   "base_calculo_iss",
+   "N"
+  ],
+  [
+   "valor_ii",
+   "N"
+  ],
+  [
+   "base_calculo_ii",
+   "N"
+  ],
+  [
+   "valor_ipi",
+   "N"
+  ],
+  [
+   "base_calculo_ipi",
+   "N"
+  ],
+  [
+   "familia_id",
+   "I"
+  ],
+  [
+   "familia_nome",
+   "S"
+  ],
+  [
+   "marca_id",
+   "I"
+  ],
+  [
+   "marca_nome",
+   "S"
+  ],
+  [
+   "produto_peso_bruto",
+   "N"
+  ],
+  [
+   "produto_peso_liquido",
+   "N"
+  ]
+ ],
+ "linhas": [
+  {
+   "id": 201,
+   "item_id": 1,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "produto_id": 11,
+   "nome_produto": "PRODUTO TESTE ONZE",
+   "quantidade": 2,
+   "valor_unitario": 100.0,
+   "valor_total": 200.0,
+   "valor_icms": 18.0,
+   "valor_cofins": 9.0,
+   "valor_pis": 2.0,
+   "tipo_item": 1,
+   "status": 1,
+   "condicao_pagamento_id": 2,
+   "condicao_pagamento_nome": "COND TESTE 2",
+   "vendedor_id": 2,
+   "vendedor_razao_social": "VENDEDOR TESTE 2",
+   "data_emissao": "2026-12-10 09:30"
+  },
+  {
+   "id": 201,
+   "item_id": 2,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "produto_id": 12,
+   "nome_produto": "PRODUTO TESTE DOZE",
+   "quantidade": 1,
+   "valor_unitario": 50.5,
+   "valor_total": 50.5,
+   "valor_icms": 0.0,
+   "valor_cofins": 0.0,
+   "valor_pis": 0.0,
+   "tipo_item": 0,
+   "status": 1,
+   "condicao_pagamento_id": 2,
+   "condicao_pagamento_nome": "COND TESTE 2",
+   "vendedor_id": 2,
+   "vendedor_razao_social": "VENDEDOR TESTE 2",
+   "data_emissao": "2026-12-10 09:30"
+  },
+  {
+   "id": 203,
+   "item_id": 1,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 7,
+   "cliente_razao_social": "CLIENTE TESTE SETE",
+   "produto_id": 13,
+   "nome_produto": "SERVICO TESTE TREZE",
+   "quantidade": 3,
+   "valor_unitario": 30.25,
+   "valor_total": 90.75,
+   "valor_icms": 0.0,
+   "valor_cofins": 0.0,
+   "valor_pis": 0.0,
+   "tipo_item": 1,
+   "status": 3,
+   "condicao_pagamento_id": 2,
+   "condicao_pagamento_nome": "COND TESTE 2",
+   "vendedor_id": 2,
+   "vendedor_razao_social": "VENDEDOR TESTE 2",
+   "data_emissao": "2026-12-10 09:30"
+  },
+  {
+   "id": 202,
+   "item_id": 1,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 3,
+   "cliente_razao_social": "CLIENTE TESTE TRES",
+   "produto_id": 11,
+   "nome_produto": "PRODUTO TESTE ONZE",
+   "quantidade": 1.5,
+   "valor_unitario": 200.0,
+   "valor_total": 300.0,
+   "valor_icms": 0.0,
+   "valor_cofins": 0.0,
+   "valor_pis": 0.0,
+   "tipo_item": 1,
+   "status": 2,
+   "condicao_pagamento_id": 1,
+   "condicao_pagamento_nome": "COND TESTE 1",
+   "vendedor_id": 1,
+   "vendedor_razao_social": "VENDEDOR TESTE 1",
+   "data_emissao": "2026-12-10 09:30"
+  },
+  {
+   "id": 204,
+   "item_id": 1,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 3,
+   "cliente_razao_social": "CLIENTE TESTE TRES",
+   "produto_id": 12,
+   "nome_produto": "PRODUTO TESTE DOZE",
+   "quantidade": 4,
+   "valor_unitario": 0.0,
+   "valor_total": 0.0,
+   "valor_icms": 0.0,
+   "valor_cofins": 0.0,
+   "valor_pis": 0.0,
+   "tipo_item": 0,
+   "status": 1,
+   "condicao_pagamento_id": 1,
+   "condicao_pagamento_nome": "COND TESTE 1",
+   "vendedor_id": 1,
+   "vendedor_razao_social": "VENDEDOR TESTE 1",
+   "data_emissao": "2026-12-10 09:30"
+  },
+  {
+   "id": 205,
+   "item_id": 1,
+   "empresa_id": 1,
+   "empresa_razao_social": "EMPRESA TESTE",
+   "cliente_id": 9,
+   "cliente_razao_social": "CLIENTE TESTE NOVE",
+   "produto_id": 11,
+   "nome_produto": "PRODUTO TESTE ONZE",
+   "quantidade": 1,
+   "valor_unitario": 1234.56,
+   "valor_total": 1234.56,
+   "valor_icms": 0.0,
+   "valor_cofins": 0.0,
+   "valor_pis": 0.0,
+   "tipo_item": 1,
+   "status": 2,
+   "condicao_pagamento_id": 2,
+   "condicao_pagamento_nome": "COND TESTE 2",
+   "vendedor_id": 2,
+   "vendedor_razao_social": "VENDEDOR TESTE 2",
+   "data_emissao": "2026-12-10 09:30"
+  }
+ ]
+}

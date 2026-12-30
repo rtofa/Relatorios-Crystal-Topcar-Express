@@ -1,0 +1,130 @@
+{
+ "arquivo": "ExtratoCaixaBanco_NOVO",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "Data Final: ",
+   "es": "Fecha Final: ",
+   "id": 62
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data Inicial: ",
+   "es": "Fecha Inicial: ",
+   "id": 64
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "VALOR SAÍDA",
+   "es": "VALOR DE SALIDA",
+   "id": 280
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "DATA",
+   "es": "FECHA",
+   "id": 58
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "PESSOA",
+   "es": "PERSONA",
+   "id": 146
+  },
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "VALOR ENTRADA",
+   "es": "VALOR DE ENTRADA",
+   "id": 275
+  },
+  {
+   "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "Conta",
+   "es": "Cuenta",
+   "id": 42
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Valor Saída",
+   "es": "Valor de Salida",
+   "id": 279
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Valor Entrada",
+   "es": "Valor de Entrada",
+   "id": 274
+  },
+  {
+   "local": "principal",
+   "objeto": "Text18",
+   "texto_pt": "Conta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}",
+   "es": "Cuenta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}",
+   "id": 45
+  },
+  {
+   "local": "principal",
+   "objeto": "Text1",
+   "texto_pt": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
+   "es": "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Clasificación: {extrato_caixa.conta_contabil_classificacao}]",
+   "id": 326
+  },
+  {
+   "local": "principal",
+   "objeto": "Text27",
+   "texto_pt": "Total Geral : ",
+   "es": "Total General : ",
+   "id": 230
+  }
+ ],
+ "pendentes": [],
+ "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoTitulo}",
+   "literal_pt": "CP",
+   "es": "CP"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoTitulo}",
+   "literal_pt": "IMP",
+   "es": "IMP"
+  }
+ ],
+ "literais_pendentes": [],
+ "ajustes_largura": [
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "esquerda_pt": 6980,
+   "largura_pt": 1425,
+   "esquerda": 6860,
+   "largura": 1545,
+   "motivo": "D-14: 'VALOR DE ENTRADA' cortado; objeto alinhado a direita alargado para a esquerda (borda direita 8405 preservada), folga ate Text2 (termina 6850)"
+  }
+ ]
+}

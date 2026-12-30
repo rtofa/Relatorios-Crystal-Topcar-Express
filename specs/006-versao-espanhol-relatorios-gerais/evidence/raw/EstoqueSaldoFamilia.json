@@ -1,0 +1,573 @@
+{
+    "arquivo":  "C:\\Users\\conta\\MEUS PROJETOS\\Relatórios Crystal\\RELATÓRIOS\\Relatórios Padrões\\EstoqueSaldoFamilia.rpt",
+    "motor":  "13.0.33.4485",
+    "hash_antes":  "9F327EB488DF24A4FBA856A1BC0D537CFD6EB4F7FD0A996BC4C24A3C8E96E457",
+    "principal":  {
+                      "local":  "principal",
+                      "textos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text9",
+                                         "texto":  "{@DataFim}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  791,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text4",
+                                         "texto":  "Data Final: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1731,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  791,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text8",
+                                         "texto":  "{@DataInicio}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  585,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text3",
+                                         "texto":  "Data Inicial: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1731,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  585,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text5",
+                                         "texto":  "Página: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1731,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  393,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text7",
+                                         "texto":  "PageNumber de TotalPageCount",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  393,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Text10",
+                                         "texto":  "Filtros Utilizados",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  4698,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text20",
+                                         "texto":  "Código",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1026,
+                                         "altura":  226,
+                                         "esquerda":  509,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text21",
+                                         "texto":  "Descrição",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3041,
+                                         "altura":  226,
+                                         "esquerda":  2631,
+                                         "topo":  66,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text23",
+                                         "texto":  "Estoque Atual",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  950,
+                                         "altura":  226,
+                                         "esquerda":  7274,
+                                         "topo":  76,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text28",
+                                         "texto":  "Preço de Venda",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  930,
+                                         "altura":  226,
+                                         "esquerda":  8240,
+                                         "topo":  87,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text1",
+                                         "texto":  "Unidade",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  533,
+                                         "altura":  226,
+                                         "esquerda":  6745,
+                                         "topo":  65,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text6",
+                                         "texto":  "Emp.",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  449,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text12",
+                                         "texto":  "Marca\nMarca",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1065,
+                                         "altura":  214,
+                                         "esquerda":  5678,
+                                         "topo":  68,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text14",
+                                         "texto":  "Preço de Custo",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  930,
+                                         "altura":  226,
+                                         "esquerda":  9170,
+                                         "topo":  91,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text13",
+                                         "texto":  "Refer.fabricante\nRefer.fabricante\nMarca",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1065,
+                                         "altura":  214,
+                                         "esquerda":  1549,
+                                         "topo":  64,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Text24",
+                                         "texto":  "Família: {estoque.familia_id} - {estoque.familia_nome}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  60,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "Text33",
+                                         "texto":  "",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  217,
+                                         "esquerda":  60,
+                                         "topo":  63,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "Text2",
+                                         "texto":  "Total Por Família [ {estoque.familia_nome} ] : ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  6909,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  60,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Text11",
+                                         "texto":  "PrintDate - PrintTime",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  50,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     }
+                                 ],
+                      "campos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  7806
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  6085
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  7806
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  6085
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Filtro1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Filtro}",
+                                         "tipo":  "StringField",
+                                         "largura":  10029
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "empresaid1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.empresa_id}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  449
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "precovenda1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.preco_venda}",
+                                         "tipo":  "NumberField",
+                                         "largura":  928,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "produtoid1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.produto_id}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  1026
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "saldoatual1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.saldo_atual}",
+                                         "tipo":  "NumberField",
+                                         "largura":  965,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "marcanome1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.marca_nome}",
+                                         "tipo":  "StringField",
+                                         "largura":  1031
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "unidadeabreviatura1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.unidade_abreviatura}",
+                                         "tipo":  "StringField",
+                                         "largura":  568
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "referenciafabricante1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.referencia_fabricante}",
+                                         "tipo":  "StringField",
+                                         "largura":  1069
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "precocompra1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.preco_compra}",
+                                         "tipo":  "NumberField",
+                                         "largura":  917,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "nome1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{estoque.nome}",
+                                         "tipo":  "StringField",
+                                         "largura":  3041
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "SaldoTotal1",
+                                         "origem":  "RunningTotalField",
+                                         "campo":  "{#SaldoTotal}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1539,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     }
+                                 ],
+                      "graficos":  [
+
+                                   ],
+                      "outros":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Line1",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Logotipo1",
+                                         "tipo":  "BlobFieldObject"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Line2",
+                                         "tipo":  "LineObject"
+                                     }
+                                 ],
+                      "subrelatorios_referenciados":  [
+                                                          "NumeroSerieEstoque"
+                                                      ],
+                      "formulas":  [
+                                       {
+                                           "nome":  "{@Titulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Relatório Demonstração",
+                                           "texto":  "\"Relatório Demonstração\""
+                                       },
+                                       {
+                                           "nome":  "{@Empresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@DataInicio}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@DataFim}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@Filtro}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@ValorRecebido}",
+                                           "tipo":  "UnknownField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "{ContasReceber.valor} - {ContasReceber.saldo}"
+                                       },
+                                       {
+                                           "nome":  "{@Simplificado}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0"
+                                       },
+                                       {
+                                           "nome":  "{@NomeAplicativo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "M8 Sistemas",
+                                           "texto":  "\"M8 Sistemas\""
+                                       }
+                                   ],
+                      "parametros":  [
+                                         {
+                                             "nome":  "Pm-estoque.produto_id",
+                                             "prompt":  "Pm-estoque.produto_id",
+                                             "tipo":  "NumberParameter"
+                                         }
+                                     ],
+                      "selecao":  {
+                                      "registros":  "",
+                                      "grupos":  ""
+                                  }
+                  },
+    "qtd_subrelatorios":  1,
+    "subrelatorios":  [
+                          {
+                              "local":  "subrelatorio:NumeroSerieEstoque",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text20",
+                                                 "texto":  "Número(s) de Série:",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  3329,
+                                                 "altura":  226,
+                                                 "esquerda":  23,
+                                                 "topo":  27,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "numeroserie1",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{numeros_series.numero_serie}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  3329
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Line1",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection1",
+                                                 "objeto":  "Line2",
+                                                 "tipo":  "LineObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+
+                                           ],
+                              "parametros":  [
+                                                 {
+                                                     "nome":  "Pm-estoque.produto_id",
+                                                     "prompt":  "Pm-estoque.produto_id",
+                                                     "tipo":  "NumberParameter"
+                                                 }
+                                             ],
+                              "selecao":  {
+                                              "registros":  " (  {numeros_series.produto_id} = {?Pm-estoque.produto_id}  )  ",
+                                              "grupos":  ""
+                                          }
+                          }
+                      ],
+    "hash_depois":  "9F327EB488DF24A4FBA856A1BC0D537CFD6EB4F7FD0A996BC4C24A3C8E96E457",
+    "hash_inalterado":  true
+}

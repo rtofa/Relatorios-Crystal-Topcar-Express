@@ -1,6 +1,37 @@
 <!--
 Sync Impact Report
-Versão: 1.3.0 -> 1.4.0 (MINOR: nova pasta GERAL `Relatórios Padrões`)
+Versão: 1.6.0 -> 1.7.0 (MINOR: variante de moeda da versão ES e glossário no controle de versão)
+Alterados: Princípio XIII(a) (exceção à árvore limpa cobre `.specify/memory/glossario-es.md` em
+  edição), XIII(d) (o glossário pode ser commitado quando alterado pela feature), XIV(b)
+  (exceção de símbolo e formato de moeda na variante), XIV(d) (nome `<Nome>_ES_<MOEDA>.rpt` só
+  para relatórios designados na spec, com autorização do usuário) e XIV(f) (a variante produz os
+  mesmos números, diferindo só nos textos fixos e no símbolo e formato de moeda).
+Motivo: o glossário é rastreado e fica fora de `specs/NNN-.../`; a feature 006 precisa de
+  variante de moeda para relatórios designados na própria spec.
+Nota: a v1.6.1 (PATCH do glossário) foi proposta mas nunca gravada; esta emenda a absorve.
+Pendente: nenhum.
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.5.0 -> 1.6.0 (MINOR: novo Princípio XIV, Versão em Espanhol)
+Adicionado: Princípio XIV. Versão em Espanhol.
+Alterados: Princípio II (relatório GERAL exige versão ES), Fluxo Obrigatório de Alteração (novo
+  passo 6; antigos 6 a 8 viram 7 a 9), Governance (revisão de conformidade inclui a versão ES).
+Pendente: `.specify/memory/glossario-es.md` não existe; será criado e aprovado na feature 006,
+  a partir dos textos reais. O PedidoCliente_NOVO entra no escopo da feature 006.
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.4.0 -> 1.5.0 (MINOR: novo Princípio XIII, Controle de Versão)
+Alterados: Princípio X, Princípio XII, Fluxo (passos 0 e 8), Governance. Aprovada em 2026-12-28.
+-->
+<!--
+Sync Impact Report (histórico)
+Versão: 1.4.0 -> 1.5.0 (MINOR: novo Princípio XIII, Controle de Versão)
+Adicionado: Princípio XIII. Controle de Versão.
+Alterados: Princípio X (git permitido nos termos do XIII), Princípio XII (push ao repositório do
+  projeto não é envio a clientes), Fluxo Obrigatório de Alteração (passos 0 e 8), Governance
+  (revisão de conformidade inclui pull feito e push concluído).
+Pendente: nenhum. Trechos que ainda usam "raiz" para localizar relatórios NÃO foram alterados
+  nesta emenda (listados ao usuário para decisão posterior).
+Aprovada pelo usuário em 2026-12-28.
+Histórico: 1.3.0 -> 1.4.0 (MINOR: nova pasta GERAL `Relatórios Padrões`)
 Alterado: Princípio II e Restrições de Pastas e Ambiente (lista de pastas GERAIS). Aprovada em 2026-12-22.
 Histórico: 1.2.0 -> 1.3.0 (MINOR: expansão material da regra GERAL/CLIENTE)
 Alterados: Princípio II (classificação por pasta de primeiro nível, listas explícitas),
@@ -33,6 +64,8 @@ cliente só passam a valer por emenda desta constituição.
 Alterações em relatórios GERAIS afetam todos os clientes e DEVEM ter confirmação explícita do
 usuário antes da execução, acompanhada da lista de clientes afetados sempre que possível.
 Alterações em relatórios de CLIENTE afetam somente aquele cliente.
+Todo relatório GERAL criado ou alterado exige também versão em espanhol, nos termos do
+Princípio XIV.
 
 ### III. Isolamento entre Clientes
 NÃO DEVE haver cópia, movimentação ou replicação de alterações entre um relatório geral e um
@@ -84,6 +117,8 @@ confirmado conforme o Princípio IV.
 Scripts do SDK DEVEM ficar FORA de RELATÓRIOS (por exemplo, em uma pasta `tools`). Dentro de
 RELATÓRIOS, o agente SOMENTE PODE alterar os .rpt solicitados e gravar o changelog em
 `BACKUPS\CHANGELOG.md`.
+Operações de git no repositório do projeto (verificar estado, `git pull --ff-only`, commit e
+push) são permitidas ao agente, exclusivamente nos termos do Princípio XIII.
 Exceção: em reorganização pedida explicitamente pelo usuário, o agente PODE criar as pastas de
 módulo e de tipo, mover os `.rpt` aprovados e atualizar os caminhos citados em `specs`,
 `evidence`, changelog e `CLAUDE.md`. Nada além disso.
@@ -104,6 +139,87 @@ apresentar ao usuário, para revisão: o arquivo alterado, o changelog atualizad
 validação, indicando explicitamente se o arquivo é GERAL ou de CLIENTE.
 Mover um `.rpt` entre pastas só é permitido por pedido explícito do usuário, sem alterar conteúdo
 nem nome, com hash conferido antes e depois (Princípio VI).
+O push para o repositório do projeto NÃO é envio a clientes e é permitido conforme o
+Princípio XIII. Enviar, publicar ou sincronizar arquivos com bases ou sistemas de clientes
+continua PROIBIDO.
+
+### XIII. Controle de Versão
+O projeto usa git, com branch `main` e remoto `origin`.
+a) Antes de iniciar qualquer alteração, e antes do backup do Princípio IV, o agente DEVE verificar
+   o estado do repositório e executar `git pull --ff-only` na `main`. Pré-condições: o repositório
+   tem remoto configurado, a branch atual é `main` e não há alterações locais não commitadas,
+   EXCETO os arquivos da própria feature em andamento (pasta `specs/NNN-.../`), criados nas
+   etapas de spec, plan e tasks, e o glossário `.specify/memory/glossario-es.md` quando está
+   em edição pela feature (Princípio XIV e), todos commitados ao final conforme (d). Qualquer
+   outra alteração local não commitada: PARAR e perguntar. Se alguma pré-condição falhar, ou se
+   o pull não for fast-forward (divergência) ou trouxer conflito, o agente PARA e pergunta (Princípio XI).
+   NUNCA DEVE descartar, guardar (stash), reescrever ou resolver à força alterações locais ou
+   remotas.
+b) Se o pull trouxer mudanças em `.rpt`, o agente DEVE reportar quais arquivos mudaram, usar a
+   versão puxada como base do backup e atualizar os hashes de referência antes de qualquer
+   alteração.
+c) Ao FINALIZAR uma alteração (validação aprovada, changelog gravado e conformidade verificada),
+   o agente DEVE criar um commit e dar push na `main`. Trabalho parcial ou com validação falha
+   NÃO é commitado.
+d) O commit DEVE incluir somente os arquivos da alteração, adicionados por caminho (NUNCA
+   `git add -A` nem `git add .`): os `.rpt` alterados ou criados, a pasta de backup criada pela
+   alteração (`BACKUPS\<pasta da alteração>`, pois `BACKUPS` é rastreada pelo git), o changelog,
+   os documentos da spec da feature e, quando alterado pela feature, o glossário
+   `.specify/memory/glossario-es.md`. Em emenda da constituição, somente
+   `.specify/memory/constitution.md`, e a mensagem dispensa o "(feature NNN)". Mensagem no
+   formato `<tipo>: <resumo> (feature NNN)`, citando o relatório.
+e) NUNCA usar push forçado, reescrever histórico, pular verificações (`--no-verify`), alterar a
+   configuração do git, apagar branches ou tags. Se o push for rejeitado, o agente PARA e
+   informa, sem tentar contornar.
+f) NÃO commitar credenciais, PDFs de `REFERENCIAS` nem saídas de teste com dados reais de
+   cliente, salvo autorização do usuário. Em dúvida, PARAR e perguntar.
+
+### XIV. Versão em Espanhol
+a) ESCOPO. Todo relatório GERAL (Princípio II) criado ou alterado por uma feature DEVE ganhar
+também uma versão em espanhol, entregue na mesma feature. Relatório específico de cliente
+(pasta de cliente, ou nome de cliente no nome do arquivo) NÃO exige versão em espanhol. A palavra
+"Cliente" em nomes como `OrdemServicoCliente`, `PedidoCliente` ou `OrdemServicoDocumento_Cliente`
+é um tipo de agrupamento, NÃO nome de cliente; relatórios assim são GERAIS.
+
+b) O QUE TRADUZIR: somente os textos fixos escritos no relatório: títulos, rótulos, cabeçalhos de
+coluna, legendas de siglas, rodapés, textos de solicitação de parâmetros, títulos de gráficos e
+literais de exibição dentro de fórmulas.
+EXCEÇÃO DE MOEDA: na variante de moeda prevista em (d), além dos textos fixos, troca-se o
+SÍMBOLO e o FORMATO de moeda (nos textos fixos e no formato dos campos numéricos), sem
+converter valores, sem taxa de câmbio e sem alterar fórmulas, campos ou ligações. Qualquer
+outra alteração de formato de campo continua proibida.
+
+c) O QUE NÃO TRADUZIR: campos de dados; nomes de campos, fórmulas, parâmetros, grupos e seções;
+literais de fórmula usados em lógica (comparações e condições); valores que vêm do banco
+(situação, condição de pagamento, produto etc.); nome da empresa e logo (parametrizáveis);
+conexões. Em dúvida se um literal é de exibição ou de lógica, o agente PARA e pergunta
+(Princípio XI).
+
+d) NOME E ORIGEM: `<NomeDoRelatório>_ES.rpt`, na mesma pasta da versão em português. É gerado
+SOMENTE a partir da versão em português FINAL e já validada da mesma feature. Se já existir a
+`_ES` e a versão em português correspondente for alterada, a `_ES` é regenerada a partir da nova
+versão, com backup e hash da `_ES` anterior (Princípio IV) e registro no changelog (Princípio
+VIII). Nunca é alterada à mão sem essa regeneração.
+VARIANTE DE MOEDA: além de `<NomeDoRelatório>_ES.rpt`, o relatório que o usuário designar na
+spec da feature, com autorização dele, pode ter a variante `<NomeDoRelatório>_ES_<MOEDA>.rpt`
+(por exemplo `_ES_PESOS`), na mesma pasta. Ela é gerada da versão em português final e
+validada (não da `_ES`), com as mesmas regras de backup, changelog e regeneração desta
+alínea. A designação é feita na spec de cada feature, nunca por iniciativa do agente. A `_ES`
+na moeda original continua obrigatória.
+
+e) GLOSSÁRIO ÚNICO em `.specify/memory/glossario-es.md`, aprovado pelo usuário. Se o arquivo não
+existir, é criado com os termos necessários e só vale após aprovação do usuário. Termo ou sigla
+que não esteja nele: propor e AGUARDAR a aprovação antes de usar.
+
+f) VALIDAÇÃO: com dados fictícios, a versão ES DEVE produzir os mesmos números e a mesma
+estrutura (campos, fórmulas, grupos, seções) que a versão PT, diferindo só nos textos fixos.
+Texto que não couber no objeto (corte ou estouro) DEVE ser reportado, e ajuste de largura só com
+aprovação do usuário.
+A variante de moeda prevista em (d) DEVE produzir os mesmos números que a versão PT, diferindo
+só nos textos fixos e no símbolo e formato de moeda; nenhum valor é convertido.
+
+g) Cada spec de feature que cria ou altera relatório GERAL DEVE incluir a versão ES como
+requisito.
 
 ## Restrições de Pastas e Ambiente
 
@@ -132,14 +248,17 @@ nem nome, com hash conferido antes e depois (Princípio VI).
 
 ## Fluxo Obrigatório de Alteração
 
+0. Verificar o repositório e fazer `git pull --ff-only` (Princípio XIII).
 1. Interpretar a solicitação. Se for ambígua, PARAR (Princípio XI).
 2. Classificar o arquivo como GERAL ou de CLIENTE (Princípio II). Se for GERAL, obter confirmação
    explícita com a lista de clientes afetados.
 3. Criar o backup e confirmá-lo (Princípio IV).
 4. Alterar somente o escopo solicitado (Princípios I e V).
 5. Validar: carregar, executar com dados de teste e comparar com o backup (Princípios VI e VII).
-6. Registrar a alteração no changelog (Princípio VIII).
-7. Entregar para revisão, sem envio (Princípio XII).
+6. Gerar e validar a versão em espanhol (Princípio XIV), se o relatório for GERAL.
+7. Registrar a alteração no changelog (Princípio VIII).
+8. Entregar para revisão, sem envio (Princípio XII).
+9. Commit e push na `main` após a entrega validada (Princípio XIII).
 
 Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário.
 
@@ -154,7 +273,8 @@ Qualquer falha em uma etapa DEVE interromper o fluxo e ser reportada ao usuário
   - MINOR: novo princípio ou seção, ou expansão material de regra existente.
   - PATCH: esclarecimentos, correções de texto ou ajustes não semânticos.
 - Revisão de conformidade: antes de cada entrega, o agente DEVE verificar e informar:
-  backup criado e confirmado; classificação GERAL/CLIENTE registrada; changelog gravado;
-  validação aprovada sem divergência não explicada. Qualquer item não conforme BLOQUEIA a entrega.
+  pull feito e push concluído; backup criado e confirmado; classificação GERAL/CLIENTE
+  registrada; changelog gravado; validação aprovada sem divergência não explicada; versão em espanhol gerada e validada, ou
+  relatório de CLIENTE (Princípio XIV). Qualquer item não conforme BLOQUEIA a entrega.
 
-**Version**: 1.4.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-22
+**Version**: 1.7.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-28

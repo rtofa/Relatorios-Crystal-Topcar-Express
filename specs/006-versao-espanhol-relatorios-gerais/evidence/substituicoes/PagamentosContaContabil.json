@@ -1,0 +1,151 @@
+{
+ "arquivo": "PagamentosContaContabil",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "Data Final: ",
+   "es": "Fecha Final: ",
+   "id": 62
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data Inicial: ",
+   "es": "Fecha Inicial: ",
+   "id": 64
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Lancto.",
+   "es": "Asto.",
+   "id": 113
+  },
+  {
+   "local": "principal",
+   "objeto": "Text24",
+   "texto_pt": "Emissão",
+   "es": "Emisión",
+   "id": 84
+  },
+  {
+   "local": "principal",
+   "objeto": "Text27",
+   "texto_pt": "Vl. Líquido",
+   "es": "Vl. Neto",
+   "id": 299
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "Pagamento",
+   "es": "Pago",
+   "id": 142
+  },
+  {
+   "local": "principal",
+   "objeto": "Text14",
+   "texto_pt": "Vl. Juros",
+   "es": "Vl. Intereses",
+   "id": 298
+  },
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "Pessoa",
+   "es": "Persona",
+   "id": 147
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "Valor Líquido",
+   "es": "Valor Neto",
+   "id": 277
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text10",
+   "texto_pt": "Conta Contábil",
+   "es": "Cuenta Contable",
+   "id": 43
+  },
+  {
+   "local": "principal",
+   "objeto": "Text1",
+   "texto_pt": "Conta Contábil : {lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+   "es": "Cuenta Contable : {lancamentos.conta_contabil_id} - {lancamentos.conta_contabil_nome}",
+   "id": 44
+  },
+  {
+   "local": "principal",
+   "objeto": "Text16",
+   "texto_pt": "Total Por Conta Contábil [ {lancamentos.conta_contabil_nome} ] : ",
+   "es": "Total Por Cuenta Contable [ {lancamentos.conta_contabil_nome} ] : ",
+   "id": 237
+  },
+  {
+   "local": "principal",
+   "objeto": "Text18",
+   "texto_pt": "Total Geral :",
+   "es": "Total General :",
+   "id": 230
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Total Geral :    ",
+   "es": "Total General :    ",
+   "id": 230
+  }
+ ],
+ "pendentes": [],
+ "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoMovimentacao}",
+   "literal_pt": "Caixa",
+   "es": "Caja"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoMovimentacao}",
+   "literal_pt": "CP",
+   "es": "CP"
+  },
+  {
+   "local": "principal",
+   "formula": "{@TipoMovimentacao}",
+   "literal_pt": "AN",
+   "es": "AN"
+  },
+  {
+   "local": "principal",
+   "formula": "{@GrupoLancamento}",
+   "literal_pt": "1: Pagamentos",
+   "es": "1: Pagos"
+  },
+  {
+   "local": "principal",
+   "formula": "{@GrupoLancamento}",
+   "literal_pt": "2: Adiantamentos",
+   "es": "2: Anticipos"
+  }
+ ],
+ "literais_pendentes": []
+}

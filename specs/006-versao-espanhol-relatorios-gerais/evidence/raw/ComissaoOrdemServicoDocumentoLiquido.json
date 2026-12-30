@@ -1,0 +1,1310 @@
+{
+    "arquivo":  "C:\\Users\\conta\\MEUS PROJETOS\\Relatórios Crystal\\RELATÓRIOS\\VENDAS\\Comissao OS\\ComissaoOrdemServicoDocumentoLiquido.rpt",
+    "motor":  "13.0.33.4485",
+    "hash_antes":  "336B9B6BE75E53AEF57AB433287ACE6D4695E443B9CB59E64A381D270F5E0CDC",
+    "principal":  {
+                      "local":  "principal",
+                      "textos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text9",
+                                         "texto":  "{@DataFim}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  705,
+                                         "altura":  226,
+                                         "esquerda":  10305,
+                                         "topo":  1071,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text4",
+                                         "texto":  "Data Final: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1947,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  1071,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text8",
+                                         "texto":  "{@DataInicio}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  705,
+                                         "altura":  226,
+                                         "esquerda":  10305,
+                                         "topo":  732,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text3",
+                                         "texto":  "Data Inicial: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1947,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  732,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text5",
+                                         "texto":  "Página: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1947,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  393,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text7",
+                                         "texto":  "PageNumber de TotalPageCount",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  705,
+                                         "altura":  226,
+                                         "esquerda":  10305,
+                                         "topo":  393,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Text17",
+                                         "texto":  "Filtros Utilizados",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3201,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text23",
+                                         "texto":  "Valor Venda",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1125,
+                                         "altura":  226,
+                                         "esquerda":  5070,
+                                         "topo":  54,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text21",
+                                         "texto":  "Emissão",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  978,
+                                         "altura":  226,
+                                         "esquerda":  1017,
+                                         "topo":  54,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text20",
+                                         "texto":  "Documento",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  957,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  54,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text18",
+                                         "texto":  "% Comissão",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  927,
+                                         "altura":  226,
+                                         "esquerda":  8868,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text12",
+                                         "texto":  "Vl. Comissão",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1227,
+                                         "altura":  226,
+                                         "esquerda":  9783,
+                                         "topo":  54,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text6",
+                                         "texto":  "Produto/Serviço",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3075,
+                                         "altura":  226,
+                                         "esquerda":  1995,
+                                         "topo":  54,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text10",
+                                         "texto":  "Custo",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  750,
+                                         "altura":  226,
+                                         "esquerda":  6195,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text13",
+                                         "texto":  "Liquido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1020,
+                                         "altura":  226,
+                                         "esquerda":  7848,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text16",
+                                         "texto":  "Desconto",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  915,
+                                         "altura":  226,
+                                         "esquerda":  6945,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text14",
+                                         "texto":  "Código",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  957,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  682,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text15",
+                                         "texto":  "Relatório Simplificado/Resumido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  5010,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  171,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text2",
+                                         "texto":  "Vendedor",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  4053,
+                                         "altura":  226,
+                                         "esquerda":  1017,
+                                         "topo":  682,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text25",
+                                         "texto":  "Valor Venda",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1125,
+                                         "altura":  226,
+                                         "esquerda":  5070,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text26",
+                                         "texto":  "Valor Comissão",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1320,
+                                         "altura":  226,
+                                         "esquerda":  9165,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text19",
+                                         "texto":  "Custo",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1050,
+                                         "altura":  226,
+                                         "esquerda":  6195,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text22",
+                                         "texto":  "Liquido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1020,
+                                         "altura":  226,
+                                         "esquerda":  8145,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text27",
+                                         "texto":  "Desconto",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  915,
+                                         "altura":  226,
+                                         "esquerda":  7253,
+                                         "topo":  682,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Text1",
+                                         "texto":  "Vendedor:  {comissoes.funcionario_id} - {comissoes.funcionario_razao_social}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  6885,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  86,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "Text24",
+                                         "texto":  "Total:  {comissoes.funcionario_id} - {comissoes.funcionario_razao_social}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  4053,
+                                         "altura":  226,
+                                         "esquerda":  1017,
+                                         "topo":  60,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Text11",
+                                         "texto":  "PrintDate - PrintTime",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3365,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  210,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     }
+                                 ],
+                      "campos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  7850
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  5915
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  8298
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  6363
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Filtro1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Filtro}",
+                                         "tipo":  "StringField",
+                                         "largura":  10245
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "ZeraTotalVendedor1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ZeraTotalVendedor}",
+                                         "tipo":  "NumberField",
+                                         "largura":  870,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "percentualcomissao1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.percentual_comissao}",
+                                         "tipo":  "NumberField",
+                                         "largura":  915,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "dataemissao1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.data_emissao}",
+                                         "tipo":  "DateTimeField",
+                                         "largura":  978
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "documento1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.documento}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  957
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorCusto1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorCusto}",
+                                         "tipo":  "NumberField",
+                                         "largura":  750,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorDesconto1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorDesconto}",
+                                         "tipo":  "NumberField",
+                                         "largura":  915,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorTotal1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorTotal}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1020,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorComissao1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorComissao}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1227,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "nomeproduto1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.nome_produto}",
+                                         "tipo":  "StringField",
+                                         "largura":  3075
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "valortotalcomrateio1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.valor_total_com_rateio}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1125,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "SomadeValorCusto1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCusto}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  750,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "SomadeValorDesconto1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDesconto}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  915,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "SomadeValorTotal1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorTotal}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1020,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "TotalComissao1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@TotalComissao}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1219,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "Somadevalortotalcomrateio1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({comissoes.valor_total_com_rateio}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1125,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "SomadeValorDesconto3",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDesconto}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  915,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "SomadeValorCusto3",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCusto}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  750,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "funcionariorazaosocial3",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{comissoes.funcionario_razao_social}",
+                                         "tipo":  "StringField",
+                                         "largura":  4053
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "SomadeValorTotal2",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorTotal}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1020,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "TotalComissao2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@TotalComissao}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1320,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "Somadevalortotalcomrateio2",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({comissoes.valor_total_com_rateio}, {comissoes.funcionario_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1125,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     }
+                                 ],
+                      "graficos":  [
+
+                                   ],
+                      "outros":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Line1",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Logotipo1",
+                                         "tipo":  "BlobFieldObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line3",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line4",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Line2",
+                                         "tipo":  "LineObject"
+                                     }
+                                 ],
+                      "subrelatorios_referenciados":  [
+                                                          "ResumoGeral"
+                                                      ],
+                      "formulas":  [
+                                       {
+                                           "nome":  "{@Titulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Relatório Demonstração",
+                                           "texto":  "\"Relatório Demonstração\""
+                                       },
+                                       {
+                                           "nome":  "{@Empresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@DataInicio}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@DataFim}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@Filtro}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@Simplificado}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0"
+                                       },
+                                       {
+                                           "nome":  "{@NomeAplicativo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "M8 Sistemas",
+                                           "texto":  "\"M8 Sistemas\""
+                                       },
+                                       {
+                                           "nome":  "{@ValorCusto}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "if {comissoes.custo_informado} \u003e0 then\r\n    {comissoes.custo_informado}\r\nelse\r\n    {comissoes.preco_compra}"
+                                       },
+                                       {
+                                           "nome":  "{@ValorDesconto}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "{comissoes.valor_desconto_item} + {comissoes.valor_desconto_rateio}"
+                                       },
+                                       {
+                                           "nome":  "{@ValorTotal}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "{comissoes.valor_total} - {@ValorCusto} "
+                                       },
+                                       {
+                                           "nome":  "{@ValorComissao}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar total_comissao;\r\nShared numberVar total_comissao_vendedor;\r\nLocal numberVar valor_comissao;\r\n\r\nvalor_comissao := {@ValorTotal} * ({comissoes.percentual_comissao} / 100);\r\n\r\ntotal_comissao_vendedor := total_comissao_vendedor + valor_comissao;\r\n\r\nvalor_comissao\r\n"
+                                       },
+                                       {
+                                           "nome":  "{@TotalComissao}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar total_comissao_vendedor;"
+                                       },
+                                       {
+                                           "nome":  "{@ZeraTotalVendedor}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar total_comissao_vendedor := 0;"
+                                       }
+                                   ],
+                      "parametros":  [
+
+                                     ],
+                      "selecao":  {
+                                      "registros":  "",
+                                      "grupos":  ""
+                                  }
+                  },
+    "qtd_subrelatorios":  1,
+    "subrelatorios":  [
+                          {
+                              "local":  "subrelatorio:ResumoGeral",
+                              "textos":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text1",
+                                                 "texto":  "RESUMO GERAL",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1916,
+                                                 "altura":  181,
+                                                 "esquerda":  75,
+                                                 "topo":  322,
+                                                 "alinhamento":  "LeftAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text12",
+                                                 "texto":  "Valor Comissão",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1275,
+                                                 "altura":  226,
+                                                 "esquerda":  8430,
+                                                 "topo":  322,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text13",
+                                                 "texto":  "Liquido",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1095,
+                                                 "altura":  226,
+                                                 "esquerda":  7335,
+                                                 "topo":  322,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text16",
+                                                 "texto":  "Desconto",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  975,
+                                                 "altura":  226,
+                                                 "esquerda":  6360,
+                                                 "topo":  322,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text10",
+                                                 "texto":  "Custo",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1080,
+                                                 "altura":  226,
+                                                 "esquerda":  5280,
+                                                 "topo":  322,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Text23",
+                                                 "texto":  "Valor Venda",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  1140,
+                                                 "altura":  226,
+                                                 "esquerda":  4140,
+                                                 "topo":  322,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "Text2",
+                                                 "texto":  "VALOR TOTAL:  ",
+                                                 "fonte":  "Segoe UI",
+                                                 "tamanho":  "8",
+                                                 "largura":  2010,
+                                                 "altura":  226,
+                                                 "esquerda":  960,
+                                                 "topo":  157,
+                                                 "alinhamento":  "RightAlign",
+                                                 "quebra":  "False"
+                                             }
+                                         ],
+                              "campos":  [
+                                             {
+                                                 "secao":  "GroupHeaderSection1",
+                                                 "objeto":  "ZeraTotalVendedor1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ZeraTotalComissaoVendedor}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  950,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupHeaderSection1",
+                                                 "objeto":  "ZeraTotalLiquidoVendedor1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ZeraTotalLiquidoVendedor}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  950,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "ValorDesconto1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ValorDesconto}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1306,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "ValorComissao1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ValorComissao}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1354,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "ValorTotal1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ValorTotal}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  950,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "ValorCusto1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ValorCusto}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  984,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "DetailSection1",
+                                                 "objeto":  "ValorLiquido1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@ValorLiquido}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1102,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "SomadeValorDesconto3",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({@ValorDesconto}, {comissoes.funcionario_id})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  960,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "SomadeValorCusto3",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({@ValorCusto}, {comissoes.funcionario_id})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1080,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "funcionariorazaosocial3",
+                                                 "origem":  "DatabaseField",
+                                                 "campo":  "{comissoes.funcionario_razao_social}",
+                                                 "tipo":  "StringField",
+                                                 "largura":  4050
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "TotalComissaoFuncionario1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@TotalComissaoFuncionario}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1275,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "TotalLiquidoFuncionario1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@TotalLiquidoFuncionario}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1095,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "GroupFooterSection1",
+                                                 "objeto":  "Somadevalortotalcomrateio2",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({comissoes.valor_total_com_rateio}, {comissoes.funcionario_id})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1140,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "SomadeValorDesconto1",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({@ValorDesconto})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  960,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "SomadeValorCusto1",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({@ValorCusto})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1080,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "TotalComissao1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@TotalComissao}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1275,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "TotalLiquido1",
+                                                 "origem":  "FormulaField",
+                                                 "campo":  "{@TotalLiquido}",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1091,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "Somadevalortotalcomrateio1",
+                                                 "origem":  "SummaryField",
+                                                 "campo":  "Sum ({comissoes.valor_total_com_rateio})",
+                                                 "tipo":  "NumberField",
+                                                 "largura":  1140,
+                                                 "formato_numerico":  {
+                                                                          "DecimalPlaces":  "2",
+                                                                          "CurrencySymbolFormat":  "NoSymbol",
+                                                                          "NegativeFormat":  "LeadingMinus",
+                                                                          "EnableUseLeadingZero":  "True",
+                                                                          "RoundingFormat":  "RoundToHundredth"
+                                                                      }
+                                             }
+                                         ],
+                              "graficos":  [
+
+                                           ],
+                              "outros":  [
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Line1",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "ReportHeaderSection2",
+                                                 "objeto":  "Line2",
+                                                 "tipo":  "LineObject"
+                                             },
+                                             {
+                                                 "secao":  "ReportFooterSection2",
+                                                 "objeto":  "Line3",
+                                                 "tipo":  "LineObject"
+                                             }
+                                         ],
+                              "subrelatorios_referenciados":  [
+
+                                                              ],
+                              "formulas":  [
+                                               {
+                                                   "nome":  "{@ValorDesconto}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "{comissoes.valor_desconto_item} + {comissoes.valor_desconto_rateio}"
+                                               },
+                                               {
+                                                   "nome":  "{@ValorCusto}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "if {comissoes.custo_informado} \u003e0 then\r\n    {comissoes.custo_informado}\r\nelse\r\n    {comissoes.preco_compra}"
+                                               },
+                                               {
+                                                   "nome":  "{@TotalLiquido}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_liquido_resumo;"
+                                               },
+                                               {
+                                                   "nome":  "{@TotalComissao}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "//Sum({comissoes.valor_total} * ({comissoes.percentual_comissao} / 100))\r\nShared numberVar total_comissao_resumo;"
+                                               },
+                                               {
+                                                   "nome":  "{@ValorTotal}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "{comissoes.valor_total} - {@ValorCusto} "
+                                               },
+                                               {
+                                                   "nome":  "{@ValorComissao}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_comissao_resumo_vendedor;\r\nLocal numberVar valor_comissao;\r\n\r\nvalor_comissao := {@ValorTotal} * ({comissoes.percentual_comissao} / 100);\r\n\r\ntotal_comissao_resumo_vendedor := total_comissao_resumo_vendedor + valor_comissao;\r\n\r\nvalor_comissao\r\n"
+                                               },
+                                               {
+                                                   "nome":  "{@TotalComissaoFuncionario}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "//Sum({comissoes.valor_comissao}, {comissoes.funcionario_id})\r\n\r\nShared numberVar total_comissao_resumo_vendedor;\r\nShared numberVar total_comissao_resumo;\r\n\r\ntotal_comissao_resumo := total_comissao_resumo + total_comissao_resumo_vendedor;\r\n\r\ntotal_comissao_resumo_vendedor\r\n"
+                                               },
+                                               {
+                                                   "nome":  "{@ZeraTotalComissaoVendedor}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_comissao_resumo_vendedor := 0;"
+                                               },
+                                               {
+                                                   "nome":  "{@ValorLiquido}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_liquido_resumo_vendedor;\r\nLocal numberVar valor_liquido;\r\n\r\nvalor_liquido := {comissoes.valor_total} - {@ValorCusto};\r\n\r\ntotal_liquido_resumo_vendedor := total_liquido_resumo_vendedor + valor_liquido;\r\n\r\nvalor_liquido"
+                                               },
+                                               {
+                                                   "nome":  "{@TotalLiquidoFuncionario}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_liquido_resumo_vendedor;\r\nShared numberVar total_liquido_resumo;\r\n\r\ntotal_liquido_resumo := total_liquido_resumo + total_liquido_resumo_vendedor;\r\n\r\ntotal_liquido_resumo_vendedor\r\n"
+                                               },
+                                               {
+                                                   "nome":  "{@ZeraTotalLiquidoVendedor}",
+                                                   "tipo":  "NumberField",
+                                                   "literais":  {
+
+                                                                },
+                                                   "texto":  "Shared numberVar total_liquido_resumo_vendedor := 0;"
+                                               }
+                                           ],
+                              "parametros":  [
+
+                                             ],
+                              "selecao":  {
+                                              "registros":  "",
+                                              "grupos":  ""
+                                          }
+                          }
+                      ],
+    "hash_depois":  "336B9B6BE75E53AEF57AB433287ACE6D4695E443B9CB59E64A381D270F5E0CDC",
+    "hash_inalterado":  true
+}

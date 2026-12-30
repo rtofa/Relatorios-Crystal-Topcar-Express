@@ -1,0 +1,112 @@
+﻿PAPEL orientacao=Portrait tamanho=DefaultPaperSize larguraPagina=11186 alturaPagina=16118
+## [PRINCIPAL] Tabelas
+TABELA PRINCIPAL|documento|campos=79
+TABELA PRINCIPAL|Imagens|campos=2
+## [PRINCIPAL] Selecao de registros e grupos
+SELECAO_REGISTROS PRINCIPAL|
+SELECAO_GRUPOS PRINCIPAL|
+## [PRINCIPAL] Ordenacao de registros (SortFields)
+ORDENACAO PRINCIPAL|campo={documento.cliente_id}|direcao=AscendingOrder
+## [PRINCIPAL] Grupos
+## [PRINCIPAL] Resumos (SummaryFields)
+RESUMO PRINCIPAL|Sum ({documento.valor_icms}, {documento.cliente_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_cofins}, {documento.cliente_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_pis}, {documento.cliente_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_total}, {documento.cliente_id})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_icms})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_cofins})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_pis})|operacao=Sum
+RESUMO PRINCIPAL|Sum ({documento.valor_total})|operacao=Sum
+## [PRINCIPAL] Formulas (texto integral)
+FORMULA PRINCIPAL|@Titulo|"Relatório Demonstração"
+FORMULA PRINCIPAL|@Empresa|""
+FORMULA PRINCIPAL|@DataInicio|"01/01/2015"
+FORMULA PRINCIPAL|@DataFim|"01/01/2015"
+FORMULA PRINCIPAL|@Filtro|""
+FORMULA PRINCIPAL|@Simplificado|0
+FORMULA PRINCIPAL|@QuantidadeRegistros|RecordNumber
+FORMULA PRINCIPAL|@NomeAplicativo|"M8 Sistemas"
+## [PRINCIPAL] Secoes e objetos
+SECAO PRINCIPAL|TSection6|area=ReportHeader|suprimir=True|altura=0
+SECAO PRINCIPAL|PageHeaderSection2|area=PageHeader|suprimir=False|altura=2001
+OBJETO PRINCIPAL|PageHeaderSection2|Line1|LineObject|esq=30|topo=1808|larg=11140|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection2|Titulo2|FieldObject|esq=60|topo=904|larg=7749|alt=216|suprimir=False|campo={@Titulo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Text9|TextObject|esq=10089|topo=1044|larg=1068|alt=226|suprimir=False|texto={@DataFim}
+OBJETO PRINCIPAL|PageHeaderSection2|Titulo1|FieldObject|esq=1995|topo=904|larg=5814|alt=216|suprimir=False|campo={@Titulo}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Text4|TextObject|esq=8358|topo=1071|larg=1731|alt=226|suprimir=False|texto=Data Final: 
+OBJETO PRINCIPAL|PageHeaderSection2|Text8|TextObject|esq=10089|topo=705|larg=1068|alt=226|suprimir=False|texto={@DataInicio}
+OBJETO PRINCIPAL|PageHeaderSection2|Text3|TextObject|esq=8358|topo=732|larg=1731|alt=226|suprimir=False|texto=Data Inicial: 
+OBJETO PRINCIPAL|PageHeaderSection2|Empresa2|FieldObject|esq=60|topo=393|larg=8298|alt=302|suprimir=False|campo={@Empresa}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Text5|TextObject|esq=8358|topo=393|larg=1731|alt=226|suprimir=False|texto=Página: 
+OBJETO PRINCIPAL|PageHeaderSection2|Empresa1|FieldObject|esq=1995|topo=393|larg=5814|alt=216|suprimir=False|campo={@Empresa}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|PageHeaderSection2|Logotipo1|BlobFieldObject|esq=195|topo=184|larg=1440|alt=1440|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection2|Text7|TextObject|esq=10089|topo=393|larg=1068|alt=226|suprimir=False|texto=PageNumber de TotalPageCount
+SECAO PRINCIPAL|TSection1|area=PageHeader|suprimir=False|altura=654
+OBJETO PRINCIPAL|TSection1|Filtro1|FieldObject|esq=60|topo=397|larg=10029|alt=216|suprimir=False|campo={@Filtro}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection1|Text10|TextObject|esq=60|topo=57|larg=3420|alt=226|suprimir=False|texto=Filtros Utilizados
+SECAO PRINCIPAL|PageHeaderSection1|area=PageHeader|suprimir=False|altura=331
+OBJETO PRINCIPAL|PageHeaderSection1|Text20|TextObject|esq=60|topo=27|larg=855|alt=226|suprimir=False|texto=Lcto.
+OBJETO PRINCIPAL|PageHeaderSection1|Text21|TextObject|esq=915|topo=27|larg=3420|alt=226|suprimir=False|texto=Produto/Serviço
+OBJETO PRINCIPAL|PageHeaderSection1|Text25|TextObject|esq=4335|topo=27|larg=1137|alt=226|suprimir=False|texto=Qtde.
+OBJETO PRINCIPAL|PageHeaderSection1|Text27|TextObject|esq=5472|topo=27|larg=1368|alt=226|suprimir=False|texto=Vl. Unit.
+OBJETO PRINCIPAL|PageHeaderSection1|Text6|TextObject|esq=6840|topo=27|larg=969|alt=226|suprimir=False|texto=V. Icms
+OBJETO PRINCIPAL|PageHeaderSection1|Text16|TextObject|esq=7809|topo=27|larg=1197|alt=226|suprimir=False|texto=V. Cofins
+OBJETO PRINCIPAL|PageHeaderSection1|Text17|TextObject|esq=9006|topo=27|larg=969|alt=226|suprimir=False|texto=V. Pis
+OBJETO PRINCIPAL|PageHeaderSection1|Text28|TextObject|esq=9975|topo=27|larg=1182|alt=226|suprimir=False|texto=Vl. Total
+SECAO PRINCIPAL|PageHeaderSection3|area=PageHeader|suprimir=False|altura=1087
+OBJETO PRINCIPAL|PageHeaderSection3|Line3|LineObject|esq=60|topo=570|larg=11097|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection3|Line4|LineObject|esq=60|topo=969|larg=11097|alt=0|suprimir=False
+OBJETO PRINCIPAL|PageHeaderSection3|Text13|TextObject|esq=915|topo=656|larg=5925|alt=226|suprimir=False|texto=Pessoa
+OBJETO PRINCIPAL|PageHeaderSection3|Text14|TextObject|esq=60|topo=656|larg=855|alt=226|suprimir=False|texto=Código
+OBJETO PRINCIPAL|PageHeaderSection3|Text15|TextObject|esq=60|topo=171|larg=5412|alt=226|suprimir=False|texto=Relatório Simplificado/Resumido
+OBJETO PRINCIPAL|PageHeaderSection3|Text22|TextObject|esq=9975|topo=656|larg=1182|alt=226|suprimir=False|texto=Vl. Total
+SECAO PRINCIPAL|GroupHeaderSection1|area=GroupHeader|suprimir=False|altura=365
+OBJETO PRINCIPAL|GroupHeaderSection1|Text1|TextObject|esq=60|topo=86|larg=7749|alt=226|suprimir=False|texto=Cliente: {documento.cliente_id} - {documento.cliente_razao_social}
+SECAO PRINCIPAL|TSection4|area=Detail|suprimir=False|altura=228
+OBJETO PRINCIPAL|TSection4|valorunitario1|FieldObject|esq=5472|topo=27|larg=1368|alt=201|suprimir=False|campo={documento.valor_unitario}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|produtoid1|FieldObject|esq=915|topo=27|larg=735|alt=201|suprimir=False|campo={documento.produto_id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO PRINCIPAL|TSection4|nomeproduto1|FieldObject|esq=1650|topo=27|larg=2685|alt=201|suprimir=False|campo={documento.nome_produto}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|quantidade1|FieldObject|esq=4335|topo=27|larg=1137|alt=201|suprimir=False|campo={documento.quantidade}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|valoricms1|FieldObject|esq=6840|topo=27|larg=969|alt=201|suprimir=False|campo={documento.valor_icms}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|valorcofins1|FieldObject|esq=7809|topo=27|larg=1197|alt=201|suprimir=False|campo={documento.valor_cofins}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|valorpis1|FieldObject|esq=9006|topo=27|larg=969|alt=201|suprimir=False|campo={documento.valor_pis}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection4|id1|FieldObject|esq=60|topo=0|larg=855|alt=214|suprimir=False|campo={documento.id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO PRINCIPAL|TSection4|valortotal1|FieldObject|esq=10089|topo=0|larg=1011|alt=221|suprimir=False|campo={documento.valor_total}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|GroupFooterSection2|area=GroupFooter|suprimir=False|altura=357
+OBJETO PRINCIPAL|GroupFooterSection2|Text2|TextObject|esq=60|topo=58|larg=6780|alt=226|suprimir=False|texto=Total Por Cliente [ {documento.cliente_razao_social} ] : 
+OBJETO PRINCIPAL|GroupFooterSection2|Somadevaloricms1|FieldObject|esq=6840|topo=63|larg=969|alt=216|suprimir=False|campo=Sum ({documento.valor_icms}, {documento.cliente_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|Somadevalorcofins1|FieldObject|esq=7809|topo=63|larg=1197|alt=216|suprimir=False|campo=Sum ({documento.valor_cofins}, {documento.cliente_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|Somadevalorpis1|FieldObject|esq=9006|topo=63|larg=969|alt=216|suprimir=False|campo=Sum ({documento.valor_pis}, {documento.cliente_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection2|Somadevalortotal1|FieldObject|esq=10089|topo=57|larg=1011|alt=230|suprimir=False|campo=Sum ({documento.valor_total}, {documento.cliente_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|GroupFooterSection1|area=GroupFooter|suprimir=False|altura=285
+OBJETO PRINCIPAL|GroupFooterSection1|clienteid1|FieldObject|esq=60|topo=57|larg=855|alt=214|suprimir=False|campo={documento.cliente_id}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=0;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToUnit}
+OBJETO PRINCIPAL|GroupFooterSection1|clienterazaosocial1|FieldObject|esq=915|topo=50|larg=6894|alt=221|suprimir=False|campo={documento.cliente_razao_social}|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=False;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|GroupFooterSection1|Somadevalortotal3|FieldObject|esq=10089|topo=55|larg=1011|alt=214|suprimir=False|campo=Sum ({documento.valor_total}, {documento.cliente_id})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+SECAO PRINCIPAL|TSection7|area=ReportFooter|suprimir=False|altura=401
+OBJETO PRINCIPAL|TSection7|Text19|TextObject|esq=4332|topo=171|larg=2508|alt=226|suprimir=False|texto=Total Geral: 
+OBJETO PRINCIPAL|TSection7|Somadevalortotal2|FieldObject|esq=10089|topo=171|larg=1011|alt=230|suprimir=False|campo=Sum ({documento.valor_total})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Somadevaloricms2|FieldObject|esq=6840|topo=171|larg=969|alt=230|suprimir=False|campo=Sum ({documento.valor_icms})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Somadevalorcofins2|FieldObject|esq=7809|topo=171|larg=1197|alt=230|suprimir=False|campo=Sum ({documento.valor_cofins})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Somadevalorpis2|FieldObject|esq=9006|topo=171|larg=969|alt=230|suprimir=False|campo=Sum ({documento.valor_pis})|fmtNum{CurrencySymbolFormat=NoSymbol;DecimalPlaces=2;EnableUseLeadingZero=True;NegativeFormat=LeadingMinus;RoundingFormat=RoundToHundredth}
+OBJETO PRINCIPAL|TSection7|Line6|LineObject|esq=5471|topo=111|larg=5629|alt=0|suprimir=False
+SECAO PRINCIPAL|TSection3|area=PageFooter|suprimir=False|altura=475
+OBJETO PRINCIPAL|TSection3|Line2|LineObject|esq=15|topo=113|larg=11140|alt=0|suprimir=False
+OBJETO PRINCIPAL|TSection3|Text11|TextObject|esq=60|topo=210|larg=4275|alt=226|suprimir=False|texto=PrintDate - PrintTime
+## [PRINCIPAL] Condicoes de supressao (RAS)
+CONDOBJ PRINCIPAL|PageHeaderSection2|Titulo2|[] PageNumber = 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Titulo1|[] PageNumber <> 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Empresa2|[] PageNumber = 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Empresa1|[] PageNumber <> 1
+CONDOBJ PRINCIPAL|PageHeaderSection2|Logotipo1|[] pagenumber <> 1
+CONDSEC PRINCIPAL|TSection1|[] {@Filtro} = ""
+CONDSEC PRINCIPAL|PageHeaderSection1|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|PageHeaderSection3|[] {@Simplificado} = 0
+CONDSEC PRINCIPAL|GroupHeaderSection1|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|TSection4|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|TSection4|[] 
+CONDSEC PRINCIPAL|GroupFooterSection2|[] {@Simplificado} = 1
+CONDSEC PRINCIPAL|GroupFooterSection1|[] {@Simplificado} = 0
+CONDOBJ PRINCIPAL|TSection7|Somadevaloricms2|[] {@Simplificado} = 1
+CONDOBJ PRINCIPAL|TSection7|Somadevalorcofins2|[] {@Simplificado} = 1
+CONDOBJ PRINCIPAL|TSection7|Somadevalorpis2|[] {@Simplificado} = 1
+HASH antes=E587264DC5221EA90D573F7AB9F1CCF0457D988A937CB219CB8E1FEDDBD2505C depois=E587264DC5221EA90D573F7AB9F1CCF0457D988A937CB219CB8E1FEDDBD2505C inalterado=True

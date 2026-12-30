@@ -1,0 +1,170 @@
+{
+ "arquivo": "ComissoesLiquido",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text4",
+   "texto_pt": "Data Final: ",
+   "es": "Fecha Final: ",
+   "id": 62
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data Inicial: ",
+   "es": "Fecha Inicial: ",
+   "id": 64
+  },
+  {
+   "local": "principal",
+   "objeto": "Text23",
+   "texto_pt": "Valor Venda",
+   "es": "Valor Venta",
+   "id": 282
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Emissão",
+   "es": "Emisión",
+   "id": 84
+  },
+  {
+   "local": "principal",
+   "objeto": "Text18",
+   "texto_pt": "% Comissão",
+   "es": "% Comisión",
+   "id": 1
+  },
+  {
+   "local": "principal",
+   "objeto": "Text12",
+   "texto_pt": "Vl. Comissão",
+   "es": "Vl. Comisión",
+   "id": 294
+  },
+  {
+   "local": "principal",
+   "objeto": "Text6",
+   "texto_pt": "Produto/Serviço",
+   "es": "Producto/Servicio",
+   "id": 159
+  },
+  {
+   "local": "principal",
+   "objeto": "Text10",
+   "texto_pt": "Custo",
+   "es": "Costo",
+   "id": 50
+  },
+  {
+   "local": "principal",
+   "objeto": "Text13",
+   "texto_pt": "Liquido",
+   "es": "Neto",
+   "id": 117
+  },
+  {
+   "local": "principal",
+   "objeto": "Text16",
+   "texto_pt": "Desconto",
+   "es": "Descuento",
+   "id": 75
+  },
+  {
+   "local": "principal",
+   "objeto": "Text15",
+   "texto_pt": "Relatório Simplificado/Resumido",
+   "es": "Informe Simplificado/Resumido",
+   "id": 178
+  },
+  {
+   "local": "principal",
+   "objeto": "Text25",
+   "texto_pt": "Valor Venda",
+   "es": "Valor Venta",
+   "id": 282
+  },
+  {
+   "local": "principal",
+   "objeto": "Text26",
+   "texto_pt": "Valor Comissão",
+   "es": "Valor Comisión",
+   "id": 273
+  },
+  {
+   "local": "principal",
+   "objeto": "Text19",
+   "texto_pt": "Custo",
+   "es": "Costo",
+   "id": 50
+  },
+  {
+   "local": "principal",
+   "objeto": "Text22",
+   "texto_pt": "Liquido",
+   "es": "Neto",
+   "id": 117
+  },
+  {
+   "local": "principal",
+   "objeto": "Text27",
+   "texto_pt": "Desconto",
+   "es": "Descuento",
+   "id": 75
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text1",
+   "texto_pt": "RESUMO GERAL",
+   "es": "RESUMEN GENERAL",
+   "id": 181
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text12",
+   "texto_pt": "Valor Comissão",
+   "es": "Valor Comisión",
+   "id": 273
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text13",
+   "texto_pt": "Liquido",
+   "es": "Neto",
+   "id": 117
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text16",
+   "texto_pt": "Desconto",
+   "es": "Descuento",
+   "id": 75
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text10",
+   "texto_pt": "Custo",
+   "es": "Costo",
+   "id": 50
+  },
+  {
+   "local": "subrelatorio:ResumoGeral",
+   "objeto": "Text23",
+   "texto_pt": "Valor Venda",
+   "es": "Valor Venta",
+   "id": 282
+  }
+ ],
+ "pendentes": [],
+ "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  }
+ ],
+ "literais_pendentes": []
+}

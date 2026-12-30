@@ -1,0 +1,247 @@
+{
+ "arquivo": "OrdemServicoOficina",
+ "gerado_em": "2026-12-28",
+ "textos": [
+  {
+   "local": "principal",
+   "objeto": "Text45",
+   "texto_pt": "Endereço: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_complemento}",
+   "es": "Dirección: {documento.empresa_logradouro},  {documento.empresa_numero}, {documento.empresa_complemento}",
+   "id": 92
+  },
+  {
+   "local": "principal",
+   "objeto": "Text47",
+   "texto_pt": "Bairro: {empresa_bairro}",
+   "es": "Barrio: {empresa_bairro}",
+   "id": 15
+  },
+  {
+   "local": "principal",
+   "objeto": "Text29",
+   "texto_pt": "Cidade: {documento.empresa_municipio} / {documento.empresa_uf}",
+   "es": "Ciudad: {documento.empresa_municipio} / {documento.empresa_uf}",
+   "id": 25
+  },
+  {
+   "local": "principal",
+   "objeto": "Text3",
+   "texto_pt": "Data De Emissão: ",
+   "es": "Fecha de Emisión: ",
+   "id": 60
+  },
+  {
+   "local": "principal",
+   "objeto": "Text10",
+   "texto_pt": "ORDEM DE SERVIÇO",
+   "es": "ORDEN DE SERVICIO",
+   "id": 136
+  },
+  {
+   "local": "principal",
+   "objeto": "Text49",
+   "texto_pt": "CEP: {@MascaraCepEmpresa}",
+   "es": "Cód. Postal: {@MascaraCepEmpresa}",
+   "id": 18
+  },
+  {
+   "local": "principal",
+   "objeto": "Text50",
+   "texto_pt": "Telefone: {documento.empresa_celular}",
+   "es": "Teléfono: {documento.empresa_celular}",
+   "id": 209
+  },
+  {
+   "local": "principal",
+   "objeto": "Text2",
+   "texto_pt": "Atendente: {documento.atendente_id} - {documento.atendente_razao_social}",
+   "es": "Asesor: {documento.atendente_id} - {documento.atendente_razao_social}",
+   "id": 9
+  },
+  {
+   "local": "principal",
+   "objeto": "Text21",
+   "texto_pt": "Endereço: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Bairro: {documento.pessoa_bairro}\n",
+   "es": "Dirección: {documento.pessoa_logradouro}, {documento.pessoa_numero}, {documento.pessoa_letra}, {documento.pessoa_complemento}  - Barrio: {documento.pessoa_bairro}\n\n",
+   "id": 94,
+   "multilinha": true
+  },
+  {
+   "local": "principal",
+   "objeto": "Text22",
+   "texto_pt": "Cidade/UF: {documento.pessoa_municipio} / {documento.pessoa_uf} - CEP: {@MascaraCepPessoa}",
+   "es": "Ciudad/Dpto.: {documento.pessoa_municipio} / {documento.pessoa_uf} - Cód. Postal: {@MascaraCepPessoa}",
+   "id": 22
+  },
+  {
+   "local": "principal",
+   "objeto": "Text24",
+   "texto_pt": "Telefone:  {@MascaraTelefonePessoa} Telefone  Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
+   "es": "Teléfono:  {@MascaraTelefonePessoa} Teléfono Celular: {@MascaraCelularPessoa} E-mail: {documento.pessoa_email}",
+   "id": 208
+  },
+  {
+   "local": "principal",
+   "objeto": "Text17",
+   "texto_pt": "OBSERVAÇÕES",
+   "es": "OBSERVACIONES",
+   "id": 131
+  },
+  {
+   "local": "subrelatorio:Apontamentos",
+   "objeto": "Text13",
+   "texto_pt": "APONTAMENTOS",
+   "es": "REGISTROS DE TRABAJO",
+   "id": 6
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text13",
+   "texto_pt": "PRODUTOS",
+   "es": "PRODUCTOS",
+   "id": 160
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text3",
+   "texto_pt": "PRODUTO",
+   "es": "PRODUCTO",
+   "id": 157
+  },
+  {
+   "local": "subrelatorio:Itens",
+   "objeto": "Text4",
+   "texto_pt": "QUANTIDADE",
+   "es": "CANTIDAD",
+   "id": 169
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text13",
+   "texto_pt": "ITENS/SERVIÇOS NÃO APROVADOS",
+   "es": "ÍTEMS/SERVICIOS NO APROBADOS",
+   "id": 108
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text4",
+   "texto_pt": "QUANTIDADE",
+   "es": "CANTIDAD",
+   "id": 169
+  },
+  {
+   "local": "subrelatorio:ItensNaoAprovados",
+   "objeto": "Text3",
+   "texto_pt": "PRODUTO",
+   "es": "PRODUCTO",
+   "id": 157
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text2",
+   "texto_pt": "DADOS DO VEÍCULO",
+   "es": "DATOS DEL VEHÍCULO",
+   "id": 56
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text4",
+   "texto_pt": "PLACA",
+   "es": "MATRÍCULA",
+   "id": 149
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text5",
+   "texto_pt": "VEICULO",
+   "es": "VEHÍCULO",
+   "id": 283
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text13",
+   "texto_pt": "COR",
+   "es": "COLOR",
+   "id": 48
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text14",
+   "texto_pt": "ANO",
+   "es": "AÑO",
+   "id": 4
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text16",
+   "texto_pt": "CHASSIS",
+   "es": "CHASIS",
+   "id": 20
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text19",
+   "texto_pt": "OBSERVAÇÕES: {objeto_manutencao.observacoes}",
+   "es": "OBSERVACIONES: {objeto_manutencao.observacoes}",
+   "id": 135
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text15",
+   "texto_pt": "DEFEITOS: {objeto_manutencao.defeitos_apontados}",
+   "es": "DEFECTOS: {objeto_manutencao.defeitos_apontados}",
+   "id": 67
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text20",
+   "texto_pt": "LAUDO: {objeto_manutencao.diagnostico}",
+   "es": "DIAGNÓSTICO: {objeto_manutencao.diagnostico}",
+   "id": 115
+  },
+  {
+   "local": "subrelatorio:ObjetoManutencao",
+   "objeto": "Text21",
+   "texto_pt": "AVARIAS: {objeto_manutencao.avarias}",
+   "es": "DAÑOS: {objeto_manutencao.avarias}",
+   "id": 12
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text13",
+   "texto_pt": "SERVIÇOS",
+   "es": "SERVICIOS",
+   "id": 198
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text9",
+   "texto_pt": "SERVIÇO",
+   "es": "SERVICIO",
+   "id": 196
+  },
+  {
+   "local": "subrelatorio:Servicos",
+   "objeto": "Text10",
+   "texto_pt": "QUANTIDADE",
+   "es": "CANTIDAD",
+   "id": 169
+  }
+ ],
+ "pendentes": [],
+ "literais_formula": [
+  {
+   "local": "principal",
+   "formula": "{@Titulo}",
+   "literal_pt": "Relatório Demonstração",
+   "es": "Informe de Demostración"
+  },
+  {
+   "local": "principal",
+   "formula": "{@Filtro}",
+   "literal_pt": "Código Empresa: 1",
+   "es": "Código de Empresa: 1"
+  }
+ ],
+ "literais_pendentes": []
+}

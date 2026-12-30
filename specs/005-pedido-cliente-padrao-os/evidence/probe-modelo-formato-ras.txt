@@ -1,0 +1,56 @@
+﻿SubreportController metodos: Advise, CreateObjRef, Equals, GetHashCode, GetLifetimeService, GetSubreport, GetSubreportDatabase, GetSubreportLinks, GetSubreportNames, GetType, ImportSubreport, ImportSubreportEx, InitializeLifetimeService, QuerySubreportNames, SetDataSource, SetSubreportLinks, SetTableLocation, ToString, Unadvise, UpdateData
+FieldObject RAS membros: Border, ClassName, DataSource, DataSourceName, FieldFormat, FieldValueType, FontColor, Format, Height, Kind, Left, LinkedURI, Name, ReportPartBookmark, SectionCode, SectionName, Top, Width
+NumericFormat membros: ClassName, ConditionFormulas, CurrencyPosition, CurrencySymbol, CurrencySymbolFormat, DecimalSymbol, DisplayReverseSign, EnableSuppressIfZero, EnableUseLeadZero, NDecimalPlaces, NegativeFormat, OneCurrencySymbolPerPage, RoundingFormat, ThousandsSeparator, ThousandSymbol, ZeroValueString
+NUMFMT PageHeaderSection2|Empresa1|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT PageHeaderSection2|Empresa2|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT PageHeaderSection1|cabpagamento1|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT PageHeaderSection3|cabpagamento3|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT TSection4|MargemPercentual1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=%
+NUMFMT TSection4|MargemValorUnitario1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|valorunitario1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|CustoTotalUnitario1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|CustoUnitario1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|quantidade1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|nomeproduto2|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT TSection4|DescontoItem1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|CodigoProdServ1|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT TSection4|nrdocumento1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection4|valortotalcomrateio1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection2|TotalMargemPercentual1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=%
+NUMFMT GroupFooterSection2|SomadeMargemValorUnitario1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection2|SomadeCustoTotalUnitario1|DecimalSymbol=.;ThousandSymbol=,;CurrencySymbol=$
+NUMFMT GroupFooterSection2|Somadequantidade1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection2|Somadevalortotalcomrateio2|DecimalSymbol=.;ThousandSymbol=,;CurrencySymbol=$
+NUMFMT GroupFooterSection2|SomadeDescontoItem1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|TotalMargemPercentual2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=%
+NUMFMT GroupFooterSection1|SomadeMargemValorUnitario2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|SomadeCustoTotalUnitario2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|Somadequantidade2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|pessoaid1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|Somadevalortotalcomrateio1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|SomadeDescontoItem2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT GroupFooterSection1|pessoarazaosocial1|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT TSection3|NomeAplicativo1|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT TSection7|TotalMargemPorcentagemGeral1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=%
+NUMFMT TSection7|MáxdeDescontoItem1|DecimalSymbol=.;ThousandSymbol=,;CurrencySymbol=$
+NUMFMT TSection7|MargemValorTotal1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection7|CustoUnitarioTotal1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection7|QuantidadeTotalGeral1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT TSection7|ValorTotal1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection6|TotalMargemPorcentagemGeral2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=%
+NUMFMT ReportFooterSection6|SomadeDescontoItem3|DecimalSymbol=.;ThousandSymbol=,;CurrencySymbol=$
+NUMFMT ReportFooterSection6|MargemValorUnitarioGeral1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection6|CustoUnitarioGeral1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection6|QuantidadeTotalGeral2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection6|VendaUnitarioGeral2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|cabpagamento2|DecimalSymbol=;ThousandSymbol=;CurrencySymbol=
+NUMFMT ReportFooterSection3|TotalGeralBruto1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|ValorTotalGeralDesconto1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|DistinctCountdenrdocumento2|DecimalSymbol=.;ThousandSymbol=,;CurrencySymbol=$
+NUMFMT ReportFooterSection3|TicketMedioVendaOS2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|TicketMedioLucroOS2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|TotalGeralProdutos1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|TotalGeralServicos1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|VendaUnitarioGeral1|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+NUMFMT ReportFooterSection3|MargemValorUnitarioGeral2|DecimalSymbol=,;ThousandSymbol=.;CurrencySymbol=
+origem inalterada: True

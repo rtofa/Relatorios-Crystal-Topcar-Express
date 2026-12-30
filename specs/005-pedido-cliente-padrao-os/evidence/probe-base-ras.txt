@@ -1,0 +1,68 @@
+﻿PAPEL orientacao=Portrait tamanho=DefaultPaperSize larg=11186 alt=16118
+MARGENS esq=360 dir=360 topo=360 base=360
+SECAO TSection6|area=1|altura=0|suprimir=True|cond=|fundo=4294967295
+SECAO PageHeaderSection2|area=2|altura=2001|suprimir=False|cond=|fundo=4294967295
+  OBJ Line1|kind=3|esq=30|topo=1808|larg=11140|alt=0|suprimir=False|cond=|
+  OBJ Titulo2|kind=1|esq=60|topo=904|larg=7749|alt=216|suprimir=False|cond=PageNumber = 1|fmt erro
+  OBJ Text9|kind=2|esq=10089|topo=1044|larg=1068|alt=226|suprimir=False|cond=|
+  OBJ Titulo1|kind=1|esq=1995|topo=904|larg=5814|alt=216|suprimir=False|cond=PageNumber <> 1|fmt erro
+  OBJ Text4|kind=2|esq=8358|topo=1071|larg=1731|alt=226|suprimir=False|cond=|
+  OBJ Text8|kind=2|esq=10089|topo=705|larg=1068|alt=226|suprimir=False|cond=|
+  OBJ Text3|kind=2|esq=8358|topo=732|larg=1731|alt=226|suprimir=False|cond=|
+  OBJ Empresa2|kind=1|esq=60|topo=393|larg=8298|alt=302|suprimir=False|cond=PageNumber = 1|fmt erro
+  OBJ Text5|kind=2|esq=8358|topo=393|larg=1731|alt=226|suprimir=False|cond=|
+  OBJ Empresa1|kind=1|esq=1995|topo=393|larg=5814|alt=216|suprimir=False|cond=PageNumber <> 1|fmt erro
+  OBJ Logotipo1|kind=9|esq=195|topo=184|larg=1440|alt=1440|suprimir=False|cond=pagenumber <> 1|
+  OBJ Text7|kind=2|esq=10089|topo=393|larg=1068|alt=226|suprimir=False|cond=|
+SECAO TSection1|area=2|altura=654|suprimir=False|cond={@Filtro} = ""|fundo=4294967295
+  OBJ Filtro1|kind=1|esq=60|topo=397|larg=10029|alt=216|suprimir=False|cond=|fmt erro
+  OBJ Text10|kind=2|esq=60|topo=57|larg=3420|alt=226|suprimir=False|cond=|
+SECAO PageHeaderSection1|area=2|altura=331|suprimir=False|cond={@Simplificado} = 1|fundo=15263976
+  OBJ Text20|kind=2|esq=60|topo=27|larg=855|alt=226|suprimir=False|cond=|
+  OBJ Text21|kind=2|esq=915|topo=27|larg=3420|alt=226|suprimir=False|cond=|
+  OBJ Text25|kind=2|esq=4335|topo=27|larg=1137|alt=226|suprimir=False|cond=|
+  OBJ Text27|kind=2|esq=5472|topo=27|larg=1368|alt=226|suprimir=False|cond=|
+  OBJ Text6|kind=2|esq=6840|topo=27|larg=969|alt=226|suprimir=False|cond=|
+  OBJ Text16|kind=2|esq=7809|topo=27|larg=1197|alt=226|suprimir=False|cond=|
+  OBJ Text17|kind=2|esq=9006|topo=27|larg=969|alt=226|suprimir=False|cond=|
+  OBJ Text28|kind=2|esq=9975|topo=27|larg=1182|alt=226|suprimir=False|cond=|
+SECAO PageHeaderSection3|area=2|altura=1087|suprimir=False|cond={@Simplificado} = 0|fundo=15263976
+  OBJ Line3|kind=3|esq=60|topo=570|larg=11097|alt=0|suprimir=False|cond=|
+  OBJ Line4|kind=3|esq=60|topo=969|larg=11097|alt=0|suprimir=False|cond=|
+  OBJ Text13|kind=2|esq=915|topo=656|larg=5925|alt=226|suprimir=False|cond=|
+  OBJ Text14|kind=2|esq=60|topo=656|larg=855|alt=226|suprimir=False|cond=|
+  OBJ Text15|kind=2|esq=60|topo=171|larg=5412|alt=226|suprimir=False|cond=|
+  OBJ Text22|kind=2|esq=9975|topo=656|larg=1182|alt=226|suprimir=False|cond=|
+SECAO GroupHeaderSection1|area=3|altura=365|suprimir=False|cond={@Simplificado} = 1|fundo=4294967295
+  OBJ Text1|kind=2|esq=60|topo=86|larg=7749|alt=226|suprimir=False|cond=|
+SECAO TSection4|area=4|altura=228|suprimir=False|cond={@Simplificado} = 1|fundo=12632256
+  OBJ valorunitario1|kind=1|esq=5472|topo=27|larg=1368|alt=201|suprimir=False|cond=|fmt erro
+  OBJ produtoid1|kind=1|esq=915|topo=27|larg=735|alt=201|suprimir=False|cond=|fmt erro
+  OBJ nomeproduto1|kind=1|esq=1650|topo=27|larg=2685|alt=201|suprimir=False|cond=|fmt erro
+  OBJ quantidade1|kind=1|esq=4335|topo=27|larg=1137|alt=201|suprimir=False|cond=|fmt erro
+  OBJ valoricms1|kind=1|esq=6840|topo=27|larg=969|alt=201|suprimir=False|cond=|fmt erro
+  OBJ valorcofins1|kind=1|esq=7809|topo=27|larg=1197|alt=201|suprimir=False|cond=|fmt erro
+  OBJ valorpis1|kind=1|esq=9006|topo=27|larg=969|alt=201|suprimir=False|cond=|fmt erro
+  OBJ id1|kind=1|esq=60|topo=0|larg=855|alt=214|suprimir=False|cond=|fmt erro
+  OBJ valortotal1|kind=1|esq=10089|topo=0|larg=1011|alt=221|suprimir=False|cond=|fmt erro
+SECAO GroupFooterSection2|area=5|altura=357|suprimir=False|cond={@Simplificado} = 1|fundo=4294967295
+  OBJ Text2|kind=2|esq=60|topo=58|larg=6780|alt=226|suprimir=False|cond=|
+  OBJ Somadevaloricms1|kind=1|esq=6840|topo=63|larg=969|alt=216|suprimir=False|cond=|fmt erro
+  OBJ Somadevalorcofins1|kind=1|esq=7809|topo=63|larg=1197|alt=216|suprimir=False|cond=|fmt erro
+  OBJ Somadevalorpis1|kind=1|esq=9006|topo=63|larg=969|alt=216|suprimir=False|cond=|fmt erro
+  OBJ Somadevalortotal1|kind=1|esq=10089|topo=57|larg=1011|alt=230|suprimir=False|cond=|fmt erro
+SECAO GroupFooterSection1|area=5|altura=285|suprimir=False|cond={@Simplificado} = 0|fundo=4294967295
+  OBJ clienteid1|kind=1|esq=60|topo=57|larg=855|alt=214|suprimir=False|cond=|fmt erro
+  OBJ clienterazaosocial1|kind=1|esq=915|topo=50|larg=6894|alt=221|suprimir=False|cond=|fmt erro
+  OBJ Somadevalortotal3|kind=1|esq=10089|topo=55|larg=1011|alt=214|suprimir=False|cond=|fmt erro
+SECAO TSection3|area=7|altura=475|suprimir=False|cond=|fundo=4294967295
+  OBJ Line2|kind=3|esq=15|topo=113|larg=11140|alt=0|suprimir=False|cond=|
+  OBJ Text11|kind=2|esq=60|topo=210|larg=4275|alt=226|suprimir=False|cond=|
+SECAO TSection7|area=8|altura=401|suprimir=False|cond=|fundo=4294967295
+  OBJ Text19|kind=2|esq=4332|topo=171|larg=2508|alt=226|suprimir=False|cond=|
+  OBJ Somadevalortotal2|kind=1|esq=10089|topo=171|larg=1011|alt=230|suprimir=False|cond=|fmt erro
+  OBJ Somadevaloricms2|kind=1|esq=6840|topo=171|larg=969|alt=230|suprimir=False|cond={@Simplificado} = 1|fmt erro
+  OBJ Somadevalorcofins2|kind=1|esq=7809|topo=171|larg=1197|alt=230|suprimir=False|cond={@Simplificado} = 1|fmt erro
+  OBJ Somadevalorpis2|kind=1|esq=9006|topo=171|larg=969|alt=230|suprimir=False|cond={@Simplificado} = 1|fmt erro
+  OBJ Line6|kind=3|esq=5471|topo=111|larg=5629|alt=0|suprimir=False|cond=|
+HASH antes=E587264DC5221EA90D573F7AB9F1CCF0457D988A937CB219CB8E1FEDDBD2505C depois=E587264DC5221EA90D573F7AB9F1CCF0457D988A937CB219CB8E1FEDDBD2505C inalterado=True

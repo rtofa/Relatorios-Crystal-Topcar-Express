@@ -1,0 +1,907 @@
+{
+    "arquivo":  "C:\\Users\\conta\\MEUS PROJETOS\\Relatórios Crystal\\RELATÓRIOS\\FINANCEIRO\\Extrato Caixa-Banco\\ExtratoCaixaBanco.rpt",
+    "motor":  "13.0.33.4485",
+    "hash_antes":  "73A59A3426661C7F44F4005AA36E61CCFB9EBFF6C6DFCD14B0EA6E6D07D0B0D0",
+    "principal":  {
+                      "local":  "principal",
+                      "textos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text9",
+                                         "texto":  "{@DataFim}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  1044,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text4",
+                                         "texto":  "Data Final: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1674,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  1044,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text8",
+                                         "texto":  "{@DataInicio}",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  705,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text3",
+                                         "texto":  "Data Inicial: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1674,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  705,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text5",
+                                         "texto":  "Página: ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1674,
+                                         "altura":  226,
+                                         "esquerda":  8358,
+                                         "topo":  393,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Text7",
+                                         "texto":  "PageNumber de TotalPageCount",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  393,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Text10",
+                                         "texto":  "Filtros Utilizados",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  57,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text20",
+                                         "texto":  "Emp",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  388,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  54,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text25",
+                                         "texto":  "Valor Saída",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1368,
+                                         "altura":  226,
+                                         "esquerda":  8664,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text28",
+                                         "texto":  "Saldo Acumulado",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text2",
+                                         "texto":  "Data",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  855,
+                                         "altura":  226,
+                                         "esquerda":  6384,
+                                         "topo":  54,
+                                         "alinhamento":  "HorizontalCenterAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text29",
+                                         "texto":  "Histórico",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  3789,
+                                         "altura":  226,
+                                         "esquerda":  2595,
+                                         "topo":  53,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text12",
+                                         "texto":  "Valor Entrada",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1425,
+                                         "altura":  226,
+                                         "esquerda":  7239,
+                                         "topo":  53,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection1",
+                                         "objeto":  "Text14",
+                                         "texto":  "Documento",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1065,
+                                         "altura":  226,
+                                         "esquerda":  545,
+                                         "topo":  60,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text13",
+                                         "texto":  "Conta",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  6180,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  741,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text15",
+                                         "texto":  "Relatório Simplificado/Resumido",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  256,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text19",
+                                         "texto":  "Valor Saída",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1260,
+                                         "altura":  226,
+                                         "esquerda":  8790,
+                                         "topo":  735,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text21",
+                                         "texto":  "Valor Entrada",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1260,
+                                         "altura":  226,
+                                         "esquerda":  7530,
+                                         "topo":  735,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text23",
+                                         "texto":  "Saldo",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1011,
+                                         "altura":  226,
+                                         "esquerda":  10089,
+                                         "topo":  741,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Text6",
+                                         "texto":  "Saldo Anterior",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1146,
+                                         "altura":  226,
+                                         "esquerda":  6384,
+                                         "topo":  735,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Text24",
+                                         "texto":  "Saldo Anterior : ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "10",
+                                         "largura":  1512,
+                                         "altura":  260,
+                                         "esquerda":  8325,
+                                         "topo":  70,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Text18",
+                                         "texto":  "Conta: {extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "10",
+                                         "largura":  7179,
+                                         "altura":  211,
+                                         "esquerda":  351,
+                                         "topo":  83,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "Text1",
+                                         "texto":  "{extrato_caixa.conta_contabil_id} - {extrato_caixa.conta_contabil_nome}  [Classificação: {extrato_caixa.conta_contabil_classificacao}]",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  6180,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  0,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "Text16",
+                                         "texto":  "Totais : ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1296,
+                                         "altura":  226,
+                                         "esquerda":  5943,
+                                         "topo":  114,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "Text27",
+                                         "texto":  "Total Geral : ",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  1296,
+                                         "altura":  226,
+                                         "esquerda":  5943,
+                                         "topo":  112,
+                                         "alinhamento":  "RightAlign",
+                                         "quebra":  "False"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Text11",
+                                         "texto":  "PrintDate - PrintTime",
+                                         "fonte":  "Segoe UI",
+                                         "tamanho":  "8",
+                                         "largura":  11040,
+                                         "altura":  226,
+                                         "esquerda":  60,
+                                         "topo":  50,
+                                         "alinhamento":  "LeftAlign",
+                                         "quebra":  "False"
+                                     }
+                                 ],
+                      "campos":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  8298
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Titulo1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Titulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  6363
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa2",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  8298
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Empresa1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Empresa}",
+                                         "tipo":  "StringField",
+                                         "largura":  6363
+                                     },
+                                     {
+                                         "secao":  "TSection1",
+                                         "objeto":  "Filtro1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@Filtro}",
+                                         "tipo":  "StringField",
+                                         "largura":  11040
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection2",
+                                         "objeto":  "SaldoAnterior1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@SaldoAnterior}",
+                                         "tipo":  "NumberField",
+                                         "largura":  950,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "ValorSaldoAnterior1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoAnterior}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1242,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorDebito1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorDebito}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1368,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorCredito1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorCredito}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1425,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "ValorSaldoAtual1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoAtual}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1011,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "empresaid1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{extrato_caixa.empresa_id}",
+                                         "tipo":  "Int32sField",
+                                         "largura":  388
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "datamovimentacao1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{extrato_caixa.data_movimentacao}",
+                                         "tipo":  "DateTimeField",
+                                         "largura":  855
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "historico1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{extrato_caixa.historico}",
+                                         "tipo":  "StringField",
+                                         "largura":  3804
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "documento1",
+                                         "origem":  "DatabaseField",
+                                         "campo":  "{extrato_caixa.documento}",
+                                         "tipo":  "StringField",
+                                         "largura":  1065
+                                     },
+                                     {
+                                         "secao":  "TSection4",
+                                         "objeto":  "TipoTitulo1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@TipoTitulo}",
+                                         "tipo":  "StringField",
+                                         "largura":  403
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection4",
+                                         "objeto":  "SomadeValorDebito4",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDebito}, {extrato_caixa.data_movimentacao}, \"daily\")",
+                                         "tipo":  "NumberField",
+                                         "largura":  1368,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection4",
+                                         "objeto":  "SomadeValorCredito4",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCredito}, {extrato_caixa.data_movimentacao}, \"daily\")",
+                                         "tipo":  "NumberField",
+                                         "largura":  1425,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection4",
+                                         "objeto":  "ValorSaldoTotal4",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoTotal}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1011,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "SomadeValorCredito2",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCredito}, {extrato_caixa.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1242,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "SomadeValorDebito2",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDebito}, {extrato_caixa.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1260,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "ValorSaldoAnteriorSintetico1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoAnteriorSintetico}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1146,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection3",
+                                         "objeto":  "ValorSaldoTotalSintetico1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoTotalSintetico}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1011,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "SomadeValorDebito1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDebito}, {extrato_caixa.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1368,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "SomadeValorCredito1",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCredito}, {extrato_caixa.conta_contabil_id})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1425,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "ValorSaldoTotal1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoTotal}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1011,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection2",
+                                         "objeto":  "ValorSaldoAnteriorZerar1",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoAnteriorZerar}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1325,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "ValorSaldoTotal3",
+                                         "origem":  "FormulaField",
+                                         "campo":  "{@ValorSaldoTotal}",
+                                         "tipo":  "NumberField",
+                                         "largura":  1011,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "SomadeValorCredito3",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorCredito})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1425,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "SomadeValorDebito3",
+                                         "origem":  "SummaryField",
+                                         "campo":  "Sum ({@ValorDebito})",
+                                         "tipo":  "NumberField",
+                                         "largura":  1368,
+                                         "formato_numerico":  {
+                                                                  "DecimalPlaces":  "2",
+                                                                  "CurrencySymbolFormat":  "NoSymbol",
+                                                                  "NegativeFormat":  "LeadingMinus",
+                                                                  "EnableUseLeadingZero":  "True",
+                                                                  "RoundingFormat":  "RoundToHundredth"
+                                                              }
+                                     }
+                                 ],
+                      "graficos":  [
+
+                                   ],
+                      "outros":  [
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Line1",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection2",
+                                         "objeto":  "Logotipo1",
+                                         "tipo":  "BlobFieldObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line4",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "PageHeaderSection3",
+                                         "objeto":  "Line3",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "GroupHeaderSection1",
+                                         "objeto":  "Box1",
+                                         "tipo":  "BoxObject"
+                                     },
+                                     {
+                                         "secao":  "GroupFooterSection1",
+                                         "objeto":  "Line5",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "TSection7",
+                                         "objeto":  "Line6",
+                                         "tipo":  "LineObject"
+                                     },
+                                     {
+                                         "secao":  "TSection3",
+                                         "objeto":  "Line2",
+                                         "tipo":  "LineObject"
+                                     }
+                                 ],
+                      "subrelatorios_referenciados":  [
+
+                                                      ],
+                      "formulas":  [
+                                       {
+                                           "nome":  "{@Titulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "Relatório Demonstração",
+                                           "texto":  "\"Relatório Demonstração\""
+                                       },
+                                       {
+                                           "nome":  "{@Empresa}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@DataInicio}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@DataFim}",
+                                           "tipo":  "StringField",
+                                           "literais":  "01/01/2015",
+                                           "texto":  "\"01/01/2015\""
+                                       },
+                                       {
+                                           "nome":  "{@Filtro}",
+                                           "tipo":  "StringField",
+                                           "literais":  "",
+                                           "texto":  "\"\""
+                                       },
+                                       {
+                                           "nome":  "{@Simplificado}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "0"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoAnterior}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar ValorSaldoAnterior;"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoAnteriorZerar}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar ValorSaldoAnterior := 0;"
+                                       },
+                                       {
+                                           "nome":  "{@ValorCredito}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "//IF {razao.natureza} = 1 THEN 0 ELSE {razao.valor} * ({razao.natureza} *-1)\r\n//IF {razao.natureza_movimentacao} = 1 THEN 0 ELSE {razao.valor} //* ({razao.natureza})\r\n//if {extrato_caixa.tipo_titulo} = 99 then\r\n    //IF {extrato_caixa.natureza_movimentacao} = -1 THEN 0 ELSE {extrato_caixa.valor} \r\n//else\r\n//    IF {extrato_caixa.natureza_movimentacao} = 1 THEN 0 ELSE {extrato_caixa.valor} //* ({razao.natureza})\r\n\r\nIF {extrato_caixa.natureza_movimentacao} = 1 THEN 0 ELSE {extrato_caixa.valor}"
+                                       },
+                                       {
+                                           "nome":  "{@ValorDebito}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "//IF {razao.natureza} = -1 THEN 0 ELSE {razao.valor} * ({razao.natureza} *-1)\r\n//IF {razao.natureza_movimentacao} = -1 THEN 0 ELSE {razao.valor} //* ({razao.natureza})\r\n//if {extrato_caixa.tipo_titulo} = 99 then\r\n// IF {extrato_caixa.natureza_movimentacao} = 1 THEN 0 ELSE {extrato_caixa.valor} \r\n//else\r\n// IF {extrato_caixa.natureza_movimentacao} = -1 THEN 0 ELSE {extrato_caixa.valor} //* ({razao.natureza})\r\n\r\nIF {extrato_caixa.natureza_movimentacao} = -1 THEN 0 ELSE {extrato_caixa.valor};"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoAtual}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "WhilePrintingRecords;\r\nShared numberVar ValorSaldoAnterior := ValorSaldoAnterior + {@ValorCredito} - {@ValorDebito};"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoTotal}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "WhilePrintingRecords;\r\nShared numberVar ValorSaldoAnterior;"
+                                       },
+                                       {
+                                           "nome":  "{@NomeAplicativo}",
+                                           "tipo":  "StringField",
+                                           "literais":  "M8 Sistemas",
+                                           "texto":  "\"M8 Sistemas\""
+                                       },
+                                       {
+                                           "nome":  "{@TipoTitulo}",
+                                           "tipo":  "StringField",
+                                           "literais":  [
+                                                            "NFE",
+                                                            "CP",
+                                                            "CX",
+                                                            "CR",
+                                                            "CX",
+                                                            "IMP"
+                                                        ],
+                                           "texto":  "select {extrato_caixa.tipo_titulo}\r\ncase 1: \"NFE\"\r\ncase 2: \"CP\"\r\ncase 4: \"CX\"//saida\r\ncase 51: \"CR\"\r\ncase 52: \"CX\"//entrada\r\ncase 99: \"IMP\";"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoAnteriorSintetico}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "//Shared numberVar ValorSaldoAnterior - (sum({@ValorCredito}, {extrato_caixa.conta_contabil_id}) - sum({@ValorDebito}, {extrato_caixa.conta_contabil_id}));\r\n//Shared numberVar ValorSaldoAnterior + ((sum({@ValorCredito}, {extrato_caixa.conta_contabil_id}) - sum({@ValorDebito}, {extrato_caixa.conta_contabil_id})));\r\n({extrato_caixa.saldo_anterior_atual} * (-1))"
+                                       },
+                                       {
+                                           "nome":  "{@SaldoAnterior}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "Shared numberVar ValorSaldoAnterior := {extrato_caixa.saldo_anterior_atual} * (-1);"
+                                       },
+                                       {
+                                           "nome":  "{@ValorSaldoTotalSintetico}",
+                                           "tipo":  "NumberField",
+                                           "literais":  {
+
+                                                        },
+                                           "texto":  "({extrato_caixa.saldo_anterior_atual} * (-1)) + ((sum({@ValorCredito}, {extrato_caixa.conta_contabil_id}) - sum({@ValorDebito}, {extrato_caixa.conta_contabil_id})));\r\n"
+                                       }
+                                   ],
+                      "parametros":  [
+
+                                     ],
+                      "selecao":  {
+                                      "registros":  "",
+                                      "grupos":  ""
+                                  }
+                  },
+    "qtd_subrelatorios":  0,
+    "subrelatorios":  [
+
+                      ],
+    "hash_depois":  "73A59A3426661C7F44F4005AA36E61CCFB9EBFF6C6DFCD14B0EA6E6D07D0B0D0",
+    "hash_inalterado":  true
+}

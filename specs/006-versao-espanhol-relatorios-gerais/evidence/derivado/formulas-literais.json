@@ -1,0 +1,1164 @@
+[
+ {
+  "nome": "{@Titulo}",
+  "tipo": "StringField",
+  "texto": "\"Relatório Demonstração\"",
+  "literais": "Relatório Demonstração",
+  "arquivos": [
+   "ComissaoOrdemServicoDocumentoLiquido",
+   "ComissoesLiquido",
+   "EstoqueSaldoFamilia",
+   "ExtratoCaixaBanco",
+   "ExtratoCaixaBanco_NOVO",
+   "Orcamento",
+   "OrcamentoCliente",
+   "OrdemServico",
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "OrdemServico_Ocean",
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO",
+   "PedidoCliente",
+   "PedidoCliente_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DataInicio}",
+  "tipo": "StringField",
+  "texto": "\"01/01/2015\"",
+  "literais": "01/01/2015",
+  "arquivos": [
+   "ComissaoOrdemServicoDocumentoLiquido",
+   "ComissoesLiquido",
+   "EstoqueSaldoFamilia",
+   "ExtratoCaixaBanco",
+   "ExtratoCaixaBanco_NOVO",
+   "Orcamento",
+   "OrcamentoCliente",
+   "OrdemServico",
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "OrdemServico_Ocean",
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO",
+   "PedidoCliente",
+   "PedidoCliente_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DataFim}",
+  "tipo": "StringField",
+  "texto": "\"01/01/2015\"",
+  "literais": "01/01/2015",
+  "arquivos": [
+   "ComissaoOrdemServicoDocumentoLiquido",
+   "ComissoesLiquido",
+   "EstoqueSaldoFamilia",
+   "ExtratoCaixaBanco",
+   "ExtratoCaixaBanco_NOVO",
+   "Orcamento",
+   "OrcamentoCliente",
+   "OrdemServico",
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "OrdemServico_Ocean",
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO",
+   "PedidoCliente",
+   "PedidoCliente_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NomeAplicativo}",
+  "tipo": "StringField",
+  "texto": "\"M8 Sistemas\"",
+  "literais": "M8 Sistemas",
+  "arquivos": [
+   "ComissaoOrdemServicoDocumentoLiquido",
+   "ComissoesLiquido",
+   "EstoqueSaldoFamilia",
+   "ExtratoCaixaBanco",
+   "ExtratoCaixaBanco_NOVO",
+   "OrcamentoCliente",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO",
+   "PedidoCliente",
+   "PedidoCliente_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@TipoTitulo}",
+  "tipo": "StringField",
+  "texto": "select {extrato_caixa.tipo_titulo}\r\ncase 1: \"NFE\"\r\ncase 2: \"CP\"\r\ncase 4: \"CX\"//saida\r\ncase 51: \"CR\"\r\ncase 52: \"CX\"//entrada\r\ncase 99: \"IMP\";",
+  "literais": [
+   "NFE",
+   "CP",
+   "CX",
+   "CR",
+   "CX",
+   "IMP"
+  ],
+  "arquivos": [
+   "ExtratoCaixaBanco",
+   "ExtratoCaixaBanco_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@Filtro}",
+  "tipo": "StringField",
+  "texto": "\"Código Empresa: 1\"",
+  "literais": "Código Empresa: 1",
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NomeAplicativo}",
+  "tipo": "StringField",
+  "texto": "\"Topcar\"",
+  "literais": "Topcar",
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NumeroDocumento}",
+  "tipo": "StringField",
+  "texto": "totext({documento.id}, \"0\")",
+  "literais": "0",
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DescricaoInscricao}",
+  "tipo": "StringField",
+  "texto": "Local StringVar c := \"\"; if not isnull({documento.cliente_cpf_cnpj}) then c := {documento.cliente_cpf_cnpj}; c := Replace(Replace(Replace(Replace(c, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \" \", \"\"); if Length(c) = 11 then \"RG:\" else \"IE:\"",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   " ",
+   "",
+   "RG:",
+   "IE:"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NumeroInscricao}",
+  "tipo": "StringField",
+  "texto": "Local StringVar c := \"\"; if not isnull({documento.cliente_cpf_cnpj}) then c := {documento.cliente_cpf_cnpj}; c := Replace(Replace(Replace(Replace(c, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \" \", \"\"); if Length(c) = 11 then \"\" else (if isnull({documento.cliente_inscricao_estadual}) then \"\" else {documento.cliente_inscricao_estadual})",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   " ",
+   "",
+   "",
+   ""
+  ],
+  "arquivos": [
+   "Orcamento"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DescricaoTipoPessoa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar c := \"\"; if not isnull({documento.cliente_cpf_cnpj}) then c := {documento.cliente_cpf_cnpj}; c := Replace(Replace(Replace(Replace(c, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \" \", \"\"); if Length(c) = 11 then \"CPF :\" else \"CNPJ :\"",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   " ",
+   "",
+   "CPF :",
+   "CNPJ :"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NumeroTipoPessoa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.cliente_cpf_cnpj}) then o := {documento.cliente_cpf_cnpj}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 14 then c[1 to 2] + \".\" + c[3 to 5] + \".\" + c[6 to 8] + \"/\" + c[9 to 12] + \"-\" + c[13 to 14] else if Length(c) = 11 then c[1 to 3] + \".\" + c[4 to 6] + \".\" + c[7 to 9] + \"-\" + c[10 to 11] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   ".",
+   ".",
+   "/",
+   "-",
+   ".",
+   ".",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCnpjEmpresa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.empresa_cpf_cnpj}) then o := {documento.empresa_cpf_cnpj}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 14 then c[1 to 2] + \".\" + c[3 to 5] + \".\" + c[6 to 8] + \"/\" + c[9 to 12] + \"-\" + c[13 to 14] else if Length(c) = 11 then c[1 to 3] + \".\" + c[4 to 6] + \".\" + c[7 to 9] + \"-\" + c[10 to 11] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   ".",
+   ".",
+   "/",
+   "-",
+   ".",
+   ".",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraTelefoneEmpresa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.empresa_telefone}) then o := {documento.empresa_telefone}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 10 then \"(\" + c[1 to 2] + \") \" + c[3 to 6] + \"-\" + c[7 to 10] else if Length(c) = 11 then \"(\" + c[1 to 2] + \") \" + c[3 to 7] + \"-\" + c[8 to 11] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   "(",
+   ") ",
+   "-",
+   "(",
+   ") ",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepEmpresa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.empresa_endereco_cep}) then o := {documento.empresa_endereco_cep}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 8 then c[1 to 5] + \"-\" + c[6 to 8] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepPessoa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.cliente_endereco_cep}) then o := {documento.cliente_endereco_cep}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 8 then c[1 to 5] + \"-\" + c[6 to 8] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraTelefonePessoa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.cliente_telefone}) then o := {documento.cliente_telefone}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 10 then \"(\" + c[1 to 2] + \") \" + c[3 to 6] + \"-\" + c[7 to 10] else if Length(c) = 11 then \"(\" + c[1 to 2] + \") \" + c[3 to 7] + \"-\" + c[8 to 11] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   "(",
+   ") ",
+   "-",
+   "(",
+   ") ",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCelularPessoa}",
+  "tipo": "StringField",
+  "texto": "Local StringVar o := \"\"; if not isnull({documento.cliente_telefone_adicional}) then o := {documento.cliente_telefone_adicional}; Local StringVar c := Replace(Replace(Replace(Replace(Replace(Replace(o, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \"(\", \"\"), \")\", \"\"), \" \", \"\"); if Length(c) = 10 then \"(\" + c[1 to 2] + \") \" + c[3 to 6] + \"-\" + c[7 to 10] else if Length(c) = 11 then \"(\" + c[1 to 2] + \") \" + c[3 to 7] + \"-\" + c[8 to 11] else o",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   "(",
+   "",
+   ")",
+   "",
+   " ",
+   "",
+   "(",
+   ") ",
+   "-",
+   "(",
+   ") ",
+   "-"
+  ],
+  "arquivos": [
+   "Orcamento",
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@Porduto/Servico}",
+  "tipo": "StringField",
+  "texto": "if {documento.servico} = 0 then\r\n\"PRODUTOS\"\r\nelse\r\n\"SERVIÇOS\"",
+  "literais": [
+   "PRODUTOS",
+   "SERVIÇOS"
+  ],
+  "arquivos": [
+   "Orcamento"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@NumeroInscricao}",
+  "tipo": "StringField",
+  "texto": "Local StringVar c := \"\"; if not isnull({documento.cliente_cpf_cnpj}) then c := {documento.cliente_cpf_cnpj}; c := Replace(Replace(Replace(Replace(c, \".\", \"\"), \"-\", \"\"), \"/\", \"\"), \" \", \"\"); if Length(c) = 11 then (if isnull({documento.cliente_rg}) then \"\" else {documento.cliente_rg}) else (if isnull({documento.cliente_inscricao_estadual}) then \"\" else {documento.cliente_inscricao_estadual})",
+  "literais": [
+   "",
+   ".",
+   "",
+   "-",
+   "",
+   "/",
+   "",
+   " ",
+   "",
+   "",
+   ""
+  ],
+  "arquivos": [
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@CodigoProdutoOuServico}",
+  "tipo": "StringField",
+  "texto": "IF {documento.servico} = 1 THEN\r\n   TOTEXT({documento.produto_id},\"0\")\r\nELSE    \r\n    TOTEXT({documento.produto_id},\"0\")\r\n",
+  "literais": [
+   "0",
+   "0"
+  ],
+  "arquivos": [
+   "OrdemServico",
+   "OrdemServico_Ocean"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@NomeAplicativo}",
+  "tipo": "StringField",
+  "texto": "\"TopCar\"",
+  "literais": "TopCar",
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@CodigoProdServ}",
+  "tipo": "StringField",
+  "texto": "IF {documento.servico} = 1 THEN\r\n   TOTEXT({documento.produto_id},\"0\")\r\nELSE IF {documento.servico} = 0 AND {@FaltaM8_codigo_importacao} <> '' THEN \r\n   {@FaltaM8_codigo_importacao}\r\nELSE    \r\n    TOTEXT({documento.produto_id},\"0\")\r\n",
+  "literais": [
+   "0",
+   "0",
+   ""
+  ],
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@RTF_VeiculoAtendente}",
+  "tipo": "NumberField",
+  "texto": "if ({documento.veiculo_placa} <> ' ' or {documento.veiculo_placa} <> '') then {documento.id} else 0",
+  "literais": [
+   " ",
+   ""
+  ],
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@RTF_ValorVendaPorVeiculo}",
+  "tipo": "NumberField",
+  "texto": "if ({documento.veiculo_placa} <> ' ') then {@ValorTotalComRateio} else 0",
+  "literais": " ",
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@RTF_GeralValorVendaPorVeiculo}",
+  "tipo": "NumberField",
+  "texto": "if ({documento.veiculo_placa} <> ' ') then {@ValorTotalComRateio} else 0",
+  "literais": " ",
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@RTF_GeralVeiculoAtendente}",
+  "tipo": "NumberField",
+  "texto": "if ({documento.veiculo_placa} <> ' ' or {documento.veiculo_placa} <> '') then {documento.id} else 0",
+  "literais": [
+   " ",
+   ""
+  ],
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@NomeStatus}",
+  "tipo": "StringField",
+  "texto": "select {documento.status} \r\n case 1: \"Pendente\"\r\n case 2: \"Faturado\"\r\n case 3: \"Cancelado\"\r\n case 4: \"Aprovado\"\r\n case 6: \"Agrupado\"\r\n case 7: \"Agrupado/Faturado\"\r\n case 8: \"Agrupado/Faturado/NF\"\r\n case 9: \"Agrupado/Pendente\"\r\n case 10: \"Agrupado/Fechado\"\r\n",
+  "literais": [
+   "Pendente",
+   "Faturado",
+   "Cancelado",
+   "Aprovado",
+   "Agrupado",
+   "Agrupado/Faturado",
+   "Agrupado/Faturado/NF",
+   "Agrupado/Pendente",
+   "Agrupado/Fechado"
+  ],
+  "arquivos": [
+   "OrdemServicoCliente",
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "sub"
+  ]
+ },
+ {
+  "nome": "{@Telefones}",
+  "tipo": "StringField",
+  "texto": "Local StringVar Array telefones;\r\nLocal NumberVar idx := 0;\r\nLocal StringVar Array campos := [\r\n    {documento.cliente_telefone},\r\n    {documento.cliente_telefone_adicional},\r\n    {documento.cliente_telefone_extra}\r\n];\r\nLocal NumberVar i;\r\nLocal NumberVar j;\r\nLocal StringVar bruto;\r\nLocal StringVar digitos;\r\nLocal StringVar ch;\r\nLocal StringVar ddd;\r\nLocal StringVar corpo;\r\nLocal StringVar formatado;\r\nLocal NumberVar tam;\r\n\r\nFor i := 1 To Count(campos) Do (\r\n    bruto := Trim(campos[i]);\r\n    If bruto <> \"\" Then (\r\n        digitos := \"\";\r\n        For j := 1 To Length(bruto) Do (\r\n            ch := Mid(bruto, j, 1);\r\n            If ch >= \"0\" And ch <= \"9\" Then\r\n                digitos := digitos + ch;\r\n        );\r\n\r\n        tam := Length(digitos);\r\n        formatado := \"\";\r\n\r\n        // 11 dígitos: DDD (2) + Celular (9) -> (14) 99999-9999\r\n        If tam = 11 Then (\r\n            ddd := Left(digitos, 2);\r\n            corpo := Mid(digitos, 3, 9);\r\n            formatado := \"(\" + ddd + \") \" + Left(corpo, 5) + \"-\" + Right(corpo, 4);\r\n        )\r\n        // 10 dígitos: DDD (2) + Fixo (8) -> (14) 3333-4444\r\n        Else If tam = 10 Then (\r\n            ddd := Left(digitos, 2);\r\n            corpo := Mid(digitos, 3, 8);\r\n            formatado := \"(\" + ddd + \") \" + Left(corpo, 4) + \"-\" + Right(corpo, 4);\r\n        )\r\n        // 9 dígitos sem DDD: 99999-9999\r\n        Else If tam = 9 Then (\r\n            formatado := Left(digitos, 5) + \"-\" + Right(digitos, 4);\r\n        )\r\n        // 8 dígitos sem DDD: 3333-4444\r\n        Else If tam = 8 Then (\r\n            formatado := Left(digitos, 4) + \"-\" + Right(digitos, 4);\r\n        )\r\n        // Outros tamanhos: mantém o texto original aparado\r\n        Else (\r\n            formatado := bruto;\r\n        );\r\n\r\n        If Trim(formatado) <> \"\" Then (\r\n            idx := idx + 1;\r\n            Redim Preserve telefones[idx];\r\n            telefones[idx] := formatado;\r\n        );\r\n    );\r\n);\r\n\r\nIf idx = 0 Then \"\"\r\nElse Join(telefones, \" / \")",
+  "literais": [
+   "",
+   "",
+   "0",
+   "9",
+   "",
+   "(",
+   ") ",
+   "-",
+   "(",
+   ") ",
+   "-",
+   "-",
+   "-",
+   "",
+   "",
+   " / "
+  ],
+  "arquivos": [
+   "OrdemServicoDocumento",
+   "OrdemServicoDocumento_Cliente",
+   "OrdemServicoDocumento_CondicaoPagamentos",
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente",
+   "OrdemServicoDocumento_Empresa",
+   "OrdemServicoDocumento_Familia",
+   "OrdemServicoDocumento_Fornecedor",
+   "OrdemServicoDocumento_Marca",
+   "OrdemServicoDocumento_Municipio",
+   "OrdemServicoDocumento_Produto",
+   "OrdemServicoDocumento_Regiao",
+   "OrdemServicoDocumento_Revisao",
+   "OrdemServicoDocumento_Status",
+   "OrdemServicoDocumento_TipoAtendimento",
+   "OrdemServicoDocumento_TipoProduto",
+   "OrdemServicoDocumento_UF",
+   "OrdemServicoDocumento_Vendedor"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@TotalMargemPercentual}",
+  "tipo": "NumberField",
+  "texto": "if Sum ({@CustoTotalUnitario}, {documento.data_emissao}, \"daily\") > 0 and Sum ({@VVT}, {documento.data_emissao}, \"daily\") > 0 then\r\n    (Sum ({@MargemValorUnitario}, {documento.data_emissao}, \"daily\") / Sum ({@VVT}, {documento.data_emissao}, \"daily\")) * 100\r\n\r\nelse if Sum ({@CustoTotalUnitario}, {documento.data_emissao}, \"daily\") > 0 and Sum ({@VVT}, {documento.data_emissao}, \"daily\") = 0 then\r\n    -100.00\r\n\r\nelse if Sum ({@CustoTotalUnitario}, {documento.data_emissao}, \"daily\") = 0 and Sum ({@VVT}, {documento.data_emissao}, \"daily\") = 0 then\r\n    0.00\r\n\r\nelse \r\n    0.00",
+  "literais": [
+   "daily",
+   "daily",
+   "daily",
+   "daily",
+   "daily",
+   "daily",
+   "daily",
+   "daily"
+  ],
+  "arquivos": [
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@TotalMargemPorcentagemGeral}",
+  "tipo": "NumberField",
+  "texto": "WhilePrintingRecords;\r\n\r\nIf Sum ({@VVT}, {documento.data_emissao}, \"daily\") > 0 Then\r\n    (Sum ({@MargemValorUnitario}, {documento.data_emissao}, \"daily\") / Sum ({@VVT}, {documento.data_emissao}, \"daily\")) * 100\r\n\r\nElse If Sum ({@CustoTotalUnitario}, {documento.data_emissao}, \"daily\") > 0 and Sum ({@VVT}, {documento.data_emissao}, \"daily\") = 0 Then\r\n    -100.00\r\n\r\nElse\r\n    0.00",
+  "literais": [
+   "daily",
+   "daily",
+   "daily",
+   "daily",
+   "daily"
+  ],
+  "arquivos": [
+   "OrdemServicoDocumento_DataEmissao",
+   "OrdemServicoDocumento_EmissaoCliente"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NumeroDocumento}",
+  "tipo": "StringField",
+  "texto": "totext(tonumber({documento.nr_documento}), \"0\")",
+  "literais": "0",
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DescricaoInscricao}",
+  "tipo": "StringField",
+  "texto": "if len({documento.pessoa_cpf_cnpj}) = 11 then \"RG:\" else \"IE:\"",
+  "literais": [
+   "RG:",
+   "IE:"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@DescricaoTipoPessoa}",
+  "tipo": "StringField",
+  "texto": "if len({documento.pessoa_cpf_cnpj}) = 11 then \"CPF :\" else \"CNPJ :\"",
+  "literais": [
+   "CPF :",
+   "CNPJ :"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@NumeroTipoPessoa}",
+  "tipo": "StringField",
+  "texto": "if len({documento.pessoa_cpf_cnpj}) = 14 then \r\n{documento.pessoa_cpf_cnpj}[1 to 2] + \".\" +\r\n{documento.pessoa_cpf_cnpj}[3 to 5] + \".\" +\r\n{documento.pessoa_cpf_cnpj}[6 to 8] + \"/\" +\r\n{documento.pessoa_cpf_cnpj}[9 to 12] + \"-\" +\r\n{documento.pessoa_cpf_cnpj}[13 to 14] \r\nelse \r\n{documento.pessoa_cpf_cnpj} [1 to 3] + \".\" + \r\n{documento.pessoa_cpf_cnpj} [4 to 6] + \".\" +\r\n{documento.pessoa_cpf_cnpj} [7 to 9] + \"-\" + \r\n{documento.pessoa_cpf_cnpj} [10 to 11]",
+  "literais": [
+   ".",
+   ".",
+   "/",
+   "-",
+   ".",
+   ".",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepEmpresa}",
+  "tipo": "StringField",
+  "texto": "{documento.empresa_cep}[1 to 5] + \"-\" +\r\n{documento.empresa_cep}[6 to 9]",
+  "literais": "-",
+  "arquivos": [
+   "OrdemServicoModelo2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraTelefoneEmpresa}",
+  "tipo": "StringField",
+  "texto": "\"(\" + {documento.empresa_telefone}[1 to 2] + \")\" + \" \" +\r\n{documento.empresa_telefone}[3 to 6] + \"-\" + \r\n{documento.empresa_telefone}[7 to 10]",
+  "literais": [
+   "(",
+   ")",
+   " ",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCnpjEmpresa}",
+  "tipo": "StringField",
+  "texto": "if length ({documento.empresa_cpf_cnpj}) = 14  then\r\n{documento.empresa_cpf_cnpj}[1 to 2] + \".\" +\r\n{documento.empresa_cpf_cnpj}[3 to 5] + \".\" +\r\n{documento.empresa_cpf_cnpj}[6 to 8] + \"/\" +\r\n{documento.empresa_cpf_cnpj}[9 to 12] + \"-\" +\r\n{documento.empresa_cpf_cnpj}[13 to 14] \r\nelse\r\n{documento.empresa_cpf_cnpj} [1 to 3] + \".\" + \r\n{documento.empresa_cpf_cnpj} [4 to 6] + \".\" +\r\n{documento.empresa_cpf_cnpj} [7 to 9] + \"-\" + \r\n{documento.empresa_cpf_cnpj} [10 to 11]",
+  "literais": [
+   ".",
+   ".",
+   "/",
+   "-",
+   ".",
+   ".",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepPessoa}",
+  "tipo": "StringField",
+  "texto": "{documento.pessoa_cep}[1 to 5] + \"-\" +\r\n{documento.pessoa_cep}[6 to 9] \r\n",
+  "literais": "-",
+  "arquivos": [
+   "OrdemServicoModelo2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraTelefonePessoa}",
+  "tipo": "StringField",
+  "texto": "\"(\" + {documento.pessoa_telefone}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_telefone}[3 to 6] + \"-\" + \r\n{documento.pessoa_telefone}[7 to 10]",
+  "literais": [
+   "(",
+   ")",
+   " ",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2",
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCelularPessoa}",
+  "tipo": "StringField",
+  "texto": "if len ({documento.pessoa_celular}) > 10 then\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 7] + \"-\" + \r\n{documento.pessoa_celular}[8 to 11]\r\n\r\nelse\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 6] + \"-\" + \r\n{documento.pessoa_celular}[7 to 10]\r\n",
+  "literais": [
+   "(",
+   ")",
+   " ",
+   "-",
+   "(",
+   ")",
+   " ",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoModelo2"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepEmpresa}",
+  "tipo": "StringField",
+  "texto": "{documento.empresa_cep}[1 to 5] + \"-\" +\r\n{documento.empresa_cep}[6 to 9] ",
+  "literais": "-",
+  "arquivos": [
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCepPessoa}",
+  "tipo": "StringField",
+  "texto": "{documento.pessoa_cep}[1 to 5] + \"-\" +\r\n{documento.pessoa_cep}[6 to 9] ",
+  "literais": "-",
+  "arquivos": [
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@MascaraCelularPessoa}",
+  "tipo": "StringField",
+  "texto": "if len ({documento.pessoa_celular}) > 10 then\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 7] + \"-\" + \r\n{documento.pessoa_celular}[8 to 11]\r\n\r\nelse\r\n\"(\" + {documento.pessoa_celular}[1 to 2] + \")\" + \" \" +\r\n{documento.pessoa_celular}[3 to 6] + \"-\" + \r\n{documento.pessoa_celular}[7 to 10]",
+  "literais": [
+   "(",
+   ")",
+   " ",
+   "-",
+   "(",
+   ")",
+   " ",
+   "-"
+  ],
+  "arquivos": [
+   "OrdemServicoOficina"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@TipoMovimentacao}",
+  "tipo": "StringField",
+  "texto": "select {lancamentos.tipo_movimentacao}\r\ncase 0: \"Caixa\"\r\ncase 1: \"CP\"\r\ncase 2: \"AN\"",
+  "literais": [
+   "Caixa",
+   "CP",
+   "AN"
+  ],
+  "arquivos": [
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@GrupoLancamento}",
+  "tipo": "StringField",
+  "texto": "if {lancamentos.tipo_titulo} <> 99 then \"1: Pagamentos\" ELSE \"2: Adiantamentos\"",
+  "literais": [
+   "1: Pagamentos",
+   "2: Adiantamentos"
+  ],
+  "arquivos": [
+   "PagamentosContaContabil",
+   "PagamentosContaContabil_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ },
+ {
+  "nome": "{@GrupoConta}",
+  "tipo": "StringField",
+  "texto": "if {@Simplificado} = 1 then {lancamentos.operacao_financeira_classificacao}\r\nelse Right(\"0000000000\" + ToText({lancamentos.conta_contabil_id}, 0, \"\"), 10)",
+  "literais": [
+   "0000000000",
+   ""
+  ],
+  "arquivos": [
+   "PagamentosContaContabil_NOVO"
+  ],
+  "locais": [
+   "principal"
+  ]
+ }
+]

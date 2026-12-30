@@ -1,0 +1,165 @@
+{
+ "ComissaoOrdemServicoDocumentoLiquido": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "ComissoesLiquido": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "EstoqueSaldoFamilia": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "ExtratoCaixaBanco": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "ExtratoCaixaBanco_NOVO": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "Orcamento": [
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrcamentoCliente": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServico": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoCliente": [
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Cliente": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_CondicaoPagamentos": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_DataEmissao": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_EmissaoCliente": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Empresa": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Familia": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Fornecedor": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Marca": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Municipio": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Produto": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Regiao": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Revisao": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Status": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_TipoAtendimento": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_TipoProduto": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_UF": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoDocumento_Vendedor": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoModelo2": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServicoOficina": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"0\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToUnit\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "OrdemServico_Ocean": [
+  "{\"CurrencySymbolFormat\": \"FixedSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"FloatingSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}",
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "PagamentosContaContabil": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "PagamentosContaContabil_NOVO": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "PedidoCliente": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ],
+ "PedidoCliente_NOVO": [
+  "{\"CurrencySymbolFormat\": \"NoSymbol\", \"DecimalPlaces\": \"2\", \"EnableUseLeadingZero\": \"True\", \"NegativeFormat\": \"LeadingMinus\", \"RoundingFormat\": \"RoundToHundredth\"}"
+ ]
+}
