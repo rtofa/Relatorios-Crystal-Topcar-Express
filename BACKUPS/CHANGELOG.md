@@ -130,3 +130,109 @@ Formato (Constituição, Princípio VIII): data, arquivo (geral/cliente), seçã
 - **`PedidoCliente.rpt`**: `RELATÓRIOS\PedidoCliente.rpt` → `RELATÓRIOS\VENDAS\Pedidos\PedidoCliente.rpt`; GERAL; SHA-256 antes e depois `E587264DC5221EA90D573F7AB9F1CCF0457D988A937CB219CB8E1FEDDBD2505C` (idêntico); 54272 bytes; abertura: OK; motivo: organização por módulo e tipo.
 
 - **Observação sobre `PagamentosContaContabil_NOVO.rpt` (feature 004)**: o hash no momento da reorganização é `22D1F72836A1DEB59F96ACD37958562083F560CD01E01B2DBD3F766732F9535D` (data de modificação 2026-12-22 15:22:43), diferente do `4F496C78…346CF6` registrado na entrada da feature 003. A alteração ocorreu depois da validação da 003 e não foi feita pelos scripts do agente (todas as execuções registraram hash inalterado). Em exportação de teste, o simplificado difere da versão validada na 003 (rótulo "emp" ausente e deslocamentos de ~0,1 pt); o detalhado continua idêntico. A reorganização moveu o arquivo exatamente como estava (hash antes = depois). Versão anterior preservada em `BACKUPS\PagamentosContaContabil_NOVO_20261222-1514.rpt` (intermediária) e cópia do estado atual em `BACKUPS\reorganizacao_20261222-1608\`.
+
+## 2026-12-23 - ComissaoOrdemServicoLiquido_NOVO.rpt (feature 005)
+
+- **Arquivo**: `VENDAS\Comissao OS\ComissaoOrdemServicoLiquido_NOVO.rpt` (GERAL), cópia de `ComissaoOrdemServicoLiquido.rpt`. Original não alterado (SHA-256 `7AB62D3D83E90D5BA2BB5236B8997234E740B40F90BA36A1A6143C36F369966D`). SHA-256 do _NOVO: `60980B3D481D1833F7D5F813045656162E9FE8750E14126AC2F1235C040B12CB`.
+- **Backups** (`BACKUPS\VENDAS\Comissao OS`): `ComissaoOrdemServicoLiquido_20261223-1136.rpt`,`ComissaoOrdemServicoLiquido_NOVO_20261223-1139.rpt`,`ComissaoOrdemServicoLiquido_NOVO_20261223-1139b.rpt`. O primeiro é o original; os _NOVO são versões intermediárias desta mesma implementação.
+- **Grupo novo**: `comissoes.documento_fiscal_id`, dentro do vendedor. Antes: um item por linha. Depois (detalhado): uma linha por documento, no rodapé do grupo; seção Detail suprimida.
+- **Fórmulas novas**: ItemProduto, ItemServico, ItemComissao, DocTotalProdutos, DocTotalServicos, DocCusto, DocDesconto, DocLiquido, DocComissao, DocPercentual, VendedorTotalProdutos, VendedorTotalServicos, ContaDocumento (zebrado). Fórmulas existentes sem mudança.
+- **Colunas**: "Produto/Serviço" (nome_produto, largura 3075) -> "Cliente" (pessoa_razao_social, 1950). "Valor Venda" (posição 5070) -> "Total Produtos" (3945). Nova "Total Serviços" (5070).
+- **Total do vendedor**: soma de valor_total_com_rateio -> Total Produtos e Total Serviços; rótulo "Total: ..." de 4053 para 2928 de largura.
+- **Sem mudança**: modo Simplificado, subrelatório ResumoGeral, conexões, cabeçalho, título, logo, orientação.
+- **Motivo**: pedido do usuário (comissão por documento), confirmado em 2026-12-23. Runtime dos clientes não conferido (risco aceito pelo usuário).
+- **Limitação**: o relatório converte nulo em valor padrão; `eh_servico` nulo é somado como produto.
+- **Observação para o responsável (não corrigido)**: o Liquido usa `valor_total` (não `valor_total_com_rateio`, o Valor Venda) e não subtrai o Desconto.
+- **Observação para o responsável (não corrigido)**: o Custo (`custo_informado` ou `preco_compra`) não é multiplicado pela `quantidade`.
+
+## 2026-12-23 - ComissaoOrdemServicoLiquido_NOVO.rpt (feature 005, ajuste do grupo)
+
+- **Arquivo**: `VENDAS\Comissao OS\ComissaoOrdemServicoLiquido_NOVO.rpt` (GERAL). Original não alterado. SHA-256 atual do _NOVO: `30169AD804CF3B1FB0DFEA57F067B9F66E9350A4295BA641A57760EF567D9843` (substitui o da entrada anterior).
+- **Backup antes do ajuste**: `BACKUPS\VENDAS\Comissao OS\ComissaoOrdemServicoLiquido_NOVO_20261223-1159c.rpt`.
+- **Campo do grupo e das fórmulas de soma Doc***: `comissoes.documento_fiscal_id` -> `comissoes.documento`.
+- **Motivo**: decisão do usuário; o número identifica cada documento. A condição sobre `documento_fiscal_id` nulo deixa de valer.
+- **Limitação conhecida (aceita)**: `eh_servico` nulo seria somado como produto, porque o relatório converte nulo em valor padrão. O usuário conferiu no banco que o campo não pode ser nulo.
+
+## 2026-12-23 - ComissaoOrdemServicoLiquido_NOVO.rpt (feature 005, complemento do registro)
+
+Sem alteração no arquivo; completa as duas entradas anteriores (lido do `_NOVO` entregue).
+
+**Fórmulas novas** (valor anterior: não existiam; motivo: linha por documento e totais de produtos e serviços):
+
+- `@ItemProduto` = `if IsNull({comissoes.eh_servico}) then 0 else if {comissoes.eh_servico} = 0 then {comissoes.valor_total_com_rateio} else 0`
+- `@ItemServico` = `if IsNull({comissoes.eh_servico}) then 0 else if {comissoes.eh_servico} = 1 then {comissoes.valor_total_com_rateio} else 0`
+- `@ItemComissao` = `{@ValorTotal} * ({comissoes.percentual_comissao} / 100)`
+- `@DocTotalProdutos` = `Sum({@ItemProduto}, {comissoes.documento})`
+- `@DocTotalServicos` = `Sum({@ItemServico}, {comissoes.documento})`
+- `@DocCusto` = `Sum({@ValorCusto}, {comissoes.documento})`
+- `@DocDesconto` = `Sum({@ValorDesconto}, {comissoes.documento})`
+- `@DocLiquido` = `Sum({@ValorTotal}, {comissoes.documento})`
+- `@DocComissao` = `Sum({@ItemComissao}, {comissoes.documento})`
+- `@DocPercentual` = `if Minimum({comissoes.percentual_comissao}, {comissoes.documento}) = Maximum({comissoes.percentual_comissao}, {comissoes.documento}) then Maximum({comissoes.percentual_comissao}, {comissoes.documento}) else if Sum({@ValorTotal}, {comissoes.documento}) = 0 then 0 else Sum({@ItemComissao}, {comissoes.documento}) / Sum({@ValorTotal}, {comissoes.documento}) * 100`
+- `@VendedorTotalProdutos` = `Sum({@ItemProduto}, {comissoes.funcionario_id})`
+- `@VendedorTotalServicos` = `Sum({@ItemServico}, {comissoes.funcionario_id})`
+- `@ContaDocumento` = `WhilePrintingRecords; NumberVar nDocumento := nDocumento + 1;`
+
+**Seções**
+
+| Seção | Antes | Depois |
+|---|---|---|
+| Detail (TSection4) | suprimida quando `{@Simplificado} = 1` | sempre suprimida (condição `True`) |
+| documentoHeaderSection1 | não existia | sempre suprimida; contém `@ContaDocumento` |
+| documentoFooterSection1 | não existia | linha do documento; suprimida quando `{@Simplificado} = 1`; fundo `WhilePrintingRecords; NumberVar nDocumento; if Remainder(nDocumento, 2) = 0 then Color(250,250,250) else crNoColor` |
+| PageHeaderSection1 (títulos) | "Produto/Serviço", "Valor Venda" | "Cliente", "Total Produtos" e o novo "Total Serviços" |
+| GroupFooterSection2 (total do vendedor) | `Sum ({comissoes.valor_total_com_rateio}, {comissoes.funcionario_id})`; Text24 com largura 4053 | `@VendedorTotalProdutos` e `@VendedorTotalServicos`; Text24 com largura 2928 |
+
+- **Ordenação**: acrescentado o grupo `comissoes.documento`, crescente.
+- **Efeito da largura do Text24**: nomes de vendedor de tamanho comum saem cortados na linha "Total:" (o nome completo continua no cabeçalho do vendedor e no Resumo Geral).
+
+## 2026-12-23 - ComissaoOrdemServicoBruto.rpt (GERAL, arquivo novo)
+
+- Arquivo: `VENDAS\Comissao OS\ComissaoOrdemServicoBruto.rpt`, cópia de `ComissaoOrdemServicoLiquido_NOVO.rpt` (inalterado, SHA-256 `30169AD8...D9843`).
+- Backup da origem: `BACKUPS\VENDAS\Comissao OS\ComissaoOrdemServicoLiquido_NOVO_20261223-1547.rpt` (hash idêntico).
+- Motivo: versão de "lucro bruto" da comissão, pedida pelo responsável; desconto não embutido confirmado pela O.S. 204.
+
+| Seção | Objeto ou fórmula | Antes | Depois |
+|---|---|---|---|
+| Fórmula | `@DocTotalGeral` | não existia | `{@DocTotalProdutos} + {@DocTotalServicos} - {@DocDesconto}` |
+| Fórmula | `@VendedorTotalGeral` | não existia | `{@VendedorTotalProdutos} + {@VendedorTotalServicos} - Sum({@ValorDesconto}, {comissoes.funcionario_id})` |
+| PageHeaderSection1 | Text10 "Custo", Text13 "Liquido" | exibidos | removidos |
+| PageHeaderSection1 | TextTotalGeral | não existia | "Total Geral", 7848/1020 |
+| documentoFooterSection1 | DocCustoCampo, DocLiquidoCampo | exibidos | removidos |
+| documentoFooterSection1 | DocTotalGeralCampo | não existia | `@DocTotalGeral`, 7860/1020 |
+| GroupFooterSection2 | SomadeValorCusto1, SomadeValorTotal1 | exibidos | removidos |
+| GroupFooterSection2 | VendTotalGeral | não existia | `@VendedorTotalGeral`, 7860/1020 |
+| Cabeçalho, linha | Text6, DocCliente (início/largura) | 1995/1950 | 1995/2700 |
+| Cabeçalho, linha, total | Total Produtos (Text23, DocProdutos, VendProdutos) | 3945/1125 | 4695/1125 |
+| Cabeçalho, linha, total | Total Serviços (TextTotalServicos, DocServicos, VendServicos) | 5070/1125 | 5820/1125 |
+| GroupFooterSection2 | Text24, rótulo "Total:" | 1017/2928 | 60/4635 |
+
+- Nenhuma fórmula existente alterada ou apagada (`@DocCusto` e `@DocLiquido` ficam sem uso). Conexão, Simplificado, Resumo Geral, título, cabeçalho e orientação iguais.
+- SHA-256 do arquivo novo: `8DCBD5AE58D59B985E67A503FFD9E907FA27DEB4525381F87B18A84CECEFF418`.
+- Limitações: `eh_servico` nulo conta como produto; nomes muito longos ainda cortam; Vl. Comissão segue sobre valor menos custo; runtime dos clientes não conferido (risco aceito); validado só com dados fictícios; desconto em Total Serviços não conferido em separado.
+
+## 2026-12-23 - ComissaoOrdemServicoBruto.rpt (GERAL) - espaço entre vendedores
+
+- Arquivo: `VENDAS\Comissao OS\ComissaoOrdemServicoBruto.rpt`. Backup: `BACKUPS\VENDAS\Comissao OS\ComissaoOrdemServicoBruto_20261223-1624.rpt` (hash `8DCBD5AE...F418`).
+- Motivo: pedido do responsável (mais espaço entre os vendedores, marcado em uma captura de tela).
+
+| Seção | Campo | Antes | Depois |
+|---|---|---|---|
+| GroupFooterSection2 (total do vendedor, só detalhado) | altura da seção | 286 | 626 |
+
+- Nenhum objeto, fórmula ou conexão alterado. Texto exportado igual antes e depois (detalhado e simplificado).
+- SHA-256 novo: `74D23DCDA16DDE3F736B60660270BEF68B5F5AD28B41F623625CE9C44B2AA3BD`.
+
+## 2026-12-23 - ComissaoOrdemServicoBruto.rpt (GERAL) - Total Geral sem subtrair desconto
+
+- Arquivo: `VENDAS\Comissao OS\ComissaoOrdemServicoBruto.rpt`. Backup: `BACKUPS\VENDAS\Comissao OS\ComissaoOrdemServicoBruto_20261223-1639.rpt` (hash `74D23DCD...3BD`).
+- Motivo: correção do responsável: produtos e serviços já vêm com o desconto; subtrair de novo descontava duas vezes. Substitui a confirmação anterior pela O.S. 204.
+
+| Fórmula | Antes | Depois |
+|---|---|---|
+| `@DocTotalGeral` | `{@DocTotalProdutos} + {@DocTotalServicos} - {@DocDesconto}` | `{@DocTotalProdutos} + {@DocTotalServicos}` |
+| `@VendedorTotalGeral` | `{@VendedorTotalProdutos} + {@VendedorTotalServicos} - Sum({@ValorDesconto}, {comissoes.funcionario_id})` | `{@VendedorTotalProdutos} + {@VendedorTotalServicos}` |
+
+- Coluna Desconto mantida, só informativa. Nenhum objeto, seção, outra fórmula ou conexão alterado.
+- Teste com dados fictícios: 250 = 600,06; 204 = 700,00; 254 = 100,00; 5.007 = 11.062,82; colunas mantidas, Simplificado e Resumo Geral iguais à origem.
+- SHA-256 novo: `D23899DD9C8CECE810DF33BFC072A2EB58908DAEBCA4B58FD98461757B968EC3`.
